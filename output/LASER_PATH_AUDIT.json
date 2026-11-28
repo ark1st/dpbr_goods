@@ -1,5 +1,5 @@
 {
-  "revision": "A3-2026-11-28-len-origin-v11",
+  "revision": "A3-2026-11-28-len-origin-v12",
   "mode": "all-formats",
   "checked_files": 40,
   "errors": [],
@@ -14128,16 +14128,16 @@
       "drawing_objects": 17,
       "contours": 17,
       "outer_contours": 7,
-      "minimum_piece_gap_mm": 3.019491648437509,
-      "segments": 1633,
-      "curves": 1515,
+      "minimum_piece_gap_mm": 3.018872239470414,
+      "segments": 1554,
+      "curves": 1434,
       "paths": [
         {
           "path": "0:0",
-          "segments": 8,
+          "segments": 26,
           "curves": 4,
-          "perimeter_mm": 40.99945403032583,
-          "minimum_segment_mm": 0.5498500126988528,
+          "perimeter_mm": 599.4139393886078,
+          "minimum_segment_mm": 0.5656889605346808,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14145,8 +14145,8 @@
           "path": "1:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99941588500085,
-          "minimum_segment_mm": 0.5498559517611301,
+          "perimeter_mm": 40.99941949397259,
+          "minimum_segment_mm": 0.5498547793576307,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14154,8 +14154,8 @@
           "path": "2:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99940366452129,
-          "minimum_segment_mm": 0.5498582966395699,
+          "perimeter_mm": 40.99942420707391,
+          "minimum_segment_mm": 0.5498547793576402,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14163,8 +14163,8 @@
           "path": "3:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99939647601558,
-          "minimum_segment_mm": 0.549856477796295,
+          "perimeter_mm": 40.999407296718125,
+          "minimum_segment_mm": 0.549857035908085,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14172,8 +14172,8 @@
           "path": "4:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99943684137581,
-          "minimum_segment_mm": 0.5498554569994113,
+          "perimeter_mm": 40.99941572842402,
+          "minimum_segment_mm": 0.549855951761149,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14181,8 +14181,8 @@
           "path": "5:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99943088916389,
-          "minimum_segment_mm": 0.5498548676286724,
+          "perimeter_mm": 40.999426363510125,
+          "minimum_segment_mm": 0.5498546910860612,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14190,8 +14190,8 @@
           "path": "6:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.999454073749384,
-          "minimum_segment_mm": 0.5498500126988528,
+          "perimeter_mm": 40.9994242070739,
+          "minimum_segment_mm": 0.5498547793576434,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14199,71 +14199,71 @@
           "path": "7:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.999403707944595,
-          "minimum_segment_mm": 0.5498582966395699,
+          "perimeter_mm": 40.99941949397258,
+          "minimum_segment_mm": 0.5498547793576307,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "8:0",
-          "segments": 16,
-          "curves": 12,
-          "perimeter_mm": 677.674449346723,
-          "minimum_segment_mm": 4.718712717718769,
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99941572842401,
+          "minimum_segment_mm": 0.549855951761149,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "9:0",
-          "segments": 26,
-          "curves": 4,
-          "perimeter_mm": 599.4139508065693,
-          "minimum_segment_mm": 0.5656813946448704,
+          "segments": 16,
+          "curves": 12,
+          "perimeter_mm": 677.6744384043386,
+          "minimum_segment_mm": 4.718724178288357,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "10:0",
-          "segments": 550,
-          "curves": 541,
-          "perimeter_mm": 387.21452794027203,
-          "minimum_segment_mm": 0.06219760581298953,
+          "segments": 45,
+          "curves": 45,
+          "perimeter_mm": 48.06357189608715,
+          "minimum_segment_mm": 0.44394609679911534,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "11:0",
-          "segments": 46,
-          "curves": 31,
-          "perimeter_mm": 255.24273235859948,
-          "minimum_segment_mm": 0.5140958073409879,
+          "segments": 47,
+          "curves": 46,
+          "perimeter_mm": 59.47507216493572,
+          "minimum_segment_mm": 0.44171126131447125,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "12:0",
-          "segments": 45,
-          "curves": 45,
-          "perimeter_mm": 48.063585804082365,
-          "minimum_segment_mm": 0.44395081248090196,
+          "segments": 523,
+          "curves": 510,
+          "perimeter_mm": 633.0326859052304,
+          "minimum_segment_mm": 0.23828004102698372,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "13:0",
-          "segments": 47,
-          "curves": 46,
-          "perimeter_mm": 59.475082639803176,
-          "minimum_segment_mm": 0.4417199314836855,
+          "segments": 509,
+          "curves": 497,
+          "perimeter_mm": 362.15961682187987,
+          "minimum_segment_mm": 0.10657225252597205,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "14:0",
-          "segments": 523,
-          "curves": 510,
-          "perimeter_mm": 633.0326855691047,
-          "minimum_segment_mm": 0.2382874555468052,
+          "segments": 46,
+          "curves": 31,
+          "perimeter_mm": 255.24278424261428,
+          "minimum_segment_mm": 0.514068637864987,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14271,17 +14271,17 @@
           "path": "15:0",
           "segments": 18,
           "curves": 8,
-          "perimeter_mm": 255.03693092922336,
-          "minimum_segment_mm": 0.5656965267299682,
+          "perimeter_mm": 255.0369739874418,
+          "minimum_segment_mm": 0.5656952803580407,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "16:0",
-          "segments": 298,
-          "curves": 286,
-          "perimeter_mm": 256.4140904033947,
-          "minimum_segment_mm": 0.16056981678631685,
+          "segments": 260,
+          "curves": 249,
+          "perimeter_mm": 240.39358764741797,
+          "minimum_segment_mm": 0.10228772307402619,
           "original_numerical_notes": [],
           "protected_original": false
         }
@@ -14289,7 +14289,7 @@
       "errors": [],
       "protected_original_findings": [],
       "file": "a3_release/07_len_origin/3T/sheet_01/02_MASTER.ai",
-      "sha256": "906ccd36004e473efc849107d215c88748f92c8caa8160ac479a7a06fd3fc36f",
+      "sha256": "a1b93651d3e9997a8961f6a7a25ec852b5fee0ee112954f0636fe50103866bd0",
       "sha256_mode": "raw bytes"
     },
     {
@@ -14300,16 +14300,16 @@
       "drawing_objects": 17,
       "contours": 17,
       "outer_contours": 7,
-      "minimum_piece_gap_mm": 3.019491648437509,
-      "segments": 1633,
-      "curves": 1515,
+      "minimum_piece_gap_mm": 3.0188618779300835,
+      "segments": 1554,
+      "curves": 1434,
       "paths": [
         {
           "path": "0:0",
-          "segments": 8,
+          "segments": 26,
           "curves": 4,
-          "perimeter_mm": 40.99943748512018,
-          "minimum_segment_mm": 0.5498536952136024,
+          "perimeter_mm": 599.4138956695933,
+          "minimum_segment_mm": 0.5656813944405757,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14317,8 +14317,8 @@
           "path": "1:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99941588500085,
-          "minimum_segment_mm": 0.5498559517611301,
+          "perimeter_mm": 40.99941949397259,
+          "minimum_segment_mm": 0.5498547793576307,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14326,8 +14326,8 @@
           "path": "2:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99940366452129,
-          "minimum_segment_mm": 0.5498582966395699,
+          "perimeter_mm": 40.99942420707391,
+          "minimum_segment_mm": 0.5498547793576402,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14335,8 +14335,8 @@
           "path": "3:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99939647601558,
-          "minimum_segment_mm": 0.549856477796295,
+          "perimeter_mm": 40.999407296718125,
+          "minimum_segment_mm": 0.549857035908085,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14344,8 +14344,8 @@
           "path": "4:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99941777475518,
-          "minimum_segment_mm": 0.5498554569994113,
+          "perimeter_mm": 40.99941572842402,
+          "minimum_segment_mm": 0.549855951761149,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14353,8 +14353,8 @@
           "path": "5:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99943088916389,
-          "minimum_segment_mm": 0.5498548676286724,
+          "perimeter_mm": 40.99941198660021,
+          "minimum_segment_mm": 0.5498546910860612,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14362,8 +14362,8 @@
           "path": "6:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99943752854336,
-          "minimum_segment_mm": 0.5498536952136024,
+          "perimeter_mm": 40.9994242070739,
+          "minimum_segment_mm": 0.5498547793576434,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14371,71 +14371,71 @@
           "path": "7:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.999403707944595,
-          "minimum_segment_mm": 0.5498582966395699,
+          "perimeter_mm": 40.99941949397258,
+          "minimum_segment_mm": 0.5498547793576307,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "8:0",
-          "segments": 16,
-          "curves": 12,
-          "perimeter_mm": 677.6744430378161,
-          "minimum_segment_mm": 4.718712717718769,
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99941572842401,
+          "minimum_segment_mm": 0.549855951761149,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "9:0",
-          "segments": 26,
-          "curves": 4,
-          "perimeter_mm": 599.4139415926095,
-          "minimum_segment_mm": 0.5656889605346808,
+          "segments": 16,
+          "curves": 12,
+          "perimeter_mm": 677.6744322896423,
+          "minimum_segment_mm": 4.718721572301703,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "10:0",
-          "segments": 550,
-          "curves": 541,
-          "perimeter_mm": 387.21452794027203,
-          "minimum_segment_mm": 0.06219760581298953,
+          "segments": 45,
+          "curves": 45,
+          "perimeter_mm": 48.06356245325835,
+          "minimum_segment_mm": 0.4439501056131547,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "11:0",
-          "segments": 46,
-          "curves": 31,
-          "perimeter_mm": 255.24272391961773,
-          "minimum_segment_mm": 0.5140958073185313,
+          "segments": 47,
+          "curves": 46,
+          "perimeter_mm": 59.475071373900924,
+          "minimum_segment_mm": 0.4417116715719593,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "12:0",
-          "segments": 45,
-          "curves": 45,
-          "perimeter_mm": 48.063585804082365,
-          "minimum_segment_mm": 0.44395081248090196,
+          "segments": 523,
+          "curves": 510,
+          "perimeter_mm": 633.0327029981405,
+          "minimum_segment_mm": 0.23828025340389183,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "13:0",
-          "segments": 47,
-          "curves": 46,
-          "perimeter_mm": 59.475082639803176,
-          "minimum_segment_mm": 0.4417199314836855,
+          "segments": 509,
+          "curves": 497,
+          "perimeter_mm": 362.15957684467793,
+          "minimum_segment_mm": 0.10657225252597205,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "14:0",
-          "segments": 523,
-          "curves": 510,
-          "perimeter_mm": 633.0326855691047,
-          "minimum_segment_mm": 0.2382874555468052,
+          "segments": 46,
+          "curves": 31,
+          "perimeter_mm": 255.2427710115298,
+          "minimum_segment_mm": 0.5140800915254856,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14443,17 +14443,17 @@
           "path": "15:0",
           "segments": 18,
           "curves": 8,
-          "perimeter_mm": 255.03693762958488,
-          "minimum_segment_mm": 0.5656965974425469,
+          "perimeter_mm": 255.03695936692992,
+          "minimum_segment_mm": 0.5656952803580407,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "16:0",
-          "segments": 298,
-          "curves": 286,
-          "perimeter_mm": 256.4140869305537,
-          "minimum_segment_mm": 0.16056981678631685,
+          "segments": 260,
+          "curves": 249,
+          "perimeter_mm": 240.393642733131,
+          "minimum_segment_mm": 0.1022827930168869,
           "original_numerical_notes": [],
           "protected_original": false
         }
@@ -14461,7 +14461,7 @@
       "errors": [],
       "protected_original_findings": [],
       "file": "a3_release/07_len_origin/3T/sheet_01/02_MASTER.pdf",
-      "sha256": "66a131a1c988ce39ba6d831e0d18c85825d885ddf976767c7d07e5b5dd96f86f",
+      "sha256": "b67f936738f04ff283bed4d25ac279ca3577f4e0365f5b0ef1c93d28b1ea6826",
       "sha256_mode": "raw bytes"
     },
     {
@@ -14472,16 +14472,16 @@
       "drawing_objects": 17,
       "contours": 17,
       "outer_contours": 7,
-      "minimum_piece_gap_mm": 3.019491648437509,
-      "segments": 1633,
-      "curves": 1515,
+      "minimum_piece_gap_mm": 3.018872239470414,
+      "segments": 1554,
+      "curves": 1434,
       "paths": [
         {
           "path": "0:0",
-          "segments": 8,
+          "segments": 26,
           "curves": 4,
-          "perimeter_mm": 40.99945403032583,
-          "minimum_segment_mm": 0.5498500126988528,
+          "perimeter_mm": 599.4139393886078,
+          "minimum_segment_mm": 0.5656889605346808,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14489,8 +14489,8 @@
           "path": "1:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99941588500085,
-          "minimum_segment_mm": 0.5498559517611301,
+          "perimeter_mm": 40.99941949397259,
+          "minimum_segment_mm": 0.5498547793576307,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14498,8 +14498,8 @@
           "path": "2:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99940366452129,
-          "minimum_segment_mm": 0.5498582966395699,
+          "perimeter_mm": 40.99942420707391,
+          "minimum_segment_mm": 0.5498547793576402,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14507,8 +14507,8 @@
           "path": "3:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99939647601558,
-          "minimum_segment_mm": 0.549856477796295,
+          "perimeter_mm": 40.999407296718125,
+          "minimum_segment_mm": 0.549857035908085,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14516,8 +14516,8 @@
           "path": "4:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99943684137581,
-          "minimum_segment_mm": 0.5498554569994113,
+          "perimeter_mm": 40.99941572842402,
+          "minimum_segment_mm": 0.549855951761149,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14525,8 +14525,8 @@
           "path": "5:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99943088916389,
-          "minimum_segment_mm": 0.5498548676286724,
+          "perimeter_mm": 40.999426363510125,
+          "minimum_segment_mm": 0.5498546910860612,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14534,8 +14534,8 @@
           "path": "6:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.999454073749384,
-          "minimum_segment_mm": 0.5498500126988528,
+          "perimeter_mm": 40.9994242070739,
+          "minimum_segment_mm": 0.5498547793576434,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14543,71 +14543,71 @@
           "path": "7:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.999403707944595,
-          "minimum_segment_mm": 0.5498582966395699,
+          "perimeter_mm": 40.99941949397258,
+          "minimum_segment_mm": 0.5498547793576307,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "8:0",
-          "segments": 16,
-          "curves": 12,
-          "perimeter_mm": 677.674449346723,
-          "minimum_segment_mm": 4.718712717718769,
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99941572842401,
+          "minimum_segment_mm": 0.549855951761149,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "9:0",
-          "segments": 26,
-          "curves": 4,
-          "perimeter_mm": 599.4139508065693,
-          "minimum_segment_mm": 0.5656813946448704,
+          "segments": 16,
+          "curves": 12,
+          "perimeter_mm": 677.6744384043386,
+          "minimum_segment_mm": 4.718724178288357,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "10:0",
-          "segments": 550,
-          "curves": 541,
-          "perimeter_mm": 387.21452794027203,
-          "minimum_segment_mm": 0.06219760581298953,
+          "segments": 45,
+          "curves": 45,
+          "perimeter_mm": 48.06357189608715,
+          "minimum_segment_mm": 0.44394609679911534,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "11:0",
-          "segments": 46,
-          "curves": 31,
-          "perimeter_mm": 255.24273235859948,
-          "minimum_segment_mm": 0.5140958073409879,
+          "segments": 47,
+          "curves": 46,
+          "perimeter_mm": 59.47507216493572,
+          "minimum_segment_mm": 0.44171126131447125,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "12:0",
-          "segments": 45,
-          "curves": 45,
-          "perimeter_mm": 48.063585804082365,
-          "minimum_segment_mm": 0.44395081248090196,
+          "segments": 523,
+          "curves": 510,
+          "perimeter_mm": 633.0326859052304,
+          "minimum_segment_mm": 0.23828004102698372,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "13:0",
-          "segments": 47,
-          "curves": 46,
-          "perimeter_mm": 59.475082639803176,
-          "minimum_segment_mm": 0.4417199314836855,
+          "segments": 509,
+          "curves": 497,
+          "perimeter_mm": 362.15961682187987,
+          "minimum_segment_mm": 0.10657225252597205,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "14:0",
-          "segments": 523,
-          "curves": 510,
-          "perimeter_mm": 633.0326855691047,
-          "minimum_segment_mm": 0.2382874555468052,
+          "segments": 46,
+          "curves": 31,
+          "perimeter_mm": 255.24278424261428,
+          "minimum_segment_mm": 0.514068637864987,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14615,17 +14615,17 @@
           "path": "15:0",
           "segments": 18,
           "curves": 8,
-          "perimeter_mm": 255.03693092922336,
-          "minimum_segment_mm": 0.5656965267299682,
+          "perimeter_mm": 255.0369739874418,
+          "minimum_segment_mm": 0.5656952803580407,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "16:0",
-          "segments": 298,
-          "curves": 286,
-          "perimeter_mm": 256.4140904033947,
-          "minimum_segment_mm": 0.16056981678631685,
+          "segments": 260,
+          "curves": 249,
+          "perimeter_mm": 240.39358764741797,
+          "minimum_segment_mm": 0.10228772307402619,
           "original_numerical_notes": [],
           "protected_original": false
         }
@@ -14633,7 +14633,7 @@
       "errors": [],
       "protected_original_findings": [],
       "file": "a3_release/07_len_origin/3T/sheet_01/02_MASTER.vectorcraft",
-      "sha256": "92013357e3cfec2c901291f31b93d6d5373d3d02b18f3194db674a5700e72fc1",
+      "sha256": "2cfb70909b904fd2064470258a81502945aeb225e9ef75a56b03e93a786c40f2",
       "sha256_mode": "raw bytes"
     },
     {
@@ -14644,16 +14644,16 @@
       "drawing_objects": 17,
       "contours": 17,
       "outer_contours": 7,
-      "minimum_piece_gap_mm": 3.019491648437509,
-      "segments": 1633,
-      "curves": 1515,
+      "minimum_piece_gap_mm": 3.0188618779300835,
+      "segments": 1554,
+      "curves": 1434,
       "paths": [
         {
           "path": "0:0",
-          "segments": 8,
+          "segments": 26,
           "curves": 4,
-          "perimeter_mm": 40.99943748512018,
-          "minimum_segment_mm": 0.5498536952136024,
+          "perimeter_mm": 599.4138956695933,
+          "minimum_segment_mm": 0.5656813944405757,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14661,8 +14661,8 @@
           "path": "1:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99941588500085,
-          "minimum_segment_mm": 0.5498559517611301,
+          "perimeter_mm": 40.99941949397259,
+          "minimum_segment_mm": 0.5498547793576307,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14670,8 +14670,8 @@
           "path": "2:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99940366452129,
-          "minimum_segment_mm": 0.5498582966395699,
+          "perimeter_mm": 40.99942420707391,
+          "minimum_segment_mm": 0.5498547793576402,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14679,8 +14679,8 @@
           "path": "3:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99939647601558,
-          "minimum_segment_mm": 0.549856477796295,
+          "perimeter_mm": 40.999407296718125,
+          "minimum_segment_mm": 0.549857035908085,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14688,8 +14688,8 @@
           "path": "4:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99941777475518,
-          "minimum_segment_mm": 0.5498554569994113,
+          "perimeter_mm": 40.99941572842402,
+          "minimum_segment_mm": 0.549855951761149,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14697,8 +14697,8 @@
           "path": "5:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99943088916389,
-          "minimum_segment_mm": 0.5498548676286724,
+          "perimeter_mm": 40.99941198660021,
+          "minimum_segment_mm": 0.5498546910860612,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14706,8 +14706,8 @@
           "path": "6:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99943752854336,
-          "minimum_segment_mm": 0.5498536952136024,
+          "perimeter_mm": 40.9994242070739,
+          "minimum_segment_mm": 0.5498547793576434,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14715,71 +14715,71 @@
           "path": "7:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.999403707944595,
-          "minimum_segment_mm": 0.5498582966395699,
+          "perimeter_mm": 40.99941949397258,
+          "minimum_segment_mm": 0.5498547793576307,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "8:0",
-          "segments": 16,
-          "curves": 12,
-          "perimeter_mm": 677.6744430378161,
-          "minimum_segment_mm": 4.718712717718769,
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99941572842401,
+          "minimum_segment_mm": 0.549855951761149,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "9:0",
-          "segments": 26,
-          "curves": 4,
-          "perimeter_mm": 599.4139415926095,
-          "minimum_segment_mm": 0.5656889605346808,
+          "segments": 16,
+          "curves": 12,
+          "perimeter_mm": 677.6744322896423,
+          "minimum_segment_mm": 4.718721572301703,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "10:0",
-          "segments": 550,
-          "curves": 541,
-          "perimeter_mm": 387.21452794027203,
-          "minimum_segment_mm": 0.06219760581298953,
+          "segments": 45,
+          "curves": 45,
+          "perimeter_mm": 48.06356245325835,
+          "minimum_segment_mm": 0.4439501056131547,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "11:0",
-          "segments": 46,
-          "curves": 31,
-          "perimeter_mm": 255.24272391961773,
-          "minimum_segment_mm": 0.5140958073185313,
+          "segments": 47,
+          "curves": 46,
+          "perimeter_mm": 59.475071373900924,
+          "minimum_segment_mm": 0.4417116715719593,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "12:0",
-          "segments": 45,
-          "curves": 45,
-          "perimeter_mm": 48.063585804082365,
-          "minimum_segment_mm": 0.44395081248090196,
+          "segments": 523,
+          "curves": 510,
+          "perimeter_mm": 633.0327029981405,
+          "minimum_segment_mm": 0.23828025340389183,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "13:0",
-          "segments": 47,
-          "curves": 46,
-          "perimeter_mm": 59.475082639803176,
-          "minimum_segment_mm": 0.4417199314836855,
+          "segments": 509,
+          "curves": 497,
+          "perimeter_mm": 362.15957684467793,
+          "minimum_segment_mm": 0.10657225252597205,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "14:0",
-          "segments": 523,
-          "curves": 510,
-          "perimeter_mm": 633.0326855691047,
-          "minimum_segment_mm": 0.2382874555468052,
+          "segments": 46,
+          "curves": 31,
+          "perimeter_mm": 255.2427710115298,
+          "minimum_segment_mm": 0.5140800915254856,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14787,17 +14787,17 @@
           "path": "15:0",
           "segments": 18,
           "curves": 8,
-          "perimeter_mm": 255.03693762958488,
-          "minimum_segment_mm": 0.5656965974425469,
+          "perimeter_mm": 255.03695936692992,
+          "minimum_segment_mm": 0.5656952803580407,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "16:0",
-          "segments": 298,
-          "curves": 286,
-          "perimeter_mm": 256.4140869305537,
-          "minimum_segment_mm": 0.16056981678631685,
+          "segments": 260,
+          "curves": 249,
+          "perimeter_mm": 240.393642733131,
+          "minimum_segment_mm": 0.1022827930168869,
           "original_numerical_notes": [],
           "protected_original": false
         }
@@ -14805,7 +14805,7 @@
       "errors": [],
       "protected_original_findings": [],
       "file": "a3_release/07_len_origin/3T/sheet_01/03_CUT_ONLY.pdf",
-      "sha256": "849d2cf8edddf339b5da5f4a9e5ef95fc4c56e9cb25c6b1d7836ad28788adc19",
+      "sha256": "741fc8f6dfa48b22d3eb098fd862b4a7be201e5f01b15949b1f755b8cbcad53b",
       "sha256_mode": "raw bytes"
     },
     {
@@ -14816,16 +14816,16 @@
       "drawing_objects": 17,
       "contours": 17,
       "outer_contours": 7,
-      "minimum_piece_gap_mm": 3.019482242187507,
-      "segments": 1633,
-      "curves": 1515,
+      "minimum_piece_gap_mm": 3.018846765178231,
+      "segments": 1554,
+      "curves": 1434,
       "paths": [
         {
           "path": "0:0",
-          "segments": 8,
+          "segments": 26,
           "curves": 4,
-          "perimeter_mm": 40.999419363531274,
-          "minimum_segment_mm": 0.549850100997793,
+          "perimeter_mm": 599.4138639308266,
+          "minimum_segment_mm": 0.5656737581484287,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14833,8 +14833,8 @@
           "path": "1:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.999403917320556,
-          "minimum_segment_mm": 0.5498429124884373,
+          "perimeter_mm": 40.99942418383147,
+          "minimum_segment_mm": 0.5498476792663116,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14842,8 +14842,8 @@
           "path": "2:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.999425097043925,
-          "minimum_segment_mm": 0.549854702386184,
+          "perimeter_mm": 40.99942431699092,
+          "minimum_segment_mm": 0.5498477458246296,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14851,8 +14851,8 @@
           "path": "3:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99936681672162,
-          "minimum_segment_mm": 0.5498398944250001,
+          "perimeter_mm": 40.9993930966457,
+          "minimum_segment_mm": 0.5498428355430433,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14860,8 +14860,8 @@
           "path": "4:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99940595151949,
-          "minimum_segment_mm": 0.5498456414683881,
+          "perimeter_mm": 40.999421708486615,
+          "minimum_segment_mm": 0.5498464080694899,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14869,8 +14869,8 @@
           "path": "5:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99942070114572,
-          "minimum_segment_mm": 0.5498470431754523,
+          "perimeter_mm": 40.99941678381997,
+          "minimum_segment_mm": 0.5498571907913411,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14878,8 +14878,8 @@
           "path": "6:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.999421708405784,
-          "minimum_segment_mm": 0.5498511851605746,
+          "perimeter_mm": 40.99940782699268,
+          "minimum_segment_mm": 0.5498381458319193,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14887,71 +14887,71 @@
           "path": "7:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 40.99942744196276,
-          "minimum_segment_mm": 0.5498557865550158,
+          "perimeter_mm": 40.999424316949856,
+          "minimum_segment_mm": 0.5498476575541023,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "8:0",
-          "segments": 16,
-          "curves": 12,
-          "perimeter_mm": 677.6744222413345,
-          "minimum_segment_mm": 4.718712057999431,
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999421841605844,
+          "minimum_segment_mm": 0.5498463863573879,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "9:0",
-          "segments": 26,
-          "curves": 4,
-          "perimeter_mm": 599.4139404962531,
-          "minimum_segment_mm": 0.5656889605346808,
+          "segments": 16,
+          "curves": 12,
+          "perimeter_mm": 677.6744212154946,
+          "minimum_segment_mm": 4.71872156432749,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "10:0",
-          "segments": 550,
-          "curves": 541,
-          "perimeter_mm": 387.214476553884,
-          "minimum_segment_mm": 0.06218882051084295,
+          "segments": 45,
+          "curves": 45,
+          "perimeter_mm": 48.06356923623874,
+          "minimum_segment_mm": 0.4439479447532401,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "11:0",
-          "segments": 46,
-          "curves": 31,
-          "perimeter_mm": 255.24273431928484,
-          "minimum_segment_mm": 0.5140953501230903,
+          "segments": 47,
+          "curves": 46,
+          "perimeter_mm": 59.475067980128536,
+          "minimum_segment_mm": 0.4417139835733001,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "12:0",
-          "segments": 45,
-          "curves": 45,
-          "perimeter_mm": 48.06357057696249,
-          "minimum_segment_mm": 0.44396317400982943,
+          "segments": 523,
+          "curves": 510,
+          "perimeter_mm": 633.0326588430266,
+          "minimum_segment_mm": 0.23828025340389183,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "13:0",
-          "segments": 47,
-          "curves": 46,
-          "perimeter_mm": 59.475058120366626,
-          "minimum_segment_mm": 0.4417356208397537,
+          "segments": 509,
+          "curves": 497,
+          "perimeter_mm": 362.1595745052524,
+          "minimum_segment_mm": 0.1065930446241311,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "14:0",
-          "segments": 523,
-          "curves": 510,
-          "perimeter_mm": 633.0325309924273,
-          "minimum_segment_mm": 0.23828761747753363,
+          "segments": 46,
+          "curves": 31,
+          "perimeter_mm": 255.2427558543103,
+          "minimum_segment_mm": 0.5140799167338905,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -14959,17 +14959,17 @@
           "path": "15:0",
           "segments": 18,
           "curves": 8,
-          "perimeter_mm": 255.03692493567502,
-          "minimum_segment_mm": 0.5656737581484287,
+          "perimeter_mm": 255.0369332689701,
+          "minimum_segment_mm": 0.5656903868170909,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "16:0",
-          "segments": 298,
-          "curves": 286,
-          "perimeter_mm": 256.41397673909756,
-          "minimum_segment_mm": 0.16057910262368863,
+          "segments": 260,
+          "curves": 249,
+          "perimeter_mm": 240.3936841839982,
+          "minimum_segment_mm": 0.10228061269263994,
           "original_numerical_notes": [],
           "protected_original": false
         }
@@ -14977,7 +14977,7 @@
       "errors": [],
       "protected_original_findings": [],
       "file": "a3_release/07_len_origin/3T/sheet_01/03_CUT_ONLY.svg",
-      "sha256": "b8e0c89ca2db1b895bd403e227598083b933a6121507d112197c4708a46fc9bb",
+      "sha256": "10053db9355debdcca0d755cb22d82f999b1ffb14baabb2d80f54a9c13620973",
       "sha256_mode": "LF-normalized text"
     },
     {
@@ -14989,8 +14989,8 @@
       "contours": 17,
       "outer_contours": 7,
       "minimum_piece_gap_mm": 3.019475499999999,
-      "segments": 1630,
-      "curves": 1510,
+      "segments": 1552,
+      "curves": 1430,
       "paths": [
         {
           "path": "0:0",
@@ -15014,8 +15014,8 @@
           "path": "2:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.699430693971486,
-          "minimum_segment_mm": 0.5498547793570862,
+          "perimeter_mm": 44.69941630496669,
+          "minimum_segment_mm": 0.5498560400323581,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15023,8 +15023,8 @@
           "path": "3:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941630496669,
-          "minimum_segment_mm": 0.5498560400323581,
+          "perimeter_mm": 44.69941378361643,
+          "minimum_segment_mm": 0.5498548676286692,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15032,8 +15032,8 @@
           "path": "4:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941630496669,
-          "minimum_segment_mm": 0.5498560400323832,
+          "perimeter_mm": 44.69941627364553,
+          "minimum_segment_mm": 0.549845334377066,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15041,8 +15041,8 @@
           "path": "5:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941860638071,
-          "minimum_segment_mm": 0.5498571907394015,
+          "perimeter_mm": 44.699401696143305,
+          "minimum_segment_mm": 0.5498572124509534,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15050,8 +15050,8 @@
           "path": "6:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941640676589,
-          "minimum_segment_mm": 0.549845334377066,
+          "perimeter_mm": 44.6994306939715,
+          "minimum_segment_mm": 0.5498547793570611,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15059,8 +15059,8 @@
           "path": "7:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941378361641,
-          "minimum_segment_mm": 0.549854867628666,
+          "perimeter_mm": 44.6994163049667,
+          "minimum_segment_mm": 0.5498560400323581,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15068,8 +15068,8 @@
           "path": "8:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.6994136305314,
-          "minimum_segment_mm": 0.5498547793576213,
+          "perimeter_mm": 44.69941860638072,
+          "minimum_segment_mm": 0.5498571907393764,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15129,19 +15129,19 @@
         },
         {
           "path": "15:0",
-          "segments": 550,
-          "curves": 541,
-          "perimeter_mm": 391.2148150613118,
-          "minimum_segment_mm": 0.06217545028633981,
+          "segments": 509,
+          "curves": 497,
+          "perimeter_mm": 366.15955784267913,
+          "minimum_segment_mm": 0.10658427124551662,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "16:0",
-          "segments": 297,
-          "curves": 285,
-          "perimeter_mm": 260.4159802120833,
-          "minimum_segment_mm": 0.1605695377031622,
+          "segments": 260,
+          "curves": 249,
+          "perimeter_mm": 244.3982110187545,
+          "minimum_segment_mm": 0.1022998262075409,
           "original_numerical_notes": [],
           "protected_original": false
         }
@@ -15149,7 +15149,7 @@
       "errors": [],
       "protected_original_findings": [],
       "file": "a3_release/07_len_origin/5T/sheet_01/02_MASTER.ai",
-      "sha256": "de2dad23a9cea5eb9e4ed46c030b8585d30712d6aab04a6ab46f4e7fc5c219e7",
+      "sha256": "7e49c6fb49390d06778704a303c19d20a25b1bb325de0e0d598d6f17ac061e24",
       "sha256_mode": "raw bytes"
     },
     {
@@ -15161,8 +15161,8 @@
       "contours": 17,
       "outer_contours": 7,
       "minimum_piece_gap_mm": 3.019475499999999,
-      "segments": 1630,
-      "curves": 1510,
+      "segments": 1552,
+      "curves": 1430,
       "paths": [
         {
           "path": "0:0",
@@ -15186,8 +15186,8 @@
           "path": "2:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.699430693971486,
-          "minimum_segment_mm": 0.5498547793570862,
+          "perimeter_mm": 44.69941630496669,
+          "minimum_segment_mm": 0.5498560400323581,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15195,8 +15195,8 @@
           "path": "3:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941630496669,
-          "minimum_segment_mm": 0.5498560400323581,
+          "perimeter_mm": 44.69941378361643,
+          "minimum_segment_mm": 0.5498548676286692,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15204,8 +15204,8 @@
           "path": "4:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941630496669,
-          "minimum_segment_mm": 0.5498560400323832,
+          "perimeter_mm": 44.69941627364553,
+          "minimum_segment_mm": 0.549845334377066,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15213,8 +15213,8 @@
           "path": "5:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941860638071,
-          "minimum_segment_mm": 0.5498571907394015,
+          "perimeter_mm": 44.699401696143305,
+          "minimum_segment_mm": 0.5498572124509534,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15222,8 +15222,8 @@
           "path": "6:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941640676589,
-          "minimum_segment_mm": 0.549845334377066,
+          "perimeter_mm": 44.6994306939715,
+          "minimum_segment_mm": 0.5498547793570611,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15231,8 +15231,8 @@
           "path": "7:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941378361641,
-          "minimum_segment_mm": 0.549854867628666,
+          "perimeter_mm": 44.6994163049667,
+          "minimum_segment_mm": 0.5498560400323581,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15240,8 +15240,8 @@
           "path": "8:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.6994136305314,
-          "minimum_segment_mm": 0.5498547793576213,
+          "perimeter_mm": 44.69941860638072,
+          "minimum_segment_mm": 0.5498571907393764,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15301,19 +15301,19 @@
         },
         {
           "path": "15:0",
-          "segments": 550,
-          "curves": 541,
-          "perimeter_mm": 391.21485665913053,
-          "minimum_segment_mm": 0.06218688509021002,
+          "segments": 509,
+          "curves": 497,
+          "perimeter_mm": 366.1595679735058,
+          "minimum_segment_mm": 0.10657514116581049,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "16:0",
-          "segments": 297,
-          "curves": 285,
-          "perimeter_mm": 260.41599313080224,
-          "minimum_segment_mm": 0.1605695377031622,
+          "segments": 260,
+          "curves": 249,
+          "perimeter_mm": 244.39822120662845,
+          "minimum_segment_mm": 0.1022998262075409,
           "original_numerical_notes": [],
           "protected_original": false
         }
@@ -15321,7 +15321,7 @@
       "errors": [],
       "protected_original_findings": [],
       "file": "a3_release/07_len_origin/5T/sheet_01/02_MASTER.pdf",
-      "sha256": "62f7a4b1dbc0f2a74ed6305129b13b2297f017ea0d72859308d90b4b3573fee2",
+      "sha256": "b6aec5dfeb3173ef065408f59e684b00b40d852246a7412aff0f2d72fbd3c6e2",
       "sha256_mode": "raw bytes"
     },
     {
@@ -15333,8 +15333,8 @@
       "contours": 17,
       "outer_contours": 7,
       "minimum_piece_gap_mm": 3.019475499999999,
-      "segments": 1630,
-      "curves": 1510,
+      "segments": 1552,
+      "curves": 1430,
       "paths": [
         {
           "path": "0:0",
@@ -15358,8 +15358,8 @@
           "path": "2:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.699430693971486,
-          "minimum_segment_mm": 0.5498547793570862,
+          "perimeter_mm": 44.69941630496669,
+          "minimum_segment_mm": 0.5498560400323581,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15367,8 +15367,8 @@
           "path": "3:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941630496669,
-          "minimum_segment_mm": 0.5498560400323581,
+          "perimeter_mm": 44.69941378361643,
+          "minimum_segment_mm": 0.5498548676286692,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15376,8 +15376,8 @@
           "path": "4:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941630496669,
-          "minimum_segment_mm": 0.5498560400323832,
+          "perimeter_mm": 44.69941627364553,
+          "minimum_segment_mm": 0.549845334377066,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15385,8 +15385,8 @@
           "path": "5:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941860638071,
-          "minimum_segment_mm": 0.5498571907394015,
+          "perimeter_mm": 44.699401696143305,
+          "minimum_segment_mm": 0.5498572124509534,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15394,8 +15394,8 @@
           "path": "6:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941640676589,
-          "minimum_segment_mm": 0.549845334377066,
+          "perimeter_mm": 44.6994306939715,
+          "minimum_segment_mm": 0.5498547793570611,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15403,8 +15403,8 @@
           "path": "7:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941378361641,
-          "minimum_segment_mm": 0.549854867628666,
+          "perimeter_mm": 44.6994163049667,
+          "minimum_segment_mm": 0.5498560400323581,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15412,8 +15412,8 @@
           "path": "8:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.6994136305314,
-          "minimum_segment_mm": 0.5498547793576213,
+          "perimeter_mm": 44.69941860638072,
+          "minimum_segment_mm": 0.5498571907393764,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15473,19 +15473,19 @@
         },
         {
           "path": "15:0",
-          "segments": 550,
-          "curves": 541,
-          "perimeter_mm": 391.2148150613118,
-          "minimum_segment_mm": 0.06217545028633981,
+          "segments": 509,
+          "curves": 497,
+          "perimeter_mm": 366.15955784267913,
+          "minimum_segment_mm": 0.10658427124551662,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "16:0",
-          "segments": 297,
-          "curves": 285,
-          "perimeter_mm": 260.4159802120833,
-          "minimum_segment_mm": 0.1605695377031622,
+          "segments": 260,
+          "curves": 249,
+          "perimeter_mm": 244.3982110187545,
+          "minimum_segment_mm": 0.1022998262075409,
           "original_numerical_notes": [],
           "protected_original": false
         }
@@ -15493,7 +15493,7 @@
       "errors": [],
       "protected_original_findings": [],
       "file": "a3_release/07_len_origin/5T/sheet_01/02_MASTER.vectorcraft",
-      "sha256": "df177fd7594afdd4f352c156686c276ed60d6bbf421c38683363dd46cfd4429a",
+      "sha256": "28ab99352724f0291953eba8b242d7f693592ecc9f28cd9a3a439b7803ff2c3f",
       "sha256_mode": "raw bytes"
     },
     {
@@ -15505,8 +15505,8 @@
       "contours": 17,
       "outer_contours": 7,
       "minimum_piece_gap_mm": 3.019475499999999,
-      "segments": 1630,
-      "curves": 1510,
+      "segments": 1552,
+      "curves": 1430,
       "paths": [
         {
           "path": "0:0",
@@ -15530,8 +15530,8 @@
           "path": "2:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.699430693971486,
-          "minimum_segment_mm": 0.5498547793570862,
+          "perimeter_mm": 44.69941630496669,
+          "minimum_segment_mm": 0.5498560400323581,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15539,8 +15539,8 @@
           "path": "3:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941630496669,
-          "minimum_segment_mm": 0.5498560400323581,
+          "perimeter_mm": 44.69941378361643,
+          "minimum_segment_mm": 0.5498548676286692,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15548,8 +15548,8 @@
           "path": "4:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941630496669,
-          "minimum_segment_mm": 0.5498560400323832,
+          "perimeter_mm": 44.69941627364553,
+          "minimum_segment_mm": 0.549845334377066,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15557,8 +15557,8 @@
           "path": "5:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941860638071,
-          "minimum_segment_mm": 0.5498571907394015,
+          "perimeter_mm": 44.699401696143305,
+          "minimum_segment_mm": 0.5498572124509534,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15566,8 +15566,8 @@
           "path": "6:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941640676589,
-          "minimum_segment_mm": 0.549845334377066,
+          "perimeter_mm": 44.6994306939715,
+          "minimum_segment_mm": 0.5498547793570611,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15575,8 +15575,8 @@
           "path": "7:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941378361641,
-          "minimum_segment_mm": 0.549854867628666,
+          "perimeter_mm": 44.6994163049667,
+          "minimum_segment_mm": 0.5498560400323581,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15584,8 +15584,8 @@
           "path": "8:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.6994136305314,
-          "minimum_segment_mm": 0.5498547793576213,
+          "perimeter_mm": 44.69941860638072,
+          "minimum_segment_mm": 0.5498571907393764,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15645,19 +15645,19 @@
         },
         {
           "path": "15:0",
-          "segments": 550,
-          "curves": 541,
-          "perimeter_mm": 391.21485665913053,
-          "minimum_segment_mm": 0.06218688509021002,
+          "segments": 509,
+          "curves": 497,
+          "perimeter_mm": 366.1595679735058,
+          "minimum_segment_mm": 0.10657514116581049,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "16:0",
-          "segments": 297,
-          "curves": 285,
-          "perimeter_mm": 260.41599313080224,
-          "minimum_segment_mm": 0.1605695377031622,
+          "segments": 260,
+          "curves": 249,
+          "perimeter_mm": 244.39822120662845,
+          "minimum_segment_mm": 0.1022998262075409,
           "original_numerical_notes": [],
           "protected_original": false
         }
@@ -15665,7 +15665,7 @@
       "errors": [],
       "protected_original_findings": [],
       "file": "a3_release/07_len_origin/5T/sheet_01/03_CUT_ONLY.pdf",
-      "sha256": "12de6049d26d657e5917812d2865cf5fa1a8ab4e13915fca5f3289a10a113bd0",
+      "sha256": "3efdce762a628feadbbeb2f1706ea3f70ca1bb9970cc26479a98c7154bce621e",
       "sha256_mode": "raw bytes"
     },
     {
@@ -15677,8 +15677,8 @@
       "contours": 17,
       "outer_contours": 7,
       "minimum_piece_gap_mm": 3.0194754999999986,
-      "segments": 1630,
-      "curves": 1510,
+      "segments": 1552,
+      "curves": 1430,
       "paths": [
         {
           "path": "0:0",
@@ -15702,8 +15702,8 @@
           "path": "2:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69944024820354,
-          "minimum_segment_mm": 0.5498524345422697,
+          "perimeter_mm": 44.69941625911684,
+          "minimum_segment_mm": 0.5498465067586017,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15711,8 +15711,8 @@
           "path": "3:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69941625911684,
-          "minimum_segment_mm": 0.5498465067586017,
+          "perimeter_mm": 44.699409137510074,
+          "minimum_segment_mm": 0.5498453343770503,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15720,8 +15720,8 @@
           "path": "4:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.699430502851214,
-          "minimum_segment_mm": 0.5498536952136166,
+          "perimeter_mm": 44.699432806975196,
+          "minimum_segment_mm": 0.5498476791550597,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15729,8 +15729,8 @@
           "path": "5:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69942587140125,
-          "minimum_segment_mm": 0.549845334377066,
+          "perimeter_mm": 44.699387140478706,
+          "minimum_segment_mm": 0.5498571907913692,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15738,8 +15738,8 @@
           "path": "6:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69943280697518,
-          "minimum_segment_mm": 0.5498476791550723,
+          "perimeter_mm": 44.699437847938526,
+          "minimum_segment_mm": 0.5498619678491515,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15747,8 +15747,8 @@
           "path": "7:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.699437337687534,
-          "minimum_segment_mm": 0.549864379209446,
+          "perimeter_mm": 44.699428102594354,
+          "minimum_segment_mm": 0.5498632285424084,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15756,8 +15756,8 @@
           "path": "8:0",
           "segments": 8,
           "curves": 4,
-          "perimeter_mm": 44.69942100453419,
-          "minimum_segment_mm": 0.54986196784854,
+          "perimeter_mm": 44.699423471208775,
+          "minimum_segment_mm": 0.5498548677552091,
           "original_numerical_notes": [],
           "protected_original": false
         },
@@ -15817,19 +15817,19 @@
         },
         {
           "path": "15:0",
-          "segments": 550,
-          "curves": 541,
-          "perimeter_mm": 391.2147879875676,
-          "minimum_segment_mm": 0.06218050668386345,
+          "segments": 509,
+          "curves": 497,
+          "perimeter_mm": 366.1595332955227,
+          "minimum_segment_mm": 0.10657510366413739,
           "original_numerical_notes": [],
           "protected_original": false
         },
         {
           "path": "16:0",
-          "segments": 297,
-          "curves": 285,
-          "perimeter_mm": 260.4159622139387,
-          "minimum_segment_mm": 0.16056914506336015,
+          "segments": 260,
+          "curves": 249,
+          "perimeter_mm": 244.398190255187,
+          "minimum_segment_mm": 0.10229934125297246,
           "original_numerical_notes": [],
           "protected_original": false
         }
@@ -15837,7 +15837,7 @@
       "errors": [],
       "protected_original_findings": [],
       "file": "a3_release/07_len_origin/5T/sheet_01/03_CUT_ONLY.svg",
-      "sha256": "71fef5e7c7db9f934e0d020feb325039f2d52bb6070cbb0c2e50571eb5479530",
+      "sha256": "d5ddb3e7daf7b95ff289a876a657deba3aeb9e8cda5e745ee249d03387c476f6",
       "sha256_mode": "LF-normalized text"
     }
   ],
@@ -16424,7 +16424,7 @@
       ],
       "masters_commit": "73a282329ebfe1fd46aa17fa23b79383c18440fd",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V2 masters (commit 73a2823, local, never pushed as a release): one back panel, 1.0 mm rim and see-through preview. Its composition is the owner's preferred design and the base of V4, V6, V7, V8, V9, V10 and V11 (the V2 masters themselves were never gated as a release; V6 re-registers the same composition with the tree printed diagonally the right way and Len shown whole)."
+      "reason": "Len ORIGIN V2 masters (commit 73a2823, local, never pushed as a release): one back panel, 1.0 mm rim and see-through preview. Its composition is the owner's preferred design and the base of V4, V6, V7, V8, V9, V10, V11 and V12 (the V2 masters themselves were never gated as a release; V6 re-registers the same composition with the tree printed diagonally the right way and Len shown whole)."
     },
     {
       "commit": "657a4846ad78f481a2a64e10f496ba26291aefdc",
@@ -16448,7 +16448,7 @@
       "masters_commit": "a2a83cd9d70a317acf075caccf3118374421d028",
       "registration_commit": "84be30ca4085c295d211f5a96ff807f63fcabfca",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V4 masters (commit a2a83cd, release registration 84be30c; pushed to after_days/sleeg only, never to main/output_len): the V2 design with the blossom tree printed into the back panel (but rotated the wrong way by a builder sign error) and Len cropped at the seat line. The owner wants exactly two changes on V4 - the cropping fixed and the tree diagonal like the concept - which V6 applied; V4 was superseded by V5, V6, V7, V8, V9, V10 and then V11 before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V4 masters (commit a2a83cd, release registration 84be30c; pushed to after_days/sleeg only, never to main/output_len): the V2 design with the blossom tree printed into the back panel (but rotated the wrong way by a builder sign error) and Len cropped at the seat line. The owner wants exactly two changes on V4 - the cropping fixed and the tree diagonal like the concept - which V6 applied; V4 was superseded by V5, V6, V7, V8, V9, V10, V11 and then V12 before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "c91c4a492c6b8d9dd03e148b04d4ab898ec67ff2",
@@ -16472,7 +16472,7 @@
       "masters_commit": "62963a8a8a8684a4bff3f16debdd52f3ca4519e7",
       "registration_commit": "b40cd6b83c4bd1f3e34a232e8ff702e1983c938d",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V6 masters (commit 62963a8, release registration b40cd6b; pushed to after_days/sleeg only, never to main/output_len): the V4 design with Len shown whole and the blossom tree printed into the back panel leaning up to the right (35 deg clockwise, 100 mm). The owner then decided the tree must be separate assets (\"벚꽃하고 나무는 별도 에셋으로 분리해줘\"), so V6 was superseded by V7 (the tree as its own wood cut piece plus six pink blossom cluster plates on clear stems) and then by V8, V9, V10 and V11 before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V6 masters (commit 62963a8, release registration b40cd6b; pushed to after_days/sleeg only, never to main/output_len): the V4 design with Len shown whole and the blossom tree printed into the back panel leaning up to the right (35 deg clockwise, 100 mm). The owner then decided the tree must be separate assets (\"벚꽃하고 나무는 별도 에셋으로 분리해줘\"), so V6 was superseded by V7 (the tree as its own wood cut piece plus six pink blossom cluster plates on clear stems) and then by V8, V9, V10, V11 and V12 before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "3a0d70faa403b1559d2f72732d8c25befc455adb",
@@ -16484,7 +16484,7 @@
       "masters_commit": "e8a480e61fa3a534d72a6acf0126a318195d812b",
       "registration_commit": "3a0d70faa403b1559d2f72732d8c25befc455adb",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V7 masters (commit e8a480e, release registration 3a0d70f; pushed to after_days/sleeg only, never to main/output_len): the blossom tree split into a wood cut piece plus six pink blossom cluster plates on clear stems, the lattice doors still printed flat on the back panel. The owner corrected the design (\"벚꽃-나무는 하나여야지\" - the blossom tree must be ONE piece; \"저 문\" - the assets he wanted separate are the doors), so V7 was superseded by V8 (one-piece tree with real cut-out openings, two lattice door plates, sky extended into the former door zones) and then by V9, V10 and V11 before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V7 masters (commit e8a480e, release registration 3a0d70f; pushed to after_days/sleeg only, never to main/output_len): the blossom tree split into a wood cut piece plus six pink blossom cluster plates on clear stems, the lattice doors still printed flat on the back panel. The owner corrected the design (\"벚꽃-나무는 하나여야지\" - the blossom tree must be ONE piece; \"저 문\" - the assets he wanted separate are the doors), so V7 was superseded by V8 (one-piece tree with real cut-out openings, two lattice door plates, sky extended into the former door zones) and then by V9, V10, V11 and V12 before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "268357cd5c6811d8699a91887b1176d259b8343c",
@@ -16496,7 +16496,7 @@
       "masters_commit": "13a36350f91cbab02a4916746e64eaaafc24f481",
       "registration_commit": "268357cd5c6811d8699a91887b1176d259b8343c",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V8 masters (commit 13a3635, release registration 268357c; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree with real cut-out openings at 88 mm art standing behind Len (trunk at scene x 131, canopy crossing behind her), the two lattice door plates at 85 mm art (cut tops 87.45 mm above the base top, shorter than the back panel's 92.0 mm). The owner's final tweaks (\"마지막 수정 문하고 배경 높이만 좀 맞춰주고 벛꽃나무는 문하고 캐릭터사이 왼쪽으로 빼봐\" - match the door and backdrop heights; pull the blossom tree out to the left, between the door and the character) superseded it by V9 (doors at 89.57 mm art with their cut tops level with the back panel; the same one-piece tree at 56.0 mm art in the gap between the left door and Len, trunk at scene x 96) and then by V10 (the same tree restored past its V8 size and grown to 103.5 mm art, its cut top on the shared 92.0 mm door/backdrop line) and then by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art so its top sits below that line) before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V8 masters (commit 13a3635, release registration 268357c; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree with real cut-out openings at 88 mm art standing behind Len (trunk at scene x 131, canopy crossing behind her), the two lattice door plates at 85 mm art (cut tops 87.45 mm above the base top, shorter than the back panel's 92.0 mm). The owner's final tweaks (\"마지막 수정 문하고 배경 높이만 좀 맞춰주고 벛꽃나무는 문하고 캐릭터사이 왼쪽으로 빼봐\" - match the door and backdrop heights; pull the blossom tree out to the left, between the door and the character) superseded it by V9 (doors at 89.57 mm art with their cut tops level with the back panel; the same one-piece tree at 56.0 mm art in the gap between the left door and Len, trunk at scene x 96) and then by V10 (the same tree restored past its V8 size and grown to 103.5 mm art, its cut top on the shared 92.0 mm door/backdrop line) and then by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art so its top sits below that line) and then by V12 (the serpent and Len nudged 3.0 mm further right and shrunk, the same tree moved behind the doors) before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "3183a13b1016ff506acb2efec0bf59350eb88674",
@@ -16508,7 +16508,7 @@
       "masters_commit": "43c04f681a5681a7c8e602bd2e59538ed24a7c59",
       "registration_commit": "3183a13b1016ff506acb2efec0bf59350eb88674",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V9 masters (commit 43c04f6, release registration 3183a13; pushed to after_days/sleeg only, never to main/output_len): both lattice door plates at 89.57 mm art with their cut tops level with the back panel (92.0 mm above the base top), the one-piece tree shrunk to 56.0 mm art (cut top 50.7 mm above the base top) standing in the gap between the left door and Len with 1 mm from both cuts. The owner's request (\"나무 사이즈 복원하고 문그림하고 배경의 높이가 맞을때까지만 키워\" - restore the tree's size and grow it only up to the height where the door art and the backdrop line up) superseded it by V10 (the same one-piece tree restored past its V8 size and grown to 103.5 mm art so its cut top stands on the shared 92.0 mm line, trunk base still at scene x 96; at that size its canopy sits behind the serpent, Len's left edge and the left door's top-right corner across rows) before publication; V10 was itself superseded by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art). kept for before/after review only."
+      "reason": "Len ORIGIN V9 masters (commit 43c04f6, release registration 3183a13; pushed to after_days/sleeg only, never to main/output_len): both lattice door plates at 89.57 mm art with their cut tops level with the back panel (92.0 mm above the base top), the one-piece tree shrunk to 56.0 mm art (cut top 50.7 mm above the base top) standing in the gap between the left door and Len with 1 mm from both cuts. The owner's request (\"나무 사이즈 복원하고 문그림하고 배경의 높이가 맞을때까지만 키워\" - restore the tree's size and grow it only up to the height where the door art and the backdrop line up) superseded it by V10 (the same one-piece tree restored past its V8 size and grown to 103.5 mm art so its cut top stands on the shared 92.0 mm line, trunk base still at scene x 96; at that size its canopy sits behind the serpent, Len's left edge and the left door's top-right corner across rows) before publication; V10 was itself superseded by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art) and then by V12 (the serpent and Len nudged 3.0 mm further right and shrunk, the tree moved behind the doors). kept for before/after review only."
     },
     {
       "commit": "7724304de8b2e38900e617a7a5e0b009ac9982cf",
@@ -16520,7 +16520,19 @@
       "masters_commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
       "registration_commit": "7724304de8b2e38900e617a7a5e0b009ac9982cf",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V10 masters (commit 1ca74fc, release registration 7724304; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree restored past its V8 size and grown to 103.5 mm art (1.176x the V8 88 mm) until its cut top stood on the shared door/backdrop top line (91.99 mm above the base top, 94.99 mm assembled; the doors and back panel at 92.0 / 95.0), the trunk base at scene x 96 on row 31, alone on its row, with front-view cross-row overlaps behind the serpent (24.9 % of its cut), Len's left edge (10.1 %) and the left door's top-right corner; serpent at x 115 and Len at x 170 as V4-V9. The owner's request (\"뱀하고 렌 오른쪽으로 조금만 밀고 벚꽃나무 조금만 줄이자\" - push the serpent and Len slightly to the right and shrink the cherry tree a little) superseded it by V11 (the serpent and Len shifted 3.5 mm right together with only their base slots moving, Len's printed ink keeping 1.42 mm clear of the right door's ink, and the same tree shrunk to 93.0 mm art = 0.899x, its cut top 9.3 mm below the shared line). Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V10 masters (commit 1ca74fc, release registration 7724304; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree restored past its V8 size and grown to 103.5 mm art (1.176x the V8 88 mm) until its cut top stood on the shared door/backdrop top line (91.99 mm above the base top, 94.99 mm assembled; the doors and back panel at 92.0 / 95.0), the trunk base at scene x 96 on row 31, alone on its row, with front-view cross-row overlaps behind the serpent (24.9 % of its cut), Len's left edge (10.1 %) and the left door's top-right corner; serpent at x 115 and Len at x 170 as V4-V9. The owner's request (\"뱀하고 렌 오른쪽으로 조금만 밀고 벚꽃나무 조금만 줄이자\" - push the serpent and Len slightly to the right and shrink the cherry tree a little) superseded it by V11 (the serpent and Len shifted 3.5 mm right together with only their base slots moving, Len's printed ink keeping 1.42 mm clear of the right door's ink, and the same tree shrunk to 93.0 mm art = 0.899x, its cut top 9.3 mm below the shared line) and then by V12 (the serpent and Len nudged 3.0 mm further right and shrunk to 51.5 / 78.5 mm art, the unchanged tree moved behind the doors to row 52.5). Masters and preview stay retrievable at the masters commit."
+    },
+    {
+      "commit": "26ceb031007eb2fdc4f1344a7d3f0123f3afa9c9",
+      "revision": "A3-2026-11-28-len-origin-v11",
+      "groups": [
+        "07_len_origin/3T",
+        "07_len_origin/5T"
+      ],
+      "masters_commit": "b776f6c88cecf7aafb9bbb60f45dbf10fe02462f",
+      "registration_commit": "26ceb031007eb2fdc4f1344a7d3f0123f3afa9c9",
+      "status": "superseded_before_publication",
+      "reason": "Len ORIGIN V11 masters (commit b776f6c, release registration 26ceb03; pushed to after_days/sleeg only, never to main/output_len): the serpent and Len shifted 3.5 mm right together (snake x 115 -> 118.5, character x 170 -> 173.5, rows 23/12 and their 55 mm tab-axis spacing kept, the standee plates byte-identical to V10 with only their two base slots moving, Len's printed ink keeping 1.42 mm of sky from the right door's ink), the one-piece tree shrunk to 93.0 mm art (0.899x the V10 103.5 mm, 1.057x the V8 88 mm) so its cut top stands 9.14 mm below the shared door/backdrop top line (82.86 mm above the base top, 85.86 mm assembled), the trunk base at scene x 96 on row 31, alone on its row; rows 12/23/31/47/56; the one-piece print inset widened 0.6 -> 0.65 mm for the 0.5 mm ink-to-cut check margin. The owner's request (\"조금더 렌하고 뱀이 오른쪽 + 사이즈 살짝 줄여 / 그리고 벛꽃 나무가 문 뒤로가게 조정\" - push Len and the serpent a bit further right, shrink them a little, and put the cherry tree behind the doors) superseded it by V12 (the serpent and Len shifted another 3.0 mm right to x 121.5/176.5 and shrunk to 51.5/78.5 mm art with the 18 mm tabs, 18.8 mm slots, 12.25 mm riser width and 1.0 mm rims unscaled, Len's printed ink 0.75 mm clear of the right door's on the 0.25 mm ink grid, and the unchanged tree moved from row 31 to row 52.5 BEHIND the doors with the back panel's three slots moved from row 56 to 58 so the 5 mm thick tree plate fits between the doors and the panel at 5T with 0.5 mm of air on each side). Masters and preview stay retrievable at the masters commit."
     }
   ],
   "retired_archive": {
@@ -16638,7 +16650,7 @@
         ],
         "masters_commit": "73a282329ebfe1fd46aa17fa23b79383c18440fd",
         "status": "superseded_before_publication",
-        "reason": "Len ORIGIN V2 masters (commit 73a2823, local, never pushed as a release): one back panel, 1.0 mm rim and see-through preview. Its composition is the owner's preferred design and the base of V4, V6, V7, V8, V9, V10 and V11 (the V2 masters themselves were never gated as a release; V6 re-registers the same composition with the tree printed diagonally the right way and Len shown whole)."
+        "reason": "Len ORIGIN V2 masters (commit 73a2823, local, never pushed as a release): one back panel, 1.0 mm rim and see-through preview. Its composition is the owner's preferred design and the base of V4, V6, V7, V8, V9, V10, V11 and V12 (the V2 masters themselves were never gated as a release; V6 re-registers the same composition with the tree printed diagonally the right way and Len shown whole)."
       },
       {
         "commit": "657a4846ad78f481a2a64e10f496ba26291aefdc",
@@ -16686,7 +16698,7 @@
         "masters_commit": "62963a8a8a8684a4bff3f16debdd52f3ca4519e7",
         "registration_commit": "b40cd6b83c4bd1f3e34a232e8ff702e1983c938d",
         "status": "superseded_before_publication",
-        "reason": "Len ORIGIN V6 masters (commit 62963a8, release registration b40cd6b; pushed to after_days/sleeg only, never to main/output_len): the V4 design with Len shown whole and the blossom tree printed into the back panel leaning up to the right (35 deg clockwise, 100 mm). The owner then decided the tree must be separate assets (\"벚꽃하고 나무는 별도 에셋으로 분리해줘\"), so V6 was superseded by V7 (the tree as its own wood cut piece plus six pink blossom cluster plates on clear stems) and then by V8, V9, V10 and V11 before publication. Masters and preview stay retrievable at the masters commit."
+        "reason": "Len ORIGIN V6 masters (commit 62963a8, release registration b40cd6b; pushed to after_days/sleeg only, never to main/output_len): the V4 design with Len shown whole and the blossom tree printed into the back panel leaning up to the right (35 deg clockwise, 100 mm). The owner then decided the tree must be separate assets (\"벚꽃하고 나무는 별도 에셋으로 분리해줘\"), so V6 was superseded by V7 (the tree as its own wood cut piece plus six pink blossom cluster plates on clear stems) and then by V8, V9, V10, V11 and V12 before publication. Masters and preview stay retrievable at the masters commit."
       },
       {
         "commit": "3a0d70faa403b1559d2f72732d8c25befc455adb",
@@ -16698,7 +16710,7 @@
         "masters_commit": "e8a480e61fa3a534d72a6acf0126a318195d812b",
         "registration_commit": "3a0d70faa403b1559d2f72732d8c25befc455adb",
         "status": "superseded_before_publication",
-        "reason": "Len ORIGIN V7 masters (commit e8a480e, release registration 3a0d70f; pushed to after_days/sleeg only, never to main/output_len): the blossom tree split into a wood cut piece plus six pink blossom cluster plates on clear stems, the lattice doors still printed flat on the back panel. The owner corrected the design (\"벚꽃-나무는 하나여야지\" - the blossom tree must be ONE piece; \"저 문\" - the assets he wanted separate are the doors), so V7 was superseded by V8 (one-piece tree with real cut-out openings, two lattice door plates, sky extended into the former door zones) and then by V9, V10 and V11 before publication. Masters and preview stay retrievable at the masters commit."
+        "reason": "Len ORIGIN V7 masters (commit e8a480e, release registration 3a0d70f; pushed to after_days/sleeg only, never to main/output_len): the blossom tree split into a wood cut piece plus six pink blossom cluster plates on clear stems, the lattice doors still printed flat on the back panel. The owner corrected the design (\"벚꽃-나무는 하나여야지\" - the blossom tree must be ONE piece; \"저 문\" - the assets he wanted separate are the doors), so V7 was superseded by V8 (one-piece tree with real cut-out openings, two lattice door plates, sky extended into the former door zones) and then by V9, V10, V11 and V12 before publication. Masters and preview stay retrievable at the masters commit."
       },
       {
         "commit": "268357cd5c6811d8699a91887b1176d259b8343c",
@@ -16710,7 +16722,7 @@
         "masters_commit": "13a36350f91cbab02a4916746e64eaaafc24f481",
         "registration_commit": "268357cd5c6811d8699a91887b1176d259b8343c",
         "status": "superseded_before_publication",
-        "reason": "Len ORIGIN V8 masters (commit 13a3635, release registration 268357c; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree with real cut-out openings at 88 mm art standing behind Len (trunk at scene x 131, canopy crossing behind her), the two lattice door plates at 85 mm art (cut tops 87.45 mm above the base top, shorter than the back panel's 92.0 mm). The owner's final tweaks (\"마지막 수정 문하고 배경 높이만 좀 맞춰주고 벛꽃나무는 문하고 캐릭터사이 왼쪽으로 빼봐\" - match the door and backdrop heights; pull the blossom tree out to the left, between the door and the character) superseded it by V9 (doors at 89.57 mm art with their cut tops level with the back panel; the same one-piece tree at 56.0 mm art in the gap between the left door and Len, trunk at scene x 96) and then by V10 (the same tree restored past its V8 size and grown to 103.5 mm art, its cut top on the shared 92.0 mm door/backdrop line) and then by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art so its top sits below that line) before publication. Masters and preview stay retrievable at the masters commit."
+        "reason": "Len ORIGIN V8 masters (commit 13a3635, release registration 268357c; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree with real cut-out openings at 88 mm art standing behind Len (trunk at scene x 131, canopy crossing behind her), the two lattice door plates at 85 mm art (cut tops 87.45 mm above the base top, shorter than the back panel's 92.0 mm). The owner's final tweaks (\"마지막 수정 문하고 배경 높이만 좀 맞춰주고 벛꽃나무는 문하고 캐릭터사이 왼쪽으로 빼봐\" - match the door and backdrop heights; pull the blossom tree out to the left, between the door and the character) superseded it by V9 (doors at 89.57 mm art with their cut tops level with the back panel; the same one-piece tree at 56.0 mm art in the gap between the left door and Len, trunk at scene x 96) and then by V10 (the same tree restored past its V8 size and grown to 103.5 mm art, its cut top on the shared 92.0 mm door/backdrop line) and then by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art so its top sits below that line) and then by V12 (the serpent and Len nudged 3.0 mm further right and shrunk, the same tree moved behind the doors) before publication. Masters and preview stay retrievable at the masters commit."
       },
       {
         "commit": "3183a13b1016ff506acb2efec0bf59350eb88674",
@@ -16722,7 +16734,7 @@
         "masters_commit": "43c04f681a5681a7c8e602bd2e59538ed24a7c59",
         "registration_commit": "3183a13b1016ff506acb2efec0bf59350eb88674",
         "status": "superseded_before_publication",
-        "reason": "Len ORIGIN V9 masters (commit 43c04f6, release registration 3183a13; pushed to after_days/sleeg only, never to main/output_len): both lattice door plates at 89.57 mm art with their cut tops level with the back panel (92.0 mm above the base top), the one-piece tree shrunk to 56.0 mm art (cut top 50.7 mm above the base top) standing in the gap between the left door and Len with 1 mm from both cuts. The owner's request (\"나무 사이즈 복원하고 문그림하고 배경의 높이가 맞을때까지만 키워\" - restore the tree's size and grow it only up to the height where the door art and the backdrop line up) superseded it by V10 (the same one-piece tree restored past its V8 size and grown to 103.5 mm art so its cut top stands on the shared 92.0 mm line, trunk base still at scene x 96; at that size its canopy sits behind the serpent, Len's left edge and the left door's top-right corner across rows) before publication; V10 was itself superseded by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art). kept for before/after review only."
+        "reason": "Len ORIGIN V9 masters (commit 43c04f6, release registration 3183a13; pushed to after_days/sleeg only, never to main/output_len): both lattice door plates at 89.57 mm art with their cut tops level with the back panel (92.0 mm above the base top), the one-piece tree shrunk to 56.0 mm art (cut top 50.7 mm above the base top) standing in the gap between the left door and Len with 1 mm from both cuts. The owner's request (\"나무 사이즈 복원하고 문그림하고 배경의 높이가 맞을때까지만 키워\" - restore the tree's size and grow it only up to the height where the door art and the backdrop line up) superseded it by V10 (the same one-piece tree restored past its V8 size and grown to 103.5 mm art so its cut top stands on the shared 92.0 mm line, trunk base still at scene x 96; at that size its canopy sits behind the serpent, Len's left edge and the left door's top-right corner across rows) before publication; V10 was itself superseded by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art) and then by V12 (the serpent and Len nudged 3.0 mm further right and shrunk, the tree moved behind the doors). kept for before/after review only."
       },
       {
         "commit": "7724304de8b2e38900e617a7a5e0b009ac9982cf",
@@ -16734,7 +16746,19 @@
         "masters_commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
         "registration_commit": "7724304de8b2e38900e617a7a5e0b009ac9982cf",
         "status": "superseded_before_publication",
-        "reason": "Len ORIGIN V10 masters (commit 1ca74fc, release registration 7724304; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree restored past its V8 size and grown to 103.5 mm art (1.176x the V8 88 mm) until its cut top stood on the shared door/backdrop top line (91.99 mm above the base top, 94.99 mm assembled; the doors and back panel at 92.0 / 95.0), the trunk base at scene x 96 on row 31, alone on its row, with front-view cross-row overlaps behind the serpent (24.9 % of its cut), Len's left edge (10.1 %) and the left door's top-right corner; serpent at x 115 and Len at x 170 as V4-V9. The owner's request (\"뱀하고 렌 오른쪽으로 조금만 밀고 벚꽃나무 조금만 줄이자\" - push the serpent and Len slightly to the right and shrink the cherry tree a little) superseded it by V11 (the serpent and Len shifted 3.5 mm right together with only their base slots moving, Len's printed ink keeping 1.42 mm clear of the right door's ink, and the same tree shrunk to 93.0 mm art = 0.899x, its cut top 9.3 mm below the shared line). Masters and preview stay retrievable at the masters commit."
+        "reason": "Len ORIGIN V10 masters (commit 1ca74fc, release registration 7724304; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree restored past its V8 size and grown to 103.5 mm art (1.176x the V8 88 mm) until its cut top stood on the shared door/backdrop top line (91.99 mm above the base top, 94.99 mm assembled; the doors and back panel at 92.0 / 95.0), the trunk base at scene x 96 on row 31, alone on its row, with front-view cross-row overlaps behind the serpent (24.9 % of its cut), Len's left edge (10.1 %) and the left door's top-right corner; serpent at x 115 and Len at x 170 as V4-V9. The owner's request (\"뱀하고 렌 오른쪽으로 조금만 밀고 벚꽃나무 조금만 줄이자\" - push the serpent and Len slightly to the right and shrink the cherry tree a little) superseded it by V11 (the serpent and Len shifted 3.5 mm right together with only their base slots moving, Len's printed ink keeping 1.42 mm clear of the right door's ink, and the same tree shrunk to 93.0 mm art = 0.899x, its cut top 9.3 mm below the shared line) and then by V12 (the serpent and Len nudged 3.0 mm further right and shrunk to 51.5 / 78.5 mm art, the unchanged tree moved behind the doors to row 52.5). Masters and preview stay retrievable at the masters commit."
+      },
+      {
+        "commit": "26ceb031007eb2fdc4f1344a7d3f0123f3afa9c9",
+        "revision": "A3-2026-11-28-len-origin-v11",
+        "groups": [
+          "07_len_origin/3T",
+          "07_len_origin/5T"
+        ],
+        "masters_commit": "b776f6c88cecf7aafb9bbb60f45dbf10fe02462f",
+        "registration_commit": "26ceb031007eb2fdc4f1344a7d3f0123f3afa9c9",
+        "status": "superseded_before_publication",
+        "reason": "Len ORIGIN V11 masters (commit b776f6c, release registration 26ceb03; pushed to after_days/sleeg only, never to main/output_len): the serpent and Len shifted 3.5 mm right together (snake x 115 -> 118.5, character x 170 -> 173.5, rows 23/12 and their 55 mm tab-axis spacing kept, the standee plates byte-identical to V10 with only their two base slots moving, Len's printed ink keeping 1.42 mm of sky from the right door's ink), the one-piece tree shrunk to 93.0 mm art (0.899x the V10 103.5 mm, 1.057x the V8 88 mm) so its cut top stands 9.14 mm below the shared door/backdrop top line (82.86 mm above the base top, 85.86 mm assembled), the trunk base at scene x 96 on row 31, alone on its row; rows 12/23/31/47/56; the one-piece print inset widened 0.6 -> 0.65 mm for the 0.5 mm ink-to-cut check margin. The owner's request (\"조금더 렌하고 뱀이 오른쪽 + 사이즈 살짝 줄여 / 그리고 벛꽃 나무가 문 뒤로가게 조정\" - push Len and the serpent a bit further right, shrink them a little, and put the cherry tree behind the doors) superseded it by V12 (the serpent and Len shifted another 3.0 mm right to x 121.5/176.5 and shrunk to 51.5/78.5 mm art with the 18 mm tabs, 18.8 mm slots, 12.25 mm riser width and 1.0 mm rims unscaled, Len's printed ink 0.75 mm clear of the right door's on the 0.25 mm ink grid, and the unchanged tree moved from row 31 to row 52.5 BEHIND the doors with the back panel's three slots moved from row 56 to 58 so the 5 mm thick tree plate fits between the doors and the panel at 5T with 0.5 mm of air on each side). Masters and preview stay retrievable at the masters commit."
       }
     ],
     "retired_package_files": [
