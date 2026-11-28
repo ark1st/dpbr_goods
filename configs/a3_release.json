@@ -1,5 +1,5 @@
 {
-  "revision": "A3-2026-11-28-len-origin-v10",
+  "revision": "A3-2026-11-28-len-origin-v11",
   "canvas_mm": [
     420,
     297
@@ -154,28 +154,28 @@
       "git_path": "snapshots/len_pad_bud_guard/output/len_diorama_pad_v1/5T/03_CUT_ONLY.pdf"
     },
     {
-      "file": "output/len_diorama_origin_v10/3T/02_MASTER.ai",
-      "commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
-      "sha256": "c5aed7dd155cde10b8c6a3d0746b5bc564e41de962cc25b15f0166a2c103d9d2",
-      "git_path": "output/len_diorama_origin_v10/3T/02_MASTER.ai"
+      "file": "output/len_diorama_origin_v11/3T/02_MASTER.ai",
+      "commit": "b776f6c88cecf7aafb9bbb60f45dbf10fe02462f",
+      "sha256": "6398ff9f0815b07ca01e6210fdad95351503c43c8a0aa7973ee30530dc09bddb",
+      "git_path": "output/len_diorama_origin_v11/3T/02_MASTER.ai"
     },
     {
-      "file": "output/len_diorama_origin_v10/3T/03_CUT_ONLY.pdf",
-      "commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
-      "sha256": "e635dde0d604a43285a27b4468a01cc48a538272934d7ff1f0f9181c3634eb75",
-      "git_path": "output/len_diorama_origin_v10/3T/03_CUT_ONLY.pdf"
+      "file": "output/len_diorama_origin_v11/3T/03_CUT_ONLY.pdf",
+      "commit": "b776f6c88cecf7aafb9bbb60f45dbf10fe02462f",
+      "sha256": "b9a11f9190c4913da48394ca851ce3458e09d2a13b93f21b0e2c64dcc0b3701d",
+      "git_path": "output/len_diorama_origin_v11/3T/03_CUT_ONLY.pdf"
     },
     {
-      "file": "output/len_diorama_origin_v10/5T/02_MASTER.ai",
-      "commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
-      "sha256": "4d068ceceb83f94442658e99473a75facfd8c4a440d7349d0d207bfa2bd7c02e",
-      "git_path": "output/len_diorama_origin_v10/5T/02_MASTER.ai"
+      "file": "output/len_diorama_origin_v11/5T/02_MASTER.ai",
+      "commit": "b776f6c88cecf7aafb9bbb60f45dbf10fe02462f",
+      "sha256": "cfb71ceb021a718de0a88c00016a46f4acf9ecdec50f1e17a077fee3a87a2fd9",
+      "git_path": "output/len_diorama_origin_v11/5T/02_MASTER.ai"
     },
     {
-      "file": "output/len_diorama_origin_v10/5T/03_CUT_ONLY.pdf",
-      "commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
-      "sha256": "5b90bb54bb567b7990650ee03c56428dbf81d5353b9ca853140ec388b5ec3745",
-      "git_path": "output/len_diorama_origin_v10/5T/03_CUT_ONLY.pdf"
+      "file": "output/len_diorama_origin_v11/5T/03_CUT_ONLY.pdf",
+      "commit": "b776f6c88cecf7aafb9bbb60f45dbf10fe02462f",
+      "sha256": "51088f9f1d04f85ef96d59bc6136e5ddab01fc9ece968285418b46b386b7be53",
+      "git_path": "output/len_diorama_origin_v11/5T/03_CUT_ONLY.pdf"
     }
   ],
   "cadena_source_part_ids": [
@@ -251,7 +251,7 @@
       ],
       "masters_commit": "73a282329ebfe1fd46aa17fa23b79383c18440fd",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V2 masters (commit 73a2823, local, never pushed as a release): one back panel, 1.0 mm rim and see-through preview. Its composition is the owner's preferred design and the base of V4, V6, V7, V8, V9 and V10 (the V2 masters themselves were never gated as a release; V6 re-registers the same composition with the tree printed diagonally the right way and Len shown whole)."
+      "reason": "Len ORIGIN V2 masters (commit 73a2823, local, never pushed as a release): one back panel, 1.0 mm rim and see-through preview. Its composition is the owner's preferred design and the base of V4, V6, V7, V8, V9, V10 and V11 (the V2 masters themselves were never gated as a release; V6 re-registers the same composition with the tree printed diagonally the right way and Len shown whole)."
     },
     {
       "commit": "657a4846ad78f481a2a64e10f496ba26291aefdc",
@@ -275,7 +275,7 @@
       "masters_commit": "a2a83cd9d70a317acf075caccf3118374421d028",
       "registration_commit": "84be30ca4085c295d211f5a96ff807f63fcabfca",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V4 masters (commit a2a83cd, release registration 84be30c; pushed to after_days/sleeg only, never to main/output_len): the V2 design with the blossom tree printed into the back panel (but rotated the wrong way by a builder sign error) and Len cropped at the seat line. The owner wants exactly two changes on V4 - the cropping fixed and the tree diagonal like the concept - which V6 applied; V4 was superseded by V5, V6, V7, V8, V9 and then V10 before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V4 masters (commit a2a83cd, release registration 84be30c; pushed to after_days/sleeg only, never to main/output_len): the V2 design with the blossom tree printed into the back panel (but rotated the wrong way by a builder sign error) and Len cropped at the seat line. The owner wants exactly two changes on V4 - the cropping fixed and the tree diagonal like the concept - which V6 applied; V4 was superseded by V5, V6, V7, V8, V9, V10 and then V11 before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "c91c4a492c6b8d9dd03e148b04d4ab898ec67ff2",
@@ -299,7 +299,7 @@
       "masters_commit": "62963a8a8a8684a4bff3f16debdd52f3ca4519e7",
       "registration_commit": "b40cd6b83c4bd1f3e34a232e8ff702e1983c938d",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V6 masters (commit 62963a8, release registration b40cd6b; pushed to after_days/sleeg only, never to main/output_len): the V4 design with Len shown whole and the blossom tree printed into the back panel leaning up to the right (35 deg clockwise, 100 mm). The owner then decided the tree must be separate assets (\"벚꽃하고 나무는 별도 에셋으로 분리해줘\"), so V6 was superseded by V7 (the tree as its own wood cut piece plus six pink blossom cluster plates on clear stems) and then by V8, V9 and V10 before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V6 masters (commit 62963a8, release registration b40cd6b; pushed to after_days/sleeg only, never to main/output_len): the V4 design with Len shown whole and the blossom tree printed into the back panel leaning up to the right (35 deg clockwise, 100 mm). The owner then decided the tree must be separate assets (\"벚꽃하고 나무는 별도 에셋으로 분리해줘\"), so V6 was superseded by V7 (the tree as its own wood cut piece plus six pink blossom cluster plates on clear stems) and then by V8, V9, V10 and V11 before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "3a0d70faa403b1559d2f72732d8c25befc455adb",
@@ -311,7 +311,7 @@
       "masters_commit": "e8a480e61fa3a534d72a6acf0126a318195d812b",
       "registration_commit": "3a0d70faa403b1559d2f72732d8c25befc455adb",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V7 masters (commit e8a480e, release registration 3a0d70f; pushed to after_days/sleeg only, never to main/output_len): the blossom tree split into a wood cut piece plus six pink blossom cluster plates on clear stems, the lattice doors still printed flat on the back panel. The owner corrected the design (\"벚꽃-나무는 하나여야지\" - the blossom tree must be ONE piece; \"저 문\" - the assets he wanted separate are the doors), so V7 was superseded by V8 (one-piece tree with real cut-out openings, two lattice door plates, sky extended into the former door zones) and then by V9 and V10 before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V7 masters (commit e8a480e, release registration 3a0d70f; pushed to after_days/sleeg only, never to main/output_len): the blossom tree split into a wood cut piece plus six pink blossom cluster plates on clear stems, the lattice doors still printed flat on the back panel. The owner corrected the design (\"벚꽃-나무는 하나여야지\" - the blossom tree must be ONE piece; \"저 문\" - the assets he wanted separate are the doors), so V7 was superseded by V8 (one-piece tree with real cut-out openings, two lattice door plates, sky extended into the former door zones) and then by V9, V10 and V11 before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "268357cd5c6811d8699a91887b1176d259b8343c",
@@ -323,7 +323,7 @@
       "masters_commit": "13a36350f91cbab02a4916746e64eaaafc24f481",
       "registration_commit": "268357cd5c6811d8699a91887b1176d259b8343c",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V8 masters (commit 13a3635, release registration 268357c; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree with real cut-out openings at 88 mm art standing behind Len (trunk at scene x 131, canopy crossing behind her), the two lattice door plates at 85 mm art (cut tops 87.45 mm above the base top, shorter than the back panel's 92.0 mm). The owner's final tweaks (\"마지막 수정 문하고 배경 높이만 좀 맞춰주고 벛꽃나무는 문하고 캐릭터사이 왼쪽으로 빼봐\" - match the door and backdrop heights; pull the blossom tree out to the left, between the door and the character) superseded it by V9 (doors at 89.57 mm art with their cut tops level with the back panel; the same one-piece tree at 56.0 mm art in the gap between the left door and Len, trunk at scene x 96) and then by V10 (the same tree restored past its V8 size and grown to 103.5 mm art, its cut top on the shared 92.0 mm door/backdrop line) before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V8 masters (commit 13a3635, release registration 268357c; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree with real cut-out openings at 88 mm art standing behind Len (trunk at scene x 131, canopy crossing behind her), the two lattice door plates at 85 mm art (cut tops 87.45 mm above the base top, shorter than the back panel's 92.0 mm). The owner's final tweaks (\"마지막 수정 문하고 배경 높이만 좀 맞춰주고 벛꽃나무는 문하고 캐릭터사이 왼쪽으로 빼봐\" - match the door and backdrop heights; pull the blossom tree out to the left, between the door and the character) superseded it by V9 (doors at 89.57 mm art with their cut tops level with the back panel; the same one-piece tree at 56.0 mm art in the gap between the left door and Len, trunk at scene x 96) and then by V10 (the same tree restored past its V8 size and grown to 103.5 mm art, its cut top on the shared 92.0 mm door/backdrop line) and then by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art so its top sits below that line) before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "3183a13b1016ff506acb2efec0bf59350eb88674",
@@ -335,7 +335,19 @@
       "masters_commit": "43c04f681a5681a7c8e602bd2e59538ed24a7c59",
       "registration_commit": "3183a13b1016ff506acb2efec0bf59350eb88674",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V9 masters (commit 43c04f6, release registration 3183a13; pushed to after_days/sleeg only, never to main/output_len): both lattice door plates at 89.57 mm art with their cut tops level with the back panel (92.0 mm above the base top), the one-piece tree shrunk to 56.0 mm art (cut top 50.7 mm above the base top) standing in the gap between the left door and Len with 1 mm from both cuts. The owner's request (\"나무 사이즈 복원하고 문그림하고 배경의 높이가 맞을때까지만 키워\" - restore the tree's size and grow it only up to the height where the door art and the backdrop line up) superseded it by V10 (the same one-piece tree restored past its V8 size and grown to 103.5 mm art so its cut top stands on the shared 92.0 mm line, trunk base still at scene x 96; at that size its canopy sits behind the serpent, Len's left edge and the left door's top-right corner across rows) before publication; kept for before/after review only."
+      "reason": "Len ORIGIN V9 masters (commit 43c04f6, release registration 3183a13; pushed to after_days/sleeg only, never to main/output_len): both lattice door plates at 89.57 mm art with their cut tops level with the back panel (92.0 mm above the base top), the one-piece tree shrunk to 56.0 mm art (cut top 50.7 mm above the base top) standing in the gap between the left door and Len with 1 mm from both cuts. The owner's request (\"나무 사이즈 복원하고 문그림하고 배경의 높이가 맞을때까지만 키워\" - restore the tree's size and grow it only up to the height where the door art and the backdrop line up) superseded it by V10 (the same one-piece tree restored past its V8 size and grown to 103.5 mm art so its cut top stands on the shared 92.0 mm line, trunk base still at scene x 96; at that size its canopy sits behind the serpent, Len's left edge and the left door's top-right corner across rows) before publication; V10 was itself superseded by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art). kept for before/after review only."
+    },
+    {
+      "commit": "7724304de8b2e38900e617a7a5e0b009ac9982cf",
+      "revision": "A3-2026-11-28-len-origin-v10",
+      "groups": [
+        "07_len_origin/3T",
+        "07_len_origin/5T"
+      ],
+      "masters_commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
+      "registration_commit": "7724304de8b2e38900e617a7a5e0b009ac9982cf",
+      "status": "superseded_before_publication",
+      "reason": "Len ORIGIN V10 masters (commit 1ca74fc, release registration 7724304; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree restored past its V8 size and grown to 103.5 mm art (1.176x the V8 88 mm) until its cut top stood on the shared door/backdrop top line (91.99 mm above the base top, 94.99 mm assembled; the doors and back panel at 92.0 / 95.0), the trunk base at scene x 96 on row 31, alone on its row, with front-view cross-row overlaps behind the serpent (24.9 % of its cut), Len's left edge (10.1 %) and the left door's top-right corner; serpent at x 115 and Len at x 170 as V4-V9. The owner's request (\"뱀하고 렌 오른쪽으로 조금만 밀고 벚꽃나무 조금만 줄이자\" - push the serpent and Len slightly to the right and shrink the cherry tree a little) superseded it by V11 (the serpent and Len shifted 3.5 mm right together with only their base slots moving, Len's printed ink keeping 1.42 mm clear of the right door's ink, and the same tree shrunk to 93.0 mm art = 0.899x, its cut top 9.3 mm below the shared line). Masters and preview stay retrievable at the masters commit."
     }
   ],
   "len_layout": {
@@ -447,18 +459,25 @@
       "role": "superseded ORIGIN V8 assembly preview (one-piece tree at 88 mm behind Len, lattice door plates 85 mm art shorter than the back panel; the owner then asked for the doors to match the backdrop height and the tree pulled out to the left between the door and the character; replaced by V9 before publication; kept for before/after review only)"
     },
     {
-      "file": "output/len_diorama_origin_v10/3T/preview/assembly.png",
-      "commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
-      "sha256": "0958fe96d3b76fb9bebf144037a51321ff5e2eec28bfb1ddf37d32d8cc7566d1",
-      "git_path": "output/len_diorama_origin_v10/3T/preview/assembly.png",
-      "role": "current 07_len_origin assembly preview (V10: axonometric scene plus a front-view inset with the back panel, both doors and the tree topping out on one line; copied by package_a3_release.py)"
-    },
-    {
       "file": "output/len_diorama_origin_v9/3T/preview/assembly.png",
       "commit": "43c04f681a5681a7c8e602bd2e59538ed24a7c59",
       "sha256": "045e051fdcdf85ac41c32d0a2d480086a07efc95af19d320367785040038b4e1",
       "git_path": "output/len_diorama_origin_v9/3T/preview/assembly.png",
       "role": "superseded ORIGIN V9 assembly preview (doors level with the back panel, the one-piece tree shrunk to 56 mm art between the left door and Len; the owner then asked for the tree's size restored and grown to the door/backdrop top line; replaced by V10 before publication; kept for before/after review only)"
+    },
+    {
+      "file": "output/len_diorama_origin_v11/3T/preview/assembly.png",
+      "commit": "b776f6c88cecf7aafb9bbb60f45dbf10fe02462f",
+      "sha256": "bafdb38758cf10dd7becad27428a29bacb5287775ead988c30cdb73ec8743bd0",
+      "git_path": "output/len_diorama_origin_v11/3T/preview/assembly.png",
+      "role": "current 07_len_origin assembly preview (V11: axonometric scene plus a front-view inset with the back panel and both doors topping out on one line and the slightly smaller tree below it, the serpent and Len nudged right; copied by package_a3_release.py)"
+    },
+    {
+      "file": "output/len_diorama_origin_v10/3T/preview/assembly.png",
+      "commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
+      "sha256": "0958fe96d3b76fb9bebf144037a51321ff5e2eec28bfb1ddf37d32d8cc7566d1",
+      "git_path": "output/len_diorama_origin_v10/3T/preview/assembly.png",
+      "role": "superseded ORIGIN V10 assembly preview (the one-piece tree restored past its V8 size and grown until its cut top stood on the shared door/backdrop line; the owner then asked for the serpent and Len pushed slightly right and the tree shrunk a little; replaced by V11 before publication; kept for before/after review only)"
     }
   ],
   "optional_groups": [
@@ -596,7 +615,7 @@
     }
   },
   "len_origin_revision": {
-    "product": "Len Diorama ORIGIN V10",
+    "product": "Len Diorama ORIGIN V11",
     "source_pack": "assets/len_orgin",
     "pieces": 7,
     "slots": 8,
@@ -635,7 +654,7 @@
     "cut_out_openings": {
       "tree": 2
     },
-    "minimum_slot_gap_mm_5T": 3.108,
+    "minimum_slot_gap_mm_5T": 4.0,
     "same_row_standing_clearance_mm": 133.73,
     "same_row_worst_pair": [
       "door_left",
@@ -643,7 +662,7 @@
     ],
     "assembled_heights_mm": {
       "backdrop": 95.0,
-      "tree": 94.99,
+      "tree": 85.86,
       "door_left": 95.0,
       "door_right": 95.0,
       "snake": 59.95,
@@ -669,10 +688,10 @@
           67.95,
           87.54
         ],
-        "art_center_x_mm": 170.0,
+        "art_center_x_mm": 173.5,
         "art_span_x_mm": [
-          136.49,
-          203.51
+          139.99,
+          207.01
         ],
         "depth_row_mm": 12,
         "cut_top_above_base_top_mm": 85.94,
@@ -683,7 +702,7 @@
         ],
         "clear_border_mm": 1.0,
         "tab_cx_mm": [
-          170.0
+          173.5
         ],
         "minimum_art_to_cut_mm": 0.985,
         "minimum_feature_mm": 5.25,
@@ -700,29 +719,29 @@
         "feet_and_sword_runs_at_the_base_line": [
           {
             "scene_x_mm": [
-              147.25,
-              148.94
+              150.75,
+              152.44
             ],
             "lowest_ink_above_base_top_mm": 3.12
           },
           {
             "scene_x_mm": [
-              154.36,
-              158.76
+              157.86,
+              162.26
             ],
             "lowest_ink_above_base_top_mm": 1.08
           },
           {
             "scene_x_mm": [
-              178.32,
-              180.86
+              181.82,
+              184.36
             ],
             "lowest_ink_above_base_top_mm": 1.76
           }
         ],
         "plinth_rise_mm": 0,
         "tab_cx_scene_mm": [
-          170.0
+          173.5
         ],
         "tab_window_body_width_at_base_line_mm": 18.1,
         "bud_guard_riser": {
@@ -755,29 +774,29 @@
         "feet_and_sword_runs_at_the_base_line": [
           {
             "scene_x_mm": [
-              147.25,
-              148.94
+              150.75,
+              152.44
             ],
             "lowest_ink_above_base_top_mm": 3.12
           },
           {
             "scene_x_mm": [
-              154.36,
-              158.76
+              157.86,
+              162.26
             ],
             "lowest_ink_above_base_top_mm": 1.08
           },
           {
             "scene_x_mm": [
-              178.32,
-              180.86
+              181.82,
+              184.36
             ],
             "lowest_ink_above_base_top_mm": 1.76
           }
         ],
         "plinth_rise_mm": 0,
         "tab_cx_scene_mm": [
-          170.0
+          173.5
         ],
         "tab_window_body_width_at_base_line_mm": 18.1,
         "bud_guard_riser": {
@@ -808,10 +827,10 @@
           46.05,
           58.55
         ],
-        "art_center_x_mm": 115.0,
+        "art_center_x_mm": 118.5,
         "art_span_x_mm": [
-          92.45,
-          137.55
+          95.95,
+          141.05
         ],
         "depth_row_mm": 23,
         "cut_top_above_base_top_mm": 56.95,
@@ -822,7 +841,7 @@
         ],
         "clear_border_mm": 1.0,
         "tab_cx_mm": [
-          115.0
+          118.5
         ],
         "minimum_art_to_cut_mm": 0.985,
         "minimum_feature_mm": 2.75,
@@ -878,10 +897,10 @@
           "center_y_above_base_mm": 55.13,
           "diameter_mm": 57.82,
           "offset_from_scene_axis_x140_mm": -0.72,
-          "visible_pct_in_front_view": 28.6,
-          "visible_pct_against_printed_ink_of_front_plates": 45.0,
-          "pct_behind_the_tree_plate_body": 48.3,
-          "pct_of_moon_under_the_tree_plate_s_printed_gaps": 10.1,
+          "visible_pct_in_front_view": 39.0,
+          "visible_pct_against_printed_ink_of_front_plates": 52.3,
+          "pct_behind_the_tree_plate_body": 42.2,
+          "pct_of_moon_under_the_tree_plate_s_printed_gaps": 8.4,
           "note": "visible_pct counts moon cells not covered by the PRINTED ink of the plates in front (the tree plate's clear connectors and rim do not count as ink); pct_behind_the_tree_plate_body counts cells covered by the tree plate material (rim, connectors, printed gaps); the moon shows through the tree where the plate is absent (cut-out openings and inlets), and the printed gaps carry the blurred local colour of the moon behind them"
         }
       },
@@ -890,10 +909,10 @@
         "center_y_above_base_mm": 55.13,
         "diameter_mm": 57.82,
         "offset_from_scene_axis_x140_mm": -0.72,
-        "visible_pct_in_front_view": 28.6,
-        "visible_pct_against_printed_ink_of_front_plates": 45.0,
-        "pct_behind_the_tree_plate_body": 48.3,
-        "pct_of_moon_under_the_tree_plate_s_printed_gaps": 10.1,
+        "visible_pct_in_front_view": 39.0,
+        "visible_pct_against_printed_ink_of_front_plates": 52.3,
+        "pct_behind_the_tree_plate_body": 42.2,
+        "pct_of_moon_under_the_tree_plate_s_printed_gaps": 8.4,
         "note": "visible_pct counts moon cells not covered by the PRINTED ink of the plates in front (the tree plate's clear connectors and rim do not count as ink); pct_behind_the_tree_plate_body counts cells covered by the tree plate material (rim, connectors, printed gaps); the moon shows through the tree where the plate is absent (cut-out openings and inlets), and the printed gaps carry the blurred local colour of the moon behind them"
       },
       "sky_extension": {
@@ -909,24 +928,24 @@
           "door_right": 0.0
         },
         "backdrop_assembled_height_mm": 95.0,
-        "tree_cut_top_above_base_top_mm": 91.99,
-        "tree_assembled_height_mm": 94.99,
-        "tree_minus_backdrop_mm": -0.01,
-        "tree_height_rule": "V10: the tree's cut top stands on the shared door/backdrop top line - 92.0 mm above the base top, 95.0 mm assembled - and never above it (hard check in validate()). Grown from the V8 size (88 mm art, cut top 78.5 mm) to 103.5 mm art for that.",
-        "rule": "V10: both door plates stand as tall as the back panel (cut tops aligned when assembled) and the tree is grown until its cut top stands on the same line without exceeding it. Heights are real cut tops above the base top plus the 3 mm base; the V8 report counted art top + one rim (94.0 / 88.8) and omitted the 1.0 mm rim under every plate."
+        "tree_cut_top_above_base_top_mm": 82.86,
+        "tree_assembled_height_mm": 85.86,
+        "tree_minus_backdrop_mm": -9.14,
+        "tree_height_rule": "V11: the owner's 'shrink the cherry tree a little' - the same one-piece tree at 93 mm art (0.899x the V10 103.5 mm that stood on the line), so its cut top stands 9.3 mm BELOW the shared door/backdrop top line (92.0 mm above the base top, 95.0 mm assembled) and never above it (both hard checks in validate()). Shrunk from the V10 103.5 mm art (cut top 91.99 mm, on the line); still past the V8 88 mm art (cut top 78.5 mm).",
+        "rule": "V11: both door plates stand as tall as the back panel (cut tops aligned when assembled) and the owner asked for a slightly smaller tree, so the tree tops out 9.3 mm below that line and never above it. Heights are real cut tops above the base top plus the 3 mm base; the V8 report counted art top + one rim (94.0 / 88.8) and omitted the 1.0 mm rim under every plate."
       },
       "tree_piece_clearance_mm": {
         "shared_door_backdrop_cut_top_above_base_top_mm": 92.0,
-        "tree_cut_top_above_base_top_mm": 91.988,
-        "tree_minus_shared_top_line_mm": -0.012,
+        "tree_cut_top_above_base_top_mm": 82.858,
+        "tree_minus_shared_top_line_mm": -9.142,
         "tree_row_mm": 31,
         "same_row_plates": [],
         "front_view_overlap_with_other_rows": {
           "door_left": {
             "row_mm": 47,
-            "cut_overlap_mm2": 68.2,
+            "cut_overlap_mm2": 39.0,
             "x_overlap_mm": [
-              59.95,
+              63.51,
               73.06
             ]
           },
@@ -936,146 +955,171 @@
           },
           "character": {
             "row_mm": 12,
-            "cut_overlap_mm2": 470.8,
+            "cut_overlap_mm2": 215.9,
             "x_overlap_mm": [
-              135.49,
-              171.29
+              138.99,
+              163.76
             ]
           },
           "snake": {
             "row_mm": 23,
-            "cut_overlap_mm2": 1160.8,
+            "cut_overlap_mm2": 1269.3,
             "x_overlap_mm": [
-              91.45,
-              138.5
+              94.95,
+              142.0
             ]
           }
         },
-        "tree_cut_pct_behind_the_serpent": 24.9,
-        "tree_cut_pct_behind_len": 10.1,
-        "printed_trunk_base_to_serpent_ink_near_the_base_line_mm": 11.0,
+        "tree_cut_pct_behind_the_serpent": 32.1,
+        "tree_cut_pct_behind_len": 5.5,
+        "printed_trunk_base_to_serpent_ink_near_the_base_line_mm": 14.5,
         "trunk_base_x_mm": 96.0,
-        "serpent_printed_ink_left_edge_near_the_base_line_mm": 98.0,
-        "trunk_base_region_z8_to_left_door_cut_mm": 6.64,
-        "clear_rims_crossing_the_serpent_cut_at_the_base_line_mm2": 3.0,
-        "rule": "V10: the tree is alone on its depth row (31), so it cannot collide with any plate in the same row (hard check: every same-row pair of standing cuts keeps >= 2 mm), and its cut top must not exceed the shared door/backdrop cut top (hard check). The serpent (row 23) stands in front of the tree by design and Len (row 12) and the left door (row 47) stand in front of parts of its canopy by necessity at this size; those front-view overlaps are measured and reported, not asserted. The trunk base is judged on printed ink: the tab axis left of the serpent's printed ink near the base line (z <= 8 mm) and at least trunk_clearance_mm from it, and the tree's cut below 8 mm keeps at least that clearance from the left door's cut so the trunk stands visibly in the gap."
+        "serpent_printed_ink_left_edge_near_the_base_line_mm": 101.5,
+        "trunk_base_region_z8_to_left_door_cut_mm": 7.96,
+        "clear_rims_crossing_the_serpent_cut_at_the_base_line_mm2": 0.0,
+        "rule": "V11: the tree is alone on its depth row (31), so it cannot collide with any plate in the same row (hard check: every same-row pair of standing cuts keeps >= 2 mm), and its cut top must stay below the shared door/backdrop cut top with at least 5 mm of air and never above it (hard check). The serpent (row 23, V11 x 118.5) stands in front of the tree by design and Len (row 12, V11 x 173.5) and the left door (row 47) stand in front of parts of its canopy by design; those front-view overlaps are measured and reported, not asserted. The trunk base is judged on printed ink: the tab axis left of the serpent's printed ink near the base line (z <= 8 mm) and at least trunk_clearance_mm from it, and the tree's cut below 8 mm keeps at least that clearance from the left door's cut so the trunk stands visibly in the gap. The V11 shift keeps the serpent and Len clear of the right door: Len's printed ink keeps >= 1.0 mm from the right door's printed ink in the front view (hard check, measured 1.42 mm); the clear rims may cross between different depth rows where the plates cannot touch."
+      },
+      "shift_clearance_mm": {
+        "shift_mm": 3.5,
+        "v10_axes_mm": {
+          "snake": 115,
+          "character": 170
+        },
+        "snake_tab_axis_x_mm": 118.5,
+        "character_tab_axis_x_mm": 173.5,
+        "rows_kept_mm": {
+          "snake": 23,
+          "character": 12
+        },
+        "tab_axis_spacing_kept_mm": 55.0,
+        "character_printed_ink_to_right_door_printed_ink_mm": 1.75,
+        "character_ink_span_x_mm": [
+          140.5,
+          207.0
+        ],
+        "right_door_ink_span_x_mm": [
+          208.5,
+          240.75
+        ],
+        "character_clear_rim_crossing_the_right_door_cut_front_view_mm2": 4.29,
+        "note": "V11: Len (row 12) stands in front of the right door (row 47); the rim crossing is clear acrylic over clear acrylic in the front view only and the plates cannot physically touch, so the printed-ink gap is the hard check."
       },
       "tree_piece": {
         "skeleton_open_mm": 1.5,
         "skeleton_ref_mm": 88.0,
-        "art_height_mm": 103.5,
-        "scale_vs_reference": 1.1761,
+        "art_height_mm": 93.0,
+        "scale_vs_reference": 1.0568,
         "opaque_px": 374439,
         "skeleton_px": 234590,
         "main_skeleton_px": 128942,
         "detached_clusters": 22,
         "detached_cluster_px": 105648,
         "detached_cluster_areas_mm2": [
-          447.4,
-          81.4,
-          74.8,
-          71.6,
-          69.7,
+          361.2,
+          65.8,
           60.4,
-          42.9,
-          36.0,
-          34.3,
-          34.1,
-          30.7,
-          22.9,
-          21.8,
-          19.2,
-          18.2,
-          13.9,
-          13.7,
-          13.4,
-          12.7,
-          12.5,
-          11.8,
-          11.6
+          57.8,
+          56.2,
+          48.7,
+          34.7,
+          29.1,
+          27.7,
+          27.5,
+          24.8,
+          18.5,
+          17.6,
+          15.5,
+          14.7,
+          11.2,
+          11.0,
+          10.8,
+          10.3,
+          10.1,
+          9.5,
+          9.3
         ],
         "specks_cut_away_px": 0,
         "connectors": 22,
         "connector_width_mm": 2.75,
         "connector_twig_paths_mm": [
-          43.49,
-          40.56,
-          35.65,
-          35.44,
-          32.1,
-          28.12,
-          21.12,
-          20.39,
-          17.98,
-          16.83,
-          16.0,
-          11.19,
-          10.04,
-          8.99,
-          8.47,
-          8.15,
-          7.84,
-          6.48,
-          4.6,
-          2.3,
-          1.99,
-          1.57
+          39.08,
+          36.45,
+          32.03,
+          31.85,
+          28.84,
+          25.27,
+          18.98,
+          18.32,
+          16.16,
+          15.12,
+          14.37,
+          10.05,
+          9.02,
+          8.08,
+          7.61,
+          7.33,
+          7.05,
+          5.82,
+          4.13,
+          2.07,
+          1.78,
+          1.41
         ],
-        "connector_twig_path_total_mm": 379.3,
+        "connector_twig_path_total_mm": 340.8,
         "openings": 2,
         "openings_mm": [
           {
-            "area_mm2": 211.6,
-            "min_width_mm": 6.75,
+            "area_mm2": 159.1,
+            "min_width_mm": 5.75,
             "box_mm": [
-              34.0,
-              42.8,
-              51.4,
-              69.6
+              31.4,
+              39.9,
+              46.1,
+              62.2
             ]
           },
           {
-            "area_mm2": 121.0,
-            "min_width_mm": 3.25,
+            "area_mm2": 85.1,
+            "min_width_mm": 2.75,
             "box_mm": [
-              53.2,
-              36.2,
-              70.8,
-              51.9
+              48.0,
+              34.0,
+              63.5,
+              45.6
             ]
           }
         ],
-        "enclosed_gaps_of_body": 2,
-        "enclosed_gaps_area_mm2": 214.2,
-        "gaps_too_narrow_to_cut": 2,
+        "enclosed_gaps_of_body": 6,
+        "enclosed_gaps_area_mm2": 241.8,
+        "gaps_too_narrow_to_cut": 6,
         "gaps_dropped_for_neck": 0,
         "minimum_feature_mm": 2.75,
-        "outer_perimeter_mm": 754.3,
+        "outer_perimeter_mm": 607.0,
         "canvas_mm": [
-          124.41,
-          103.92
+          111.79,
+          93.38
         ],
         "ink_box_mm": [
-          5.44,
-          9.1,
-          115.73,
-          97.23
+          4.88,
+          8.17,
+          103.99,
+          86.89
         ],
-        "art_area_mm2": 2513.7,
-        "body_area_mm2": 4528.7,
-        "printed_sky_mm2": 479.7,
+        "art_area_mm2": 2029.5,
+        "body_area_mm2": 3835.7,
+        "printed_sky_mm2": 550.5,
         "rotate_deg_clockwise": 35,
-        "configured_art_height_mm": 103.5,
-        "scale_vs_v8_88mm": 1.1761,
-        "scale_vs_v9_56mm": 1.8482,
-        "cut_top_vs_shared_door_backdrop_line_mm": -0.012,
+        "configured_art_height_mm": 93.0,
+        "scale_vs_v8_88mm": 1.0568,
+        "scale_vs_v9_56mm": 1.6607,
+        "cut_top_vs_shared_door_backdrop_line_mm": -9.142,
         "shared_door_backdrop_cut_top_above_base_top_mm": 92.0,
         "front_view_overlap_with_other_rows": {
           "door_left": {
             "row_mm": 47,
-            "cut_overlap_mm2": 68.2,
+            "cut_overlap_mm2": 39.0,
             "x_overlap_mm": [
-              59.95,
+              63.51,
               73.06
             ]
           },
@@ -1085,18 +1129,18 @@
           },
           "character": {
             "row_mm": 12,
-            "cut_overlap_mm2": 470.8,
+            "cut_overlap_mm2": 215.9,
             "x_overlap_mm": [
-              135.49,
-              171.29
+              138.99,
+              163.76
             ]
           },
           "snake": {
             "row_mm": 23,
-            "cut_overlap_mm2": 1160.8,
+            "cut_overlap_mm2": 1269.3,
             "x_overlap_mm": [
-              91.45,
-              138.5
+              94.95,
+              142.0
             ]
           }
         },
@@ -1104,8 +1148,8 @@
           1283,
           990
         ],
-        "source_density_ppi": 243,
-        "embedded_ppi": 243,
+        "source_density_ppi": 270,
+        "embedded_ppi": 270,
         "resample_px": [
           1190,
           994
@@ -1113,85 +1157,85 @@
         "native_cap": true,
         "ink_box_in_scene_mm": {
           "x": [
-            60.52,
-            170.82
+            64.12,
+            163.23
           ],
           "z_above_base_top": [
-            3.0,
-            91.13
+            3.27,
+            81.99
           ]
         },
         "plate_cut_bounds_mm": [
-          4.87,
-          8.24,
-          116.21,
-          102.83
+          4.27,
+          7.3,
+          104.52,
+          92.76
         ],
         "plate_cut_bounds_in_scene_mm": {
           "x": [
-            59.95,
-            171.29
+            63.51,
+            163.76
           ],
           "z_above_base_top": [
             -2.6,
-            91.99
+            82.86
           ]
         },
         "openings_in_scene_mm": [
           {
             "x": [
-              89.09,
-              106.49
+              90.64,
+              105.34
             ],
             "z_above_base_top": [
-              30.63,
-              57.43
+              27.96,
+              50.26
             ],
-            "area_mm2": 211.6,
-            "min_width_mm": 6.75
+            "area_mm2": 159.1,
+            "min_width_mm": 5.75
           },
           {
             "x": [
-              108.29,
-              125.89
+              107.24,
+              122.74
             ],
             "z_above_base_top": [
-              48.33,
-              64.03
+              44.56,
+              56.16
             ],
-            "area_mm2": 121.0,
-            "min_width_mm": 3.25
+            "area_mm2": 85.1,
+            "min_width_mm": 2.75
           }
         ],
-        "openings_total_area_mm2": 332.6,
+        "openings_total_area_mm2": 244.2,
         "minimum_art_to_cut_mm": 0.985,
         "minimum_feature_with_openings_mm": 2.75,
         "tab_x_scene_mm": 96.0,
         "depth_row_mm": 31,
-        "cut_top_above_base_top_mm": 91.99,
-        "assembled_height_mm": 94.99,
+        "cut_top_above_base_top_mm": 82.86,
+        "assembled_height_mm": 85.86,
         "standing_cut_bounds_in_scene_mm": {
           "x": [
-            59.95,
-            171.29
+            63.51,
+            163.76
           ],
           "z_above_base_top": [
             -2.6,
-            91.99
+            82.86
           ]
         },
         "clearance_to_door_and_character_mm": {
           "shared_door_backdrop_cut_top_above_base_top_mm": 92.0,
-          "tree_cut_top_above_base_top_mm": 91.988,
-          "tree_minus_shared_top_line_mm": -0.012,
+          "tree_cut_top_above_base_top_mm": 82.858,
+          "tree_minus_shared_top_line_mm": -9.142,
           "tree_row_mm": 31,
           "same_row_plates": [],
           "front_view_overlap_with_other_rows": {
             "door_left": {
               "row_mm": 47,
-              "cut_overlap_mm2": 68.2,
+              "cut_overlap_mm2": 39.0,
               "x_overlap_mm": [
-                59.95,
+                63.51,
                 73.06
               ]
             },
@@ -1201,43 +1245,43 @@
             },
             "character": {
               "row_mm": 12,
-              "cut_overlap_mm2": 470.8,
+              "cut_overlap_mm2": 215.9,
               "x_overlap_mm": [
-                135.49,
-                171.29
+                138.99,
+                163.76
               ]
             },
             "snake": {
               "row_mm": 23,
-              "cut_overlap_mm2": 1160.8,
+              "cut_overlap_mm2": 1269.3,
               "x_overlap_mm": [
-                91.45,
-                138.5
+                94.95,
+                142.0
               ]
             }
           },
-          "tree_cut_pct_behind_the_serpent": 24.9,
-          "tree_cut_pct_behind_len": 10.1,
-          "printed_trunk_base_to_serpent_ink_near_the_base_line_mm": 11.0,
+          "tree_cut_pct_behind_the_serpent": 32.1,
+          "tree_cut_pct_behind_len": 5.5,
+          "printed_trunk_base_to_serpent_ink_near_the_base_line_mm": 14.5,
           "trunk_base_x_mm": 96.0,
-          "serpent_printed_ink_left_edge_near_the_base_line_mm": 98.0,
-          "trunk_base_region_z8_to_left_door_cut_mm": 6.64,
-          "clear_rims_crossing_the_serpent_cut_at_the_base_line_mm2": 3.0
+          "serpent_printed_ink_left_edge_near_the_base_line_mm": 101.5,
+          "trunk_base_region_z8_to_left_door_cut_mm": 7.96,
+          "clear_rims_crossing_the_serpent_cut_at_the_base_line_mm2": 0.0
         },
-        "visible_pct_in_front_view_not_hidden_by_front_plates": 63.5,
-        "visible_pct_of_printed_ink_not_hidden_by_printed_ink_of_front_plates": 74.8,
+        "visible_pct_in_front_view_not_hidden_by_front_plates": 58.8,
+        "visible_pct_of_printed_ink_not_hidden_by_printed_ink_of_front_plates": 71.7,
         "bud_guard_riser": {
-          "40.91": {
+          "36.76": {
             "riser_width_mm": 12.25,
-            "riser_top_above_slot_mm": 18.12,
-            "worst_section_before_mm": 1.84,
+            "riser_top_above_slot_mm": 15.88,
+            "worst_section_before_mm": 1.77,
             "worst_at_above_slot_mm": 0.12,
             "riser_axis": "narrowest ligament"
           }
         },
-        "printed_sky_fill_mm2": 479.7,
-        "open_area_fraction_of_canopy_envelope": 0.431,
-        "canopy_envelope_mm2": 7964.6
+        "printed_sky_fill_mm2": 550.5,
+        "open_area_fraction_of_canopy_envelope": 0.406,
+        "canopy_envelope_mm2": 6460.7
       },
       "doors": [
         {
@@ -1289,8 +1333,8 @@
           "minimum_art_to_cut_mm": 1.0,
           "minimum_feature_mm": null,
           "minimum_feature_with_openings_mm": null,
-          "visible_pct_in_front_view_not_hidden_by_front_plates": 97.8,
-          "visible_pct_of_printed_ink_not_hidden_by_printed_ink_of_front_plates": 98.7
+          "visible_pct_in_front_view_not_hidden_by_front_plates": 99.1,
+          "visible_pct_of_printed_ink_not_hidden_by_printed_ink_of_front_plates": 99.6
         },
         {
           "id": "door_right",
@@ -1346,28 +1390,28 @@
         }
       ],
       "rules": {
-        "skeleton_rule": "opaque = alpha > 128 on the native-resolution 35 deg clockwise rotation. The cut skeleton is the V8 design carried unchanged: the opaque mask opened with a 1.5 mm radius at the 88 mm reference scale (skeleton_ref_mm), so exactly the twigs and petals V8 cut are cut here, scaled to the V10 art height; the rim (1.0 mm), closing (1.25 mm), connectors (2.75 mm) and the 2.5 mm opening rule are applied in millimetres at the V10 size. Main component plus every detached component of at least 2 mm2 is kept; smaller specks are cut away.",
+        "skeleton_rule": "opaque = alpha > 128 on the native-resolution 35 deg clockwise rotation. The cut skeleton is the V8 design carried unchanged: the opaque mask opened with a 1.5 mm radius at the 88 mm reference scale (skeleton_ref_mm), so exactly the twigs and petals V8 cut are cut here, scaled to the V11 art height; the rim (1.0 mm), closing (1.25 mm), connectors (2.75 mm) and the 2.5 mm opening rule are applied in millimetres at the V11 size. Main component plus every detached component of at least 2 mm2 is kept; smaller specks are cut away.",
         "connector_rule": "each detached component is attached to the main skeleton along its own twig: the geodesic path inside the opaque mask from the fragment to the main component is buffered to 2.75 mm (the twig is printed inside the clear connector). Measured minimum feature of every connector >= 2.5 mm. The twig path is Gaussian-smoothed (sigma 2 px) and simplified (0.15 mm) before buffering so the laser path stays within the segment gate.",
         "opening_rule": "the cut body is skeleton + connectors, buffered 1.0 mm and closed 1.25 mm (sky slits under 2.5 mm filled). Enclosed holes at least 2.5 mm wide (erosion test) are kept as cut-out openings unless they would leave a neck under 2.5 mm or cross the riser; every other enclosed gap stays solid and is PRINTED with the back panel's blurred local colour (no clear acrylic fill inside the piece apart from the 1.0 mm rim, the connectors and the riser).",
-        "print_rule": "the print is the original RGBA pixels inside the body 0.6 mm from every cut edge and opening (riser left clear); every enclosed gap - everything inside the piece that is not printed art, not the 1.0 mm clear band along a cut edge and not a clear connector halo - is printed with the back panel's tone sampled at the same scene position (extended sky raster Gaussian-blurred over 15 mm so waves and stars average into the gradient, plus the moon/cloud layer as one uniform pale colour through its own blurred mask), so the gaps read as the sky or moon behind them with no wave line, cloud edge or crater baked into the plate; the asset's semi-transparent fringes print only inside those gaps; nothing prints outside the body, so twigs and petals the cut skeleton dropped never print inside an opening and the outer rim stays clear.",
-        "trunk_rule": "the tab axis is the lowest wood pixel of the rotated tree (wood = opaque pixel that is not red-dominant: r - max(g, b) < 45 or r < 110), i.e. the trunk base; V10 keeps it at scene x 96 (row 31) in the gap between the left door and the serpent, as V9.",
+        "print_rule": "the print is the original RGBA pixels inside the body 0.65 mm from every cut edge and opening (riser left clear; V11 raises the inset from 0.6 mm so the 0.5 mm ink-to-cut hard check, measured on a 300 ppi grid after a BILINEAR resample of the native-pixel alpha, keeps its margin at the 93 mm tree size - the V10 check passed at 0.6 mm only by luck of the pixel grid); every enclosed gap - everything inside the piece that is not printed art, not the 1.0 mm clear band along a cut edge and not a clear connector halo - is printed with the back panel's tone sampled at the same scene position (extended sky raster Gaussian-blurred over 15 mm so waves and stars average into the gradient, plus the moon/cloud layer as one uniform pale colour through its own blurred mask), so the gaps read as the sky or moon behind them with no wave line, cloud edge or crater baked into the plate; the asset's semi-transparent fringes print only inside those gaps; nothing prints outside the body, so twigs and petals the cut skeleton dropped never print inside an opening and the outer rim stays clear.",
+        "trunk_rule": "the tab axis is the lowest wood pixel of the rotated tree (wood = opaque pixel that is not red-dominant: r - max(g, b) < 45 or r < 110), i.e. the trunk base; V11 keeps it at scene x 96 (row 31) in the gap between the left door and the serpent (V11: serpent x 118.5), as V9/V10.",
         "doors": "each door island (alpha silhouette at 89.57 mm art) buffered 1.0 mm, closed 1.25 mm, thin features widened to the 2.5 mm minimum and re-closed; enclosed lattice holes at least 2.5 mm wide after the rim are cut-out openings (none qualifies even at 89.57 mm), every other lattice gap is printed with the back panel's blurred local colour. One 18 mm tab under the art centre, row 47. V9: 89.57 mm art (1.0538x the V8 85 mm) puts the cut top at 92.0 mm above the base top, the back panel's cut top, so the doors stand as tall as the backdrop with their tops aligned."
       },
       "front_view_coverage_pct": {
         "backdrop": {
-          "total_pct": 78.0,
-          "top30_pct": 57.8
+          "total_pct": 75.1,
+          "top30_pct": 49.3
         },
         "tree": {
-          "total_pct": 34.6,
-          "top30_pct": 0.0
+          "total_pct": 37.1,
+          "top30_pct": 0.2
         },
         "door_left": {
-          "total_pct": 2.1,
-          "top30_pct": 6.7
+          "total_pct": 1.2,
+          "top30_pct": 3.9
         },
         "door_right": {
-          "total_pct": 0.0,
+          "total_pct": 0.1,
           "top30_pct": 0.0
         },
         "snake": {
@@ -1383,16 +1427,16 @@
     },
     "builder": "scripts/build_len_diorama_origin.py",
     "config": "configs/len_diorama_origin.json",
-    "source_dir": "output/len_diorama_origin_v10",
-    "preview": "output/len_diorama_origin_v10/3T/preview/assembly.png",
+    "source_dir": "output/len_diorama_origin_v11",
+    "preview": "output/len_diorama_origin_v11/3T/preview/assembly.png",
     "supersedes": {
-      "commit": "43c04f681a5681a7c8e602bd2e59538ed24a7c59",
-      "registration_commit": "3183a13b1016ff506acb2efec0bf59350eb88674",
-      "product": "Len Diorama ORIGIN V9",
+      "commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
+      "registration_commit": "7724304de8b2e38900e617a7a5e0b009ac9982cf",
+      "product": "Len Diorama ORIGIN V10",
       "pieces": 7,
       "clear_border_mm": 1.0,
-      "reason": "Owner's request (\"나무 사이즈 복원하고 문그림하고 배경의 높이가 맞을때까지만 키워\"): restore the tree's size and grow it only up to the height where the door art and the backdrop line up."
+      "reason": "Owner's request (\"뱀하고 렌 오른쪽으로 조금만 밀고 벚꽃나무 조금만 줄이자\"): push the serpent and Len slightly to the right and shrink the cherry tree a little."
     },
-    "reason": "V10 = V9 with exactly one change. TREE SIZE: the same one-piece tree (V8 cut skeleton at the 88 mm reference scale, same 22 cluster connectors, rim/closing/opening rules in mm) restored past its V8 size and grown until its cut top stands on the shared door/backdrop top line: 103.5 mm art (1.1761x the V8 88 mm whose cut top stood at 78.5 mm, 1.8482x the V9 56 mm), cut 111.3 x 91.99 mm at scene x 60.0-171.3, cut top 91.99 mm above the base top = 94.99 mm assembled against the 92.0 / 95.0 line of both doors and the back panel (never above it, hard check); trunk base still at scene x 96 on row 31, slot unchanged. At that size the tree cannot fit the 62 mm gap between the left door and Len: alone on its row (no same-row collision, hard check); front-view overlaps across rows, measured and reported: 1160.8 mm2 (24.9 % of its cut) behind the serpent (row 23), 470.8 mm2 (10.1 %) behind Len's cut (row 12, canopy right edge 35.8 mm past her cut's left edge), 68.2 mm2 of upper-left blossoms behind the left door's top-right corner (row 47), none behind the right door. Trunk base: tab axis 96.0 vs the serpent's printed ink left edge 98.0 mm at the base line, printed trunk base 11.0 mm from the serpent's ink, trunk-base region (z <= 8 mm) 6.64 mm from the left door's cut (hard checks). 2 cut-out openings (211.6 mm2, 6.75 mm wide, 121.0 mm2, 3.25 mm wide), 22 twig connectors 2.75 mm wide (379 mm of twig paths), 480 mm2 of narrow gaps printed with the back panel tone, minimum feature 2.75 mm, minimum art-to-cut 0.985 mm, bud-guard riser 12.25 mm to 18.12 mm, embedded at the native 243 ppi; the moon 48.3 % behind the tree plate body and 45.0 % visible against the printed ink of the plates in front (V9 3.1 / 73.9). Everything else V9 exactly: doors at 89.57 mm art level with the back panel, backdrop with the sky extended into the door zones, whole seated Len, serpent, base, slots, 1.0 mm rims, rows 12/23/31/47/56; 7 pieces, 8 slots, 17 closed paths (7 outlines + 8 slots + the tree's 2 openings)."
+    "reason": "V11 = V10 with exactly the owner's two nudges (\"뱀하고 렌 오른쪽으로 조금만 밀고 벚꽃나무 조금만 줄이자\"). SHIFT RIGHT: the serpent (row 23, x 115 -> 118.5) and Len (row 12, x 170 -> 173.5) move 3.5 mm right TOGETHER, rows and 55 mm spacing kept, plate shapes, scale and pose unchanged (the standee shape is mount-x-independent, so the serpent and character plates are byte-identical to V10); only their two base slots and the ink-cleared slot windows move. Len's printed ink right edge keeps 1.75 mm of sky from the right door's printed ink (hard check), her clear rim crossing the door's rim zone by 4.29 mm2 in the front view only (different depth rows, the plates cannot touch). TREE SHRUNK: the same one-piece tree (V8 cut skeleton at the 88 mm reference scale, same cluster connectors, rim/closing/opening rules in mm) at 93.0 mm art (1.0568x the V8 88 mm, 0.8986x the V10 103.5 mm, 1.6607x the V9 56 mm), cut top 82.86 mm above the base top (85.86 mm assembled), 9.1 mm below the shared 92.0 mm door/backdrop line and never above it (hard check); trunk base at scene x 96 on row 31 (slot unchanged), alone on its row. Front-view overlaps across rows, measured and reported: 1269.3 mm2 (32.1 % of its cut) behind the serpent (row 23), 215.9 mm2 (5.5 %) behind Len's cut (row 12), 39.0 mm2 of upper-left blossoms behind the left door's top-right corner (row 47), none behind the right door. 2 cut-out openings (159.1 mm2, 5.75 mm wide, 85.1 mm2, 2.75 mm wide), 22 twig connectors 2.75 mm wide (341 mm of twig paths), 550 mm2 of narrow gaps printed with the back panel tone, minimum feature 2.75 mm, minimum art-to-cut 0.985 mm, bud-guard riser 12.25 mm to 15.88 mm, embedded at the native 270 ppi; the moon 42.2 % behind the tree plate body and 52.3 % visible against the printed ink of the plates in front. One builder-level fix the size change forced: the one-piece print inset widened from 0.6 to 0.65 mm from every cut edge so the 0.5 mm ink-to-cut hard check keeps its margin at this tree size (at 0.6 mm the check read 0.485 mm on two trunk-edge pixels; V10 passed the same measurement only by luck of the pixel grid) - about half a pixel of semi-transparent fringe suppressed at the cut edges, no other print change. Everything else V10 exactly: doors at 89.57 mm art level with the back panel, backdrop with the sky extended into the door zones, whole seated Len, serpent, base outline, 1.0 mm rims, rows 12/23/31/47/56; 7 pieces, 8 slots, 17 closed paths (7 outlines + 8 slots + the tree's 2 openings)."
   }
 }
