@@ -1,4 +1,4 @@
-"""Len ORIGIN layered slot-in acrylic diorama, V14.
+"""Len ORIGIN layered slot-in acrylic diorama, V16.
 
 Lineage: V1 (commit 2ac3ad0, scripts/build_len_diorama_origin.py) built one
 base plus seven plates with a 2.5 mm clear border. The owner rejected the
@@ -249,7 +249,37 @@ with the backdrop top at eye level):
   11/17/23/52.5/58; the depth-stack air rules are untouched because the
   lift changes no plate's depth interval.
 
-Everything else is V14 exactly, see configs/len_diorama_origin.json: whole
+V16 = the owner's request ("매화 왼쪽문에 거의 붙일듯 말듯 기둥을 붙일까?" -
+answered "ㅇㅇ" to the proposal of moving ONLY the blossom tree piece
+horizontally so that, in the front view, the trunk's edge nearest the
+left door sits about 1.0 mm from the door's outer frame edge - almost
+touching, not overlapping):
+
+* TREE PULLED LEFT, 6.9 mm (TREE_PULL_MM): the one-piece tree (row 52.5,
+  93 mm art, plate byte-identical: same art, same cut skeleton, same
+  size, same row) moves horizontally only - trunk base / tab axis
+  x 96.0 -> 89.1 (TREE_X_MM) - so in the front view the tree's cut in
+  the trunk-base region (z <= 8 mm) sits 1.06 mm from the left door's
+  outer frame cut edge (73.06; was 7.96 mm): almost touching, never
+  overlapping. The existing >= TRUNK_CLEARANCE_MM floor is kept and
+  pinned from above at TRUNK_NEAR_MM (1.5 mm) so the trunk stays
+  visibly almost attached to the door; the printed trunk base's
+  clearance to the serpent's ink only grows and the trunk base stays
+  left of the serpent (hard checks). Only the tree's base slot and its
+  ink-cleared window move (slot x 89.1, row 52.5, all slot/tab
+  dimensions unchanged): the tree slot keeps 14.8 mm to the back
+  panel's left slot at 5T (15.1 mm at 3T; >= 2.99 mm hard check) and
+  every slot keeps > 8 mm to the base outline; the base outline stays
+  280 x 71.2235. The left door covers more of the tree's upper-left
+  blossoms in the front view (intended occlusion, measured and
+  reported, not asserted).
+* HORIZONTAL ONLY: every other piece is unchanged (both doors with
+  their 4.0 mm risers on row 11, the serpent on row 23, Len on row 17,
+  the back panel on row 58, the base) and the depth rows stay
+  11/17/23/52.5/58; the pull changes no plate's depth interval, so
+  every depth-stack air rule is untouched.
+
+Everything else is V15 exactly, see configs/len_diorama_origin.json: whole
 seated Len, serpent, moon, base, slots, 1.0 mm clear border on every plate,
 the see-through assembly preview, native pixels (LANCZOS to the 300 ppi print
 size, never upscaled; the tree's rotation is the only resampling step and
@@ -277,8 +307,8 @@ from pypdf import PdfReader
 from laser_paths import cut_path, audit_path
 from vector_utils import runvc, svg_doc, path, poly_path, layer
 
-OUT = ROOT/'output/len_diorama_origin_v15'
-TMP = ROOT/'tmp/len_diorama_origin_v15'
+OUT = ROOT/'output/len_diorama_origin_v16'
+TMP = ROOT/'tmp/len_diorama_origin_v16'
 CFG = json.loads((ROOT/'configs/len_diorama_origin.json').read_text(encoding='utf-8'))
 TRUNK_CLEARANCE_MM = CFG['tree_one_piece']['trunk_clearance_mm']
 SHIFT4_MM = 2.0
@@ -286,6 +316,10 @@ SNAKE_ART_MM = 51.5
 CHAR_ART_MM = 78.5
 CHAR_ROW_MM = 17.0
 TREE_ROW_MM = 52.5
+TREE_X_V15_MM = 96.0
+TREE_X_MM = 89.1
+TREE_PULL_MM = TREE_X_V15_MM-TREE_X_MM
+TRUNK_NEAR_MM = 1.5
 DOOR_ROW_MM = 11.0
 DOOR_RISER_MM = next(p.get('riser_mm', 0) for p in CFG['pieces'] if p['id'] == 'door_left')
 BACKDROP_ROW_MM = 58.0
@@ -1093,9 +1127,9 @@ def assembly_clearance(shapes):
 
 
 def tree_clearance(shapes, assets):
-    """V14/V15: the tree stands on its own row 52.5 behind Len (row 17) and the
+    """V14/V15/V16: the tree stands on its own row 52.5 behind Len (row 17) and the
     serpent (row 23), in front of the back panel (row 58), with its trunk
-    base left of the serpent, at the V11 size (0.899x the V10) so its cut
+    base pulled left to the left door (V16: x 89.1, 1.06 mm from its cut), at the V11 size (0.899x the V10) so its cut
     top sits below the door/backdrop top line. Hard checks: the cut
     top never exceeds that line (the doors' 96.0 mm since the V15 lift;
     the back panel's 92.0) and keeps at least 5 mm of air below it; the
@@ -1104,8 +1138,9 @@ def tree_clearance(shapes, assets):
     axis is left of the serpent's printed ink near the base line and the
     tree's own PRINTED ink there (not the pale gap fill) keeps at least
     TRUNK_CLEARANCE_MM from it; the tree's cut below 8 mm (the trunk base)
-    keeps at least that clearance from the left door's cut so the trunk stands
-    visibly in the gap. Reported, not asserted: the tree's cut crossing the
+    keeps at least that clearance (and at most TRUNK_NEAR_MM) from the
+    left door's cut so the trunk stands ALMOST ATTACHED to the door
+    (V16: 1.06 mm, was 7.96 mm at V15's x 96). Reported, not asserted: the tree's cut crossing the
     left door's zone above the trunk, Len's cut, the serpent's cut and the
     right door's cut in the front view - the serpent, Len AND BOTH DOORS
     (front-most row 11 since V14) now stand in front of the tree (see
@@ -1153,12 +1188,15 @@ def tree_clearance(shapes, assets):
     snake_cols = np.nonzero(snake_ink[rows].any(0))[0]
     snake_left = float(snake_cols.min()*res)
     out['trunk_base_x_mm'] = round(gt['mx'], 2)
+    out['trunk_pull_left_mm'] = round(TREE_X_V15_MM-gt['mx'], 2)
+    assert gt['mx'] == TREE_X_MM, ('tree not at the V16 axis', gt['mx'])
     out['serpent_printed_ink_left_edge_near_the_base_line_mm'] = round(snake_left, 2)
     assert gt['mx'] < snake_left, ('trunk base not left of the serpent', gt['mx'], snake_left)
     low = box(-300, 0, 600, 8)
     dd = tree.intersection(low).distance(st['door_left'][0].intersection(low))
     out['trunk_base_region_z8_to_left_door_cut_mm'] = round(dd, 2)
     assert dd >= TRUNK_CLEARANCE_MM, ('trunk base region nears the left door cut', dd)
+    assert dd <= TRUNK_NEAR_MM, ('trunk base region not almost touching the left door cut', dd)
     base_line = box(-300, 0, 600, 2.0)
     cross = tree.intersection(base_line).intersection(st['snake'][0].intersection(base_line))
     out['clear_rims_crossing_the_serpent_cut_at_the_base_line_mm2'] = round(cross.area, 2)
@@ -1349,10 +1387,10 @@ def make_board(assets, shapes, preset, folder):
     bd = assets['backdrop']; ch = assets['character']; tr = assets['tree']; ti = tr['split_info']
     dl, dr = assets['door_left'], assets['door_right']
     nop = sum(len(shapes[p['id']]['openings']) for p in CFG['pieces'])
-    labels = (svg_text(13, 396, f'LEN DIORAMA ORIGIN V15 / {preset["name"]} / {PIECE_COUNT} PIECES', 4.0)
+    labels = (svg_text(13, 396, f'LEN DIORAMA ORIGIN V16 / {preset["name"]} / {PIECE_COUNT} PIECES', 4.0)
         + svg_text(13, 403, f'BASE / {CFG["base_mm"][0]:.0f} x {CFG["base_mm"][1]:.1f} cut / wave art {assets["base"]["w"]:.0f} x {assets["base"]["h"]:.1f} centred + 2.5 clear rim', 3.1)
         + svg_text(13, 410, f'{SLOT_COUNT} SLOTS 18.8 x {preset["slot_width_mm"]:.2f} / rows y {depths} (backdrop: 3 tabs) / {nop} cut-out openings', 3.1)
-        + svg_text(13, 417, f'BACKDROP {shapes["backdrop"]["poly"].bounds[2]-shapes["backdrop"]["poly"].bounds[0]:.0f}x{bd["h"]:.0f} (sky extended into the door zones + moon/clouds printed on it)  TREE one piece {tr["w"]:.0f}x{tr["h"]:.0f} canvas ({CFG["tree_one_piece"]["art_height_mm"]:.1f} mm art = 0.90x the V10 103.5 mm, 1.06x the V8 88 mm, top 9.1 mm below the panel top line, standing on row 52.5 BEHIND the characters (doors front row 11, back panel row 58), V8 skeleton at the {CFG["tree_one_piece"]["skeleton_ref_mm"]:g} mm reference, rotated {CFG["tree_one_piece"]["rotate_deg"]:g} deg clockwise, wood + blossoms printed, {ti["openings"]} openings, {ti["connectors"]} connectors {ti["connector_width_mm"]} mm, {tr["rasters"][0]["effective_ppi"]} ppi)  DOORS L/R {dl["w"]:.1f}x{dl["h"]:.1f} / {dr["w"]:.1f}x{dr["h"]:.1f} ({dl["rasters"][0]["art_height_mm_config"]:.2f} mm art, cut tops 96.0 mm above the base top, 4.0 mm above the back panel on the clear no-ink riser strip under the art, lattice openings cut, FRONT-most row 11 in front of every plate)  SNAKE {assets["snake"]["w"]:.0f}x{assets["snake"]["h"]:.0f} at x 124.0 (51.5 mm art, V13 size; tab, slot, riser and rims NOT scaled)  CHARACTER whole {ch["w"]:.0f}x{ch["h"]:.1f} at x 179.0 ({ch["rasters"][0]["art_height_mm_config"]:.1f} mm art, V13 size, no crop, clear riser in the tab window; both shifted 2.0 mm further right, Len re-rowed 12 -> 17 behind the front doors, the physical depth-air rule replaces the ink rule)  / clear rim {CFG["clear_border_mm"]:.1f}', 3.0))
+        + svg_text(13, 417, f'BACKDROP {shapes["backdrop"]["poly"].bounds[2]-shapes["backdrop"]["poly"].bounds[0]:.0f}x{bd["h"]:.0f} (sky extended into the door zones + moon/clouds printed on it)  TREE one piece {tr["w"]:.0f}x{tr["h"]:.0f} canvas ({CFG["tree_one_piece"]["art_height_mm"]:.1f} mm art = 0.90x the V10 103.5 mm, 1.06x the V8 88 mm, top 9.1 mm below the panel top line, standing on row 52.5 BEHIND the characters (trunk pulled left to x 89.1, 1.06 mm from the left door frame - the V16 pull; doors front row 11, back panel row 58), V8 skeleton at the {CFG["tree_one_piece"]["skeleton_ref_mm"]:g} mm reference, rotated {CFG["tree_one_piece"]["rotate_deg"]:g} deg clockwise, wood + blossoms printed, {ti["openings"]} openings, {ti["connectors"]} connectors {ti["connector_width_mm"]} mm, {tr["rasters"][0]["effective_ppi"]} ppi)  DOORS L/R {dl["w"]:.1f}x{dl["h"]:.1f} / {dr["w"]:.1f}x{dr["h"]:.1f} ({dl["rasters"][0]["art_height_mm_config"]:.2f} mm art, cut tops 96.0 mm above the base top, 4.0 mm above the back panel on the clear no-ink riser strip under the art, lattice openings cut, FRONT-most row 11 in front of every plate)  SNAKE {assets["snake"]["w"]:.0f}x{assets["snake"]["h"]:.0f} at x 124.0 (51.5 mm art, V13 size; tab, slot, riser and rims NOT scaled)  CHARACTER whole {ch["w"]:.0f}x{ch["h"]:.1f} at x 179.0 ({ch["rasters"][0]["art_height_mm_config"]:.1f} mm art, V13 size, no crop, clear riser in the tab window; both shifted 2.0 mm further right, Len re-rowed 12 -> 17 behind the front doors, the physical depth-air rule replaces the ink rule)  / clear rim {CFG["clear_border_mm"]:.1f}', 3.0))
     preview = write_svg(folder/'preview/flat_layout.svg', w, h,
         f'<rect width="{w}" height="{h}" fill="#fffdf8"/>'+ink+reference+cut_layer(items, .17)+labels)
     render(preview, folder/'preview/flat_layout.png', 2.2)
@@ -1435,12 +1473,12 @@ def assembly(assets, shapes, preset, folder):
     inset.append(f'<line x1="0" y1="92" x2="280" y2="92" stroke="#ffffff" stroke-width="{.5/sc:.3f}"/>')
     inset.append(f'<line x1="0" y1="96" x2="280" y2="96" stroke="#ffffff" stroke-width="{.5/sc:.3f}" stroke-dasharray="{2/sc:.2f} {1.2/sc:.2f}"/></g></g>')
     parts.extend(inset)
-    parts.append(svg_text(13, 15, 'LEN DIORAMA ORIGIN V15', 5, TEXT))
+    parts.append(svg_text(13, 15, 'LEN DIORAMA ORIGIN V16', 5, TEXT))
     parts.append(svg_text(13, 23, f'base {bw:.0f} x {bh:.1f} mm / {PIECE_COUNT} pieces / clear rim {CFG["clear_border_mm"]:.1f} mm on every plate / clear acrylic drawn see-through on a dark ground', 3.4))
-    parts.append(svg_text(250, 46, f'front view: both door cut tops (dashed white line, 96.0 mm above the base / 99.0 assembled) stand 4.0 mm ABOVE the back panel top (solid white line, 92.0 / 95.0) - the V15 eye-level lift: each door plate is extended 4.0 mm downward as a clear no-ink riser strip under the unchanged art, tab and slot unchanged; the smaller tree tops at 85.9 mm assembled behind the characters; both doors stand at the FRONT-most row 11 and the right door covers Len\'s right edge by design', 2.4, TEXT))
-    parts.append(svg_text(250, 49.5, f'tree {CFG["tree_one_piece"]["art_height_mm"]:.1f} mm art (0.90x the V10 103.5 mm, top 9.1 mm below the panel top line) behind the characters on row 52.5 (back panel slots at row 58), trunk at x 96 left of the serpent (x 124.0), canopy behind the serpent and Len\'s left edge; doors 89.57 mm art on the 4.0 mm clear riser, serpent and Len at their unchanged V14 positions (x 124.0 / 179.0, rows 23 / 17, 51.5 / 78.5 mm art)', 2.4, TEXT))
+    parts.append(svg_text(250, 46, f'front view: both door cut tops (dashed white line, 96.0 mm above the base / 99.0 assembled) stand 4.0 mm ABOVE the back panel top (solid white line, 92.0 / 95.0) - the V15 eye-level lift: each door plate is extended 4.0 mm downward as a clear no-ink riser strip under the unchanged art, tab and slot unchanged; the smaller tree tops at 85.9 mm assembled behind the characters; both doors stand at the FRONT-most row 11 and the right door covers Len\'s right edge by design; the pulled tree\'s trunk stops 1.06 mm short of the left door\'s outer frame - almost attached (V16)', 2.4, TEXT))
+    parts.append(svg_text(250, 49.5, f'tree {CFG["tree_one_piece"]["art_height_mm"]:.1f} mm art (0.90x the V10 103.5 mm, top 9.1 mm below the panel top line) behind the characters on row 52.5 (back panel slots at row 58), trunk pulled left to x 89.1, its trunk base 1.06 mm from the left door\'s frame (the V16 pull, hard check), left of the serpent (x 124.0), canopy behind the serpent and Len\'s left edge; doors 89.57 mm art on the 4.0 mm clear riser, serpent and Len at their unchanged V14 positions (x 124.0 / 179.0, rows 23 / 17, 51.5 / 78.5 mm art)', 2.4, TEXT))
     ti = assets['tree']['split_info']; nopen = sum(len(shapes[p['id']]['openings']) for p in CFG['pieces'])
-    parts.append(svg_text(13, 246, f'V15 / {preset["name"]} / back panel: sky + moon and clouds (doors no longer printed on it) / tree as ONE cut piece (trunk, branches and blossoms printed on it, {ti["openings"]} cut-out openings, {ti["connectors"]} twig connectors {ti["connector_width_mm"]} mm wide, {CFG["tree_one_piece"]["art_height_mm"]:.1f} mm art) at 0.90x V10 with its top 9.1 mm below the panel top line, behind the characters on row 52.5 (back panel slots at row 58), trunk base still in the gap between the left door and Len, behind the serpent / two lattice door plates at the sides, pulled to the FRONT-most row 11 in front of every plate (1.0 mm of depth air to Len at 5T, hard check) and each extended {DOOR_RISER_MM:g} mm downward as a clear no-ink riser strip under the unchanged 89.57 mm art: cut tops 96.0 mm above the base top, 4.0 mm above the back panel (the eye-level lift; tabs, slots and base unchanged) / serpent and Len at their unchanged V14 axes x 124.0 / 179.0 (rows 23 / 17, 51.5 / 78.5 mm art)', 3.1))
+    parts.append(svg_text(13, 246, f'V16 / {preset["name"]} / back panel: sky + moon and clouds (doors no longer printed on it) / tree as ONE cut piece (trunk, branches and blossoms printed on it, {ti["openings"]} cut-out openings, {ti["connectors"]} twig connectors {ti["connector_width_mm"]} mm wide, {CFG["tree_one_piece"]["art_height_mm"]:.1f} mm art) at 0.90x V10 with its top 9.1 mm below the panel top line, behind the characters on row 52.5 (back panel slots at row 58), trunk base pulled left to the left door (V16: 1.06 mm from its cut edge, almost attached), behind the serpent / two lattice door plates at the sides, pulled to the FRONT-most row 11 in front of every plate (1.0 mm of depth air to Len at 5T, hard check) and each extended {DOOR_RISER_MM:g} mm downward as a clear no-ink riser strip under the unchanged 89.57 mm art: cut tops 96.0 mm above the base top, 4.0 mm above the back panel (the eye-level lift; tabs, slots and base unchanged) / serpent and Len at their unchanged V14 axes x 124.0 / 179.0 (rows 23 / 17, 51.5 / 78.5 mm art)', 3.1))
     parts.append(svg_text(13, 253, f'/ serpent plate / whole Len plate, feet on the base line, carried by a clear riser in the tab window / {nopen} cut-out openings in total, {CUT_PATH_COUNT} closed cut paths / 7 pieces, {SLOT_COUNT} slots', 3.1))
     svg = write_svg(folder/'preview/assembly.svg', 400, 260, ''.join(parts))
     render(svg, folder/'preview/assembly.png', 2.7)
