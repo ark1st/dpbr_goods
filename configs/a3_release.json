@@ -1,5 +1,5 @@
 {
-  "revision": "A3-2026-11-29-len-origin-v14",
+  "revision": "A3-2026-11-29-len-origin-v15",
   "canvas_mm": [
     420,
     297
@@ -154,28 +154,28 @@
       "git_path": "snapshots/len_pad_bud_guard/output/len_diorama_pad_v1/5T/03_CUT_ONLY.pdf"
     },
     {
-      "file": "output/len_diorama_origin_v14/3T/02_MASTER.ai",
-      "commit": "fcc8b485f2cd67f15f92927a7b5745e93537bfd2",
-      "sha256": "97dbf20885f2e36eaa61986dc98a498192545fec0744d614e182064b244b53b4",
-      "git_path": "output/len_diorama_origin_v14/3T/02_MASTER.ai"
+      "file": "output/len_diorama_origin_v15/3T/02_MASTER.ai",
+      "commit": "530ff6505dc50069153e3f35909bd260dcb1e38b",
+      "sha256": "26aa61d7b1ca68b1a5c539678b1848587e5b160c88cf02254a71ec33e112d86f",
+      "git_path": "output/len_diorama_origin_v15/3T/02_MASTER.ai"
     },
     {
-      "file": "output/len_diorama_origin_v14/3T/03_CUT_ONLY.pdf",
-      "commit": "fcc8b485f2cd67f15f92927a7b5745e93537bfd2",
-      "sha256": "34c8d76fe782bc6697993656cbf064f3a1a049995655607c62ad818740f14c29",
-      "git_path": "output/len_diorama_origin_v14/3T/03_CUT_ONLY.pdf"
+      "file": "output/len_diorama_origin_v15/3T/03_CUT_ONLY.pdf",
+      "commit": "530ff6505dc50069153e3f35909bd260dcb1e38b",
+      "sha256": "292751da89b767957bc028a6c9e14f29e2036dcb916912a4883d1f740a91bc15",
+      "git_path": "output/len_diorama_origin_v15/3T/03_CUT_ONLY.pdf"
     },
     {
-      "file": "output/len_diorama_origin_v14/5T/02_MASTER.ai",
-      "commit": "fcc8b485f2cd67f15f92927a7b5745e93537bfd2",
-      "sha256": "bdc84ca5e6d016bc458753980411e9044a808f28e20d7cdeed8863ed4c491505",
-      "git_path": "output/len_diorama_origin_v14/5T/02_MASTER.ai"
+      "file": "output/len_diorama_origin_v15/5T/02_MASTER.ai",
+      "commit": "530ff6505dc50069153e3f35909bd260dcb1e38b",
+      "sha256": "281b0e74aa0e452e5172d350d3c1700fe6cbd110a57517b3f9f3b5b248e30e6b",
+      "git_path": "output/len_diorama_origin_v15/5T/02_MASTER.ai"
     },
     {
-      "file": "output/len_diorama_origin_v14/5T/03_CUT_ONLY.pdf",
-      "commit": "fcc8b485f2cd67f15f92927a7b5745e93537bfd2",
-      "sha256": "174723435ef4748583885d922781d37a0fd2b3cf4b8aba16cccc7774e0df788c",
-      "git_path": "output/len_diorama_origin_v14/5T/03_CUT_ONLY.pdf"
+      "file": "output/len_diorama_origin_v15/5T/03_CUT_ONLY.pdf",
+      "commit": "530ff6505dc50069153e3f35909bd260dcb1e38b",
+      "sha256": "e52871aa6f3b442093dc2d3f7640e9d487615b2d0deef1eb6162eba9e378fc72",
+      "git_path": "output/len_diorama_origin_v15/5T/03_CUT_ONLY.pdf"
     }
   ],
   "cadena_source_part_ids": [
@@ -251,7 +251,7 @@
       ],
       "masters_commit": "73a282329ebfe1fd46aa17fa23b79383c18440fd",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V2 masters (commit 73a2823, local, never pushed as a release): one back panel, 1.0 mm rim and see-through preview. Its composition is the owner's preferred design and the base of V4, V6, V7, V8, V9, V10, V11, V12, V13 and V14 (the V2 masters themselves were never gated as a release; V6 re-registers the same composition with the tree printed diagonally the right way and Len shown whole)."
+      "reason": "Len ORIGIN V2 masters (commit 73a2823, local, never pushed as a release): one back panel, 1.0 mm rim and see-through preview. Its composition is the owner's preferred design and the base of V4, V6, V7, V8, V9, V10, V11, V12, V13, V14 and V15 (the V2 masters themselves were never gated as a release; V6 re-registers the same composition with the tree printed diagonally the right way and Len shown whole)."
     },
     {
       "commit": "657a4846ad78f481a2a64e10f496ba26291aefdc",
@@ -275,7 +275,7 @@
       "masters_commit": "a2a83cd9d70a317acf075caccf3118374421d028",
       "registration_commit": "84be30ca4085c295d211f5a96ff807f63fcabfca",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V4 masters (commit a2a83cd, release registration 84be30c; pushed to after_days/sleeg only, never to main/output_len): the V2 design with the blossom tree printed into the back panel (but rotated the wrong way by a builder sign error) and Len cropped at the seat line. The owner wants exactly two changes on V4 - the cropping fixed and the tree diagonal like the concept - which V6 applied; V4 was superseded by V5, V6, V7, V8, V9, V10, V11, V12, V13 and then V14 before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V4 masters (commit a2a83cd, release registration 84be30c; pushed to after_days/sleeg only, never to main/output_len): the V2 design with the blossom tree printed into the back panel (but rotated the wrong way by a builder sign error) and Len cropped at the seat line. The owner wants exactly two changes on V4 - the cropping fixed and the tree diagonal like the concept - which V6 applied; V4 was superseded by V5, V6, V7, V8, V9, V10, V11, V12, V13, V14 and then V15 before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "c91c4a492c6b8d9dd03e148b04d4ab898ec67ff2",
@@ -299,7 +299,7 @@
       "masters_commit": "62963a8a8a8684a4bff3f16debdd52f3ca4519e7",
       "registration_commit": "b40cd6b83c4bd1f3e34a232e8ff702e1983c938d",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V6 masters (commit 62963a8, release registration b40cd6b; pushed to after_days/sleeg only, never to main/output_len): the V4 design with Len shown whole and the blossom tree printed into the back panel leaning up to the right (35 deg clockwise, 100 mm). The owner then decided the tree must be separate assets (\"벚꽃하고 나무는 별도 에셋으로 분리해줘\"), so V6 was superseded by V7 (the tree as its own wood cut piece plus six pink blossom cluster plates on clear stems) and then by V8, V9, V10, V11, V12, V13 and V14 before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V6 masters (commit 62963a8, release registration b40cd6b; pushed to after_days/sleeg only, never to main/output_len): the V4 design with Len shown whole and the blossom tree printed into the back panel leaning up to the right (35 deg clockwise, 100 mm). The owner then decided the tree must be separate assets (\"벚꽃하고 나무는 별도 에셋으로 분리해줘\"), so V6 was superseded by V7 (the tree as its own wood cut piece plus six pink blossom cluster plates on clear stems) and then by V8, V9, V10, V11, V12, V13, V14 and V15 before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "3a0d70faa403b1559d2f72732d8c25befc455adb",
@@ -311,7 +311,7 @@
       "masters_commit": "e8a480e61fa3a534d72a6acf0126a318195d812b",
       "registration_commit": "3a0d70faa403b1559d2f72732d8c25befc455adb",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V7 masters (commit e8a480e, release registration 3a0d70f; pushed to after_days/sleeg only, never to main/output_len): the blossom tree split into a wood cut piece plus six pink blossom cluster plates on clear stems, the lattice doors still printed flat on the back panel. The owner corrected the design (\"벚꽃-나무는 하나여야지\" - the blossom tree must be ONE piece; \"저 문\" - the assets he wanted separate are the doors), so V7 was superseded by V8 (one-piece tree with real cut-out openings, two lattice door plates, sky extended into the former door zones) and then by V9, V10, V11, V12, V13 and V14 before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V7 masters (commit e8a480e, release registration 3a0d70f; pushed to after_days/sleeg only, never to main/output_len): the blossom tree split into a wood cut piece plus six pink blossom cluster plates on clear stems, the lattice doors still printed flat on the back panel. The owner corrected the design (\"벚꽃-나무는 하나여야지\" - the blossom tree must be ONE piece; \"저 문\" - the assets he wanted separate are the doors), so V7 was superseded by V8 (one-piece tree with real cut-out openings, two lattice door plates, sky extended into the former door zones) and then by V9, V10, V11, V12, V13, V14 and V15 before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "268357cd5c6811d8699a91887b1176d259b8343c",
@@ -323,7 +323,7 @@
       "masters_commit": "13a36350f91cbab02a4916746e64eaaafc24f481",
       "registration_commit": "268357cd5c6811d8699a91887b1176d259b8343c",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V8 masters (commit 13a3635, release registration 268357c; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree with real cut-out openings at 88 mm art standing behind Len (trunk at scene x 131, canopy crossing behind her), the two lattice door plates at 85 mm art (cut tops 87.45 mm above the base top, shorter than the back panel's 92.0 mm). The owner's final tweaks (\"마지막 수정 문하고 배경 높이만 좀 맞춰주고 벛꽃나무는 문하고 캐릭터사이 왼쪽으로 빼봐\" - match the door and backdrop heights; pull the blossom tree out to the left, between the door and the character) superseded it by V9 (doors at 89.57 mm art with their cut tops level with the back panel; the same one-piece tree at 56.0 mm art in the gap between the left door and Len, trunk at scene x 96) and then by V10 (the same tree restored past its V8 size and grown to 103.5 mm art, its cut top on the shared 92.0 mm door/backdrop line) and then by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art so its top sits below that line) and then by V12 (the serpent and Len nudged 3.0 mm further right and shrunk, the same tree moved behind the doors) and then by V13 (the serpent and Len nudged the last 0.5 mm to the fixed right door's ink-clear limit) and then by V14 (the serpent and Len shifted 2.0 mm further right and both doors pulled out to the front-most row in front of every asset) before publication. Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V8 masters (commit 13a3635, release registration 268357c; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree with real cut-out openings at 88 mm art standing behind Len (trunk at scene x 131, canopy crossing behind her), the two lattice door plates at 85 mm art (cut tops 87.45 mm above the base top, shorter than the back panel's 92.0 mm). The owner's final tweaks (\"마지막 수정 문하고 배경 높이만 좀 맞춰주고 벛꽃나무는 문하고 캐릭터사이 왼쪽으로 빼봐\" - match the door and backdrop heights; pull the blossom tree out to the left, between the door and the character) superseded it by V9 (doors at 89.57 mm art with their cut tops level with the back panel; the same one-piece tree at 56.0 mm art in the gap between the left door and Len, trunk at scene x 96) and then by V10 (the same tree restored past its V8 size and grown to 103.5 mm art, its cut top on the shared 92.0 mm door/backdrop line) and then by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art so its top sits below that line) and then by V12 (the serpent and Len nudged 3.0 mm further right and shrunk, the same tree moved behind the doors) and then by V13 (the serpent and Len nudged the last 0.5 mm to the fixed right door's ink-clear limit) and then by V14 (the serpent and Len shifted 2.0 mm further right and both doors pulled out to the front-most row in front of every asset) and then by V15 (both door arts lifted 4.0 mm on their plates by the clear no-ink riser strip under the art, the eye-level correction; every other plate unchanged) before publication. Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "3183a13b1016ff506acb2efec0bf59350eb88674",
@@ -335,7 +335,7 @@
       "masters_commit": "43c04f681a5681a7c8e602bd2e59538ed24a7c59",
       "registration_commit": "3183a13b1016ff506acb2efec0bf59350eb88674",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V9 masters (commit 43c04f6, release registration 3183a13; pushed to after_days/sleeg only, never to main/output_len): both lattice door plates at 89.57 mm art with their cut tops level with the back panel (92.0 mm above the base top), the one-piece tree shrunk to 56.0 mm art (cut top 50.7 mm above the base top) standing in the gap between the left door and Len with 1 mm from both cuts. The owner's request (\"나무 사이즈 복원하고 문그림하고 배경의 높이가 맞을때까지만 키워\" - restore the tree's size and grow it only up to the height where the door art and the backdrop line up) superseded it by V10 (the same one-piece tree restored past its V8 size and grown to 103.5 mm art so its cut top stands on the shared 92.0 mm line, trunk base still at scene x 96; at that size its canopy sits behind the serpent, Len's left edge and the left door's top-right corner across rows) before publication; V10 was itself superseded by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art) and then by V12 (the serpent and Len nudged 3.0 mm further right and shrunk, the tree moved behind the doors) and then by V13 (the serpent and Len nudged the last 0.5 mm to the fixed right door's ink-clear limit) and then by V14 (the serpent and Len shifted 2.0 mm further right and both doors pulled out to the front-most row in front of every asset). kept for before/after review only."
+      "reason": "Len ORIGIN V9 masters (commit 43c04f6, release registration 3183a13; pushed to after_days/sleeg only, never to main/output_len): both lattice door plates at 89.57 mm art with their cut tops level with the back panel (92.0 mm above the base top), the one-piece tree shrunk to 56.0 mm art (cut top 50.7 mm above the base top) standing in the gap between the left door and Len with 1 mm from both cuts. The owner's request (\"나무 사이즈 복원하고 문그림하고 배경의 높이가 맞을때까지만 키워\" - restore the tree's size and grow it only up to the height where the door art and the backdrop line up) superseded it by V10 (the same one-piece tree restored past its V8 size and grown to 103.5 mm art so its cut top stands on the shared 92.0 mm line, trunk base still at scene x 96; at that size its canopy sits behind the serpent, Len's left edge and the left door's top-right corner across rows) before publication; V10 was itself superseded by V11 (the serpent and Len nudged 3.5 mm right together, the same tree shrunk to 93.0 mm art) and then by V12 (the serpent and Len nudged 3.0 mm further right and shrunk, the tree moved behind the doors) and then by V13 (the serpent and Len nudged the last 0.5 mm to the fixed right door's ink-clear limit) and then by V14 (the serpent and Len shifted 2.0 mm further right and both doors pulled out to the front-most row in front of every asset) and then by V15 (both door arts lifted 4.0 mm on their plates by the clear no-ink riser strip under the art, the eye-level correction; every other plate unchanged). kept for before/after review only."
     },
     {
       "commit": "7724304de8b2e38900e617a7a5e0b009ac9982cf",
@@ -347,7 +347,7 @@
       "masters_commit": "1ca74fc7dcb2bb5902e2cc4fc45ee948ccc21cb4",
       "registration_commit": "7724304de8b2e38900e617a7a5e0b009ac9982cf",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V10 masters (commit 1ca74fc, release registration 7724304; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree restored past its V8 size and grown to 103.5 mm art (1.176x the V8 88 mm) until its cut top stood on the shared door/backdrop top line (91.99 mm above the base top, 94.99 mm assembled; the doors and back panel at 92.0 / 95.0), the trunk base at scene x 96 on row 31, alone on its row, with front-view cross-row overlaps behind the serpent (24.9 % of its cut), Len's left edge (10.1 %) and the left door's top-right corner; serpent at x 115 and Len at x 170 as V4-V9. The owner's request (\"뱀하고 렌 오른쪽으로 조금만 밀고 벚꽃나무 조금만 줄이자\" - push the serpent and Len slightly to the right and shrink the cherry tree a little) superseded it by V11 (the serpent and Len shifted 3.5 mm right together with only their base slots moving, Len's printed ink keeping 1.42 mm clear of the right door's ink, and the same tree shrunk to 93.0 mm art = 0.899x, its cut top 9.3 mm below the shared line) and then by V13 (the serpent and Len nudged the last 0.5 mm right to the fixed right door's ink-clear limit at their unchanged V12 sizes, the tree and the doors untouched) and then by V14 (the serpent and Len shifted 2.0 mm further right at their unchanged sizes and both doors pulled out to the front-most row in front of every asset, Len re-rowed 12 -> 17 behind them). Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V10 masters (commit 1ca74fc, release registration 7724304; pushed to after_days/sleeg only, never to main/output_len): the one-piece tree restored past its V8 size and grown to 103.5 mm art (1.176x the V8 88 mm) until its cut top stood on the shared door/backdrop top line (91.99 mm above the base top, 94.99 mm assembled; the doors and back panel at 92.0 / 95.0), the trunk base at scene x 96 on row 31, alone on its row, with front-view cross-row overlaps behind the serpent (24.9 % of its cut), Len's left edge (10.1 %) and the left door's top-right corner; serpent at x 115 and Len at x 170 as V4-V9. The owner's request (\"뱀하고 렌 오른쪽으로 조금만 밀고 벚꽃나무 조금만 줄이자\" - push the serpent and Len slightly to the right and shrink the cherry tree a little) superseded it by V11 (the serpent and Len shifted 3.5 mm right together with only their base slots moving, Len's printed ink keeping 1.42 mm clear of the right door's ink, and the same tree shrunk to 93.0 mm art = 0.899x, its cut top 9.3 mm below the shared line) and then by V13 (the serpent and Len nudged the last 0.5 mm right to the fixed right door's ink-clear limit at their unchanged V12 sizes, the tree and the doors untouched) and then by V14 (the serpent and Len shifted 2.0 mm further right at their unchanged sizes and both doors pulled out to the front-most row in front of every asset, Len re-rowed 12 -> 17 behind them) and then by V15 (both door arts lifted 4.0 mm on their plates by the clear no-ink riser strip under the art, the eye-level correction; every other plate unchanged). Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "26ceb031007eb2fdc4f1344a7d3f0123f3afa9c9",
@@ -359,7 +359,7 @@
       "masters_commit": "b776f6c88cecf7aafb9bbb60f45dbf10fe02462f",
       "registration_commit": "26ceb031007eb2fdc4f1344a7d3f0123f3afa9c9",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V11 masters (commit b776f6c, release registration 26ceb03; pushed to after_days/sleeg only, never to main/output_len): the serpent and Len shifted 3.5 mm right together (snake x 115 -> 118.5, character x 170 -> 173.5, rows 23/12 and their 55 mm tab-axis spacing kept, the standee plates byte-identical to V10 with only their two base slots moving, Len's printed ink keeping 1.42 mm of sky from the right door's ink), the one-piece tree shrunk to 93.0 mm art (0.899x the V10 103.5 mm, 1.057x the V8 88 mm) so its cut top stands 9.14 mm below the shared door/backdrop top line (82.86 mm above the base top, 85.86 mm assembled), the trunk base at scene x 96 on row 31, alone on its row; rows 12/23/31/47/56; the one-piece print inset widened 0.6 -> 0.65 mm for the 0.5 mm ink-to-cut check margin. The owner's request (\"조금더 렌하고 뱀이 오른쪽 + 사이즈 살짝 줄여 / 그리고 벛꽃 나무가 문 뒤로가게 조정\" - push Len and the serpent a bit further right, shrink them a little, and put the cherry tree behind the doors) superseded it by V12 (the serpent and Len shifted another 3.0 mm right to x 121.5/176.5 and shrunk to 51.5/78.5 mm art with the 18 mm tabs, 18.8 mm slots, 12.25 mm riser width and 1.0 mm rims unscaled, Len's printed ink 0.75 mm clear of the right door's on the 0.25 mm ink grid, and the unchanged tree moved from row 31 to row 52.5 BEHIND the doors with the back panel's three slots moved from row 56 to 58 so the 5 mm thick tree plate fits between the doors and the panel at 5T with 0.5 mm of air on each side) and then by V13 (the serpent and Len shifted the last 0.5 mm right to x 122.0/177.0 at their unchanged V12 sizes, Len's printed ink one 0.25 mm ink-grid cell clear of the fixed right door's ink, the hard check eased 0.5 -> 0.25 mm; the doors and the tree untouched) and then by V14 (the serpent and Len shifted 2.0 mm further right to x 124.0/179.0 and both doors moved to the front-most depth row 11 in front of every asset, Len re-rowed to 17 behind them and the front-view ink rule replaced by the depth-stack physical clearance). Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V11 masters (commit b776f6c, release registration 26ceb03; pushed to after_days/sleeg only, never to main/output_len): the serpent and Len shifted 3.5 mm right together (snake x 115 -> 118.5, character x 170 -> 173.5, rows 23/12 and their 55 mm tab-axis spacing kept, the standee plates byte-identical to V10 with only their two base slots moving, Len's printed ink keeping 1.42 mm of sky from the right door's ink), the one-piece tree shrunk to 93.0 mm art (0.899x the V10 103.5 mm, 1.057x the V8 88 mm) so its cut top stands 9.14 mm below the shared door/backdrop top line (82.86 mm above the base top, 85.86 mm assembled), the trunk base at scene x 96 on row 31, alone on its row; rows 12/23/31/47/56; the one-piece print inset widened 0.6 -> 0.65 mm for the 0.5 mm ink-to-cut check margin. The owner's request (\"조금더 렌하고 뱀이 오른쪽 + 사이즈 살짝 줄여 / 그리고 벛꽃 나무가 문 뒤로가게 조정\" - push Len and the serpent a bit further right, shrink them a little, and put the cherry tree behind the doors) superseded it by V12 (the serpent and Len shifted another 3.0 mm right to x 121.5/176.5 and shrunk to 51.5/78.5 mm art with the 18 mm tabs, 18.8 mm slots, 12.25 mm riser width and 1.0 mm rims unscaled, Len's printed ink 0.75 mm clear of the right door's on the 0.25 mm ink grid, and the unchanged tree moved from row 31 to row 52.5 BEHIND the doors with the back panel's three slots moved from row 56 to 58 so the 5 mm thick tree plate fits between the doors and the panel at 5T with 0.5 mm of air on each side) and then by V13 (the serpent and Len shifted the last 0.5 mm right to x 122.0/177.0 at their unchanged V12 sizes, Len's printed ink one 0.25 mm ink-grid cell clear of the fixed right door's ink, the hard check eased 0.5 -> 0.25 mm; the doors and the tree untouched) and then by V14 (the serpent and Len shifted 2.0 mm further right to x 124.0/179.0 and both doors moved to the front-most depth row 11 in front of every asset, Len re-rowed to 17 behind them and the front-view ink rule replaced by the depth-stack physical clearance) and then by V15 (both door arts lifted 4.0 mm on their plates by the clear no-ink riser strip under the art, the eye-level correction; every other plate unchanged). Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "c314fdf5be108a974307c5fa7b67dcf3788357bf",
@@ -371,7 +371,7 @@
       "masters_commit": "b2bbed6bd78b47c8ceeed3dcc57ecdd499f9c1e2",
       "registration_commit": "c314fdf5be108a974307c5fa7b67dcf3788357bf",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V12 masters (commit b2bbed6, release registration c314fdf; pushed to after_days/sleeg only, never to main/output_len): the serpent and Len shifted 3.0 mm further right together (snake x 118.5 -> 121.5, character x 173.5 -> 176.5, rows 23/12 and their 55 mm tab-axis spacing kept, the standee plates byte-identical to V11 with only their two base slots moving), shrunk to 51.5 / 78.5 mm art (18 mm tabs, 18.8 mm slots, 12.25 mm riser width and 1.0 mm rims unscaled; Len's printed ink 0.75 mm clear of the right door's on the 0.25 mm ink grid = 0.61 mm exact), and the unchanged one-piece tree (93.0 mm art, cut top 82.86 mm above the base top) moved from row 31 to row 52.5 BEHIND both doors with the back panel's three slots moved from row 56 to 58 so the 5 mm thick tree plate fits between the doors and the panel at 5T with 0.5 mm of air on each side; rows 12/23/47/52.5/58. The owner's request (\"문을 맨 앞 캐릭터들 살짝만 더 오른쪽 ㄱㄱ\" - nudge the front-most characters - Len and the serpent - slightly further right, the doors and the cherry tree staying where V12 put them) superseded it by V13 (the serpent and Len shifted the last 0.5 mm right to x 122.0/177.0 - 7.0 mm right of the V10 axes - at their unchanged V12 sizes; the fixed right door's ink left only 0.61 mm of exact sky, so 0.5 mm is the largest nudge keeping Len's printed ink clear of the door's: one 0.25 mm ink-grid cell remains, the hard check eases 0.5 -> 0.25 mm and a further nudge would need the door itself to move; the doors, the tree and every other plate unchanged) and then by V14 (the owner asked for 2.0 mm more right - \"조금만 오른쪽은 문제 없지 않아?\" answered \"ㅇㅇ\" - and for the doors in front of every asset - \"그리고 문을 모든 에셋의 앞으로 끌고 나와\": the serpent and Len shifted to x 124.0/179.0, both doors moved from row 47 to the front-most row 11 with Len re-rowed 12 -> 17 behind them, and the front-view ink rule replaced by the depth-stack physical clearance). Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V12 masters (commit b2bbed6, release registration c314fdf; pushed to after_days/sleeg only, never to main/output_len): the serpent and Len shifted 3.0 mm further right together (snake x 118.5 -> 121.5, character x 173.5 -> 176.5, rows 23/12 and their 55 mm tab-axis spacing kept, the standee plates byte-identical to V11 with only their two base slots moving), shrunk to 51.5 / 78.5 mm art (18 mm tabs, 18.8 mm slots, 12.25 mm riser width and 1.0 mm rims unscaled; Len's printed ink 0.75 mm clear of the right door's on the 0.25 mm ink grid = 0.61 mm exact), and the unchanged one-piece tree (93.0 mm art, cut top 82.86 mm above the base top) moved from row 31 to row 52.5 BEHIND both doors with the back panel's three slots moved from row 56 to 58 so the 5 mm thick tree plate fits between the doors and the panel at 5T with 0.5 mm of air on each side; rows 12/23/47/52.5/58. The owner's request (\"문을 맨 앞 캐릭터들 살짝만 더 오른쪽 ㄱㄱ\" - nudge the front-most characters - Len and the serpent - slightly further right, the doors and the cherry tree staying where V12 put them) superseded it by V13 (the serpent and Len shifted the last 0.5 mm right to x 122.0/177.0 - 7.0 mm right of the V10 axes - at their unchanged V12 sizes; the fixed right door's ink left only 0.61 mm of exact sky, so 0.5 mm is the largest nudge keeping Len's printed ink clear of the door's: one 0.25 mm ink-grid cell remains, the hard check eases 0.5 -> 0.25 mm and a further nudge would need the door itself to move; the doors, the tree and every other plate unchanged) and then by V14 (the owner asked for 2.0 mm more right - \"조금만 오른쪽은 문제 없지 않아?\" answered \"ㅇㅇ\" - and for the doors in front of every asset - \"그리고 문을 모든 에셋의 앞으로 끌고 나와\": the serpent and Len shifted to x 124.0/179.0, both doors moved from row 47 to the front-most row 11 with Len re-rowed 12 -> 17 behind them, and the front-view ink rule replaced by the depth-stack physical clearance) and then by V15 (both door arts lifted 4.0 mm on their plates by the clear no-ink riser strip under the art, the eye-level correction; every other plate unchanged). Masters and preview stay retrievable at the masters commit."
     },
     {
       "commit": "c27c2c16b49f71dc38805ec7a7790ccd74ecccfa",
@@ -383,7 +383,19 @@
       "masters_commit": "3701ee7bc0b7656e864830d13f7a0b4766939172",
       "registration_commit": "c27c2c16b49f71dc38805ec7a7790ccd74ecccfa",
       "status": "superseded_before_publication",
-      "reason": "Len ORIGIN V13 masters (commit 3701ee7, release registration c27c2c1; pushed to after_days/sleeg only, never to main/output_len): the serpent and Len shifted the last 0.5 mm right TOGETHER (snake x 121.5 -> 122.0, character x 176.5 -> 177.0, rows 23/12 and their 55 mm tab-axis spacing kept, the standee plates byte-identical to V12 with only their two base slots moving, Len's printed ink right edge 208.31 one 0.25 mm ink-grid cell - exact sky 0.12 mm - clear of the fixed right door's printed ink 208.42, the hard check eased 0.5 -> 0.25 mm at the owner's request, a further nudge needing the door itself to move), sizes and every other plate unchanged from V12; rows 12/23/47/52.5/58. The owner's requests (\"조금만 오른쪽은 문제 없지 않아?\" - answered \"ㅇㅇ\" to the proposal of 2 mm more right; \"그리고 문을 모든 에셋의 앞으로 끌고 나와\" - pull the doors out in front of every asset) superseded it by V14 (the serpent and Len shifted 2.0 mm further right together to x 124.0/179.0 - 9.0 mm right of the V10 axes - at their unchanged sizes, BOTH lattice doors moved from row 47 to the front-most depth row 11 in front of every other plate with their x axes, sizes and art unchanged - the front-most row the base slot fit allows - and Len re-rowed 12 -> 17 so her plate keeps 1.0 mm (5T) / 3.0 mm (3T) of depth air behind the doors; with the doors standing in front of her, the front-view ink rule was replaced by the stacked-scene physical clearance between the plates - the depth rows keep the door plates' back faces and her front face >= 0.4 mm apart at both presets - and the right door now covers about 2.0 mm of her printed ink's right edge in the front view BY DESIGN; the serpent, the tree, the back panel and the base outline unchanged). Masters and preview stay retrievable at the masters commit."
+      "reason": "Len ORIGIN V13 masters (commit 3701ee7, release registration c27c2c1; pushed to after_days/sleeg only, never to main/output_len): the serpent and Len shifted the last 0.5 mm right TOGETHER (snake x 121.5 -> 122.0, character x 176.5 -> 177.0, rows 23/12 and their 55 mm tab-axis spacing kept, the standee plates byte-identical to V12 with only their two base slots moving, Len's printed ink right edge 208.31 one 0.25 mm ink-grid cell - exact sky 0.12 mm - clear of the fixed right door's printed ink 208.42, the hard check eased 0.5 -> 0.25 mm at the owner's request, a further nudge needing the door itself to move), sizes and every other plate unchanged from V12; rows 12/23/47/52.5/58. The owner's requests (\"조금만 오른쪽은 문제 없지 않아?\" - answered \"ㅇㅇ\" to the proposal of 2 mm more right; \"그리고 문을 모든 에셋의 앞으로 끌고 나와\" - pull the doors out in front of every asset) superseded it by V14 (the serpent and Len shifted 2.0 mm further right together to x 124.0/179.0 - 9.0 mm right of the V10 axes - at their unchanged sizes, BOTH lattice doors moved from row 47 to the front-most depth row 11 in front of every other plate with their x axes, sizes and art unchanged - the front-most row the base slot fit allows - and Len re-rowed 12 -> 17 so her plate keeps 1.0 mm (5T) / 3.0 mm (3T) of depth air behind the doors; with the doors standing in front of her, the front-view ink rule was replaced by the stacked-scene physical clearance between the plates - the depth rows keep the door plates' back faces and her front face >= 0.4 mm apart at both presets - and the right door now covers about 2.0 mm of her printed ink's right edge in the front view BY DESIGN; the serpent, the tree, the back panel and the base outline unchanged). It was then superseded by V15 (the owner's eye-level door lift: both door arts lifted 4.0 mm by the clear no-ink riser strip under the art, cut tops 96.0 mm above the base top, 4.0 mm above the back panel; tabs, slots and every other plate unchanged). Masters and preview stay retrievable at the masters commit."
+    },
+    {
+      "commit": "e83b657fa2df2763a4b06a0169663298fb2d03fb",
+      "revision": "A3-2026-11-29-len-origin-v14",
+      "groups": [
+        "07_len_origin/3T",
+        "07_len_origin/5T"
+      ],
+      "masters_commit": "fcc8b485f2cd67f15f92927a7b5745e93537bfd2",
+      "registration_commit": "e83b657fa2df2763a4b06a0169663298fb2d03fb",
+      "status": "superseded_before_publication",
+      "reason": "Len ORIGIN V14 masters (commit fcc8b48, release registration e83b657; pushed to after_days/sleeg only, never to main/output_len): the serpent and Len shifted 2.0 mm right TOGETHER (snake x 122.0 -> 124.0, character x 177.0 -> 179.0, rows 23/17 and their 55 mm tab-axis spacing kept, 9.0 mm right of the V10 axes, the standee plates byte-identical to V13 with only their two base slots moving), BOTH lattice doors moved from row 47 to the front-most depth row 11 IN FRONT of every other plate (x axes 55.5 / 224.5, 89.57 mm art, plates unchanged - the front-most row the base slot fit allows), Len re-rowed 12 -> 17 behind them with 1.0 mm (5T) / 3.0 mm (3T) of depth air (the stacked-scene physical rule replacing the V13 front-view ink rule, the right door covering about 2.0 mm of her ink's right edge by design); sizes and every other plate unchanged from V13; rows 11/17/23/52.5/58, door cut tops 92.0 mm above the base top level with the back panel. The owner's request (\"이거 좀 시야로 볼때 이상하니까 문을 위로 올리는거 보정치 주는거 어캐 생각해?\" - answered \"ㅇㅇ\" to the proposal of the 4.0 mm clear-riser door lift) superseded it by V15 (both lattice door plates extended 4.0 mm downward as a clear no-ink riser strip under the unchanged art, so each cut top stands 96.0 mm above the base top - 99.0 mm assembled - 4.0 mm above the back panel's 92.0 and the door tops line up with the backdrop top at eye level; the 18 mm tabs hang from the riser strip's bottom edge with the same depth, so the base tabs/slots and the base outline are unchanged, and every other plate is untouched). Masters and preview stay retrievable at the masters commit."
     }
   ],
   "len_layout": {
@@ -523,18 +535,25 @@
       "role": "superseded ORIGIN V12 assembly preview (the serpent and Len nudged 3.0 mm right and shrunk to 51.5 / 78.5 mm art with the unchanged tree behind the doors; the owner then asked for the front-most characters slightly further right; replaced by V13 before publication; kept for before/after review only)"
     },
     {
-      "file": "output/len_diorama_origin_v14/3T/preview/assembly.png",
-      "commit": "fcc8b485f2cd67f15f92927a7b5745e93537bfd2",
-      "sha256": "4611caad7abb44f99d883b5cfc43e7cd779d621a9210b67175e6d013135d0da5",
-      "git_path": "output/len_diorama_origin_v14/3T/preview/assembly.png",
-      "role": "current 07_len_origin assembly preview (V14: both lattice doors pulled out to the front-most row 11 in front of every plate, the right door covering Len's right edge by design, the serpent and Len shifted 2.0 mm further right to x 124.0/179.0 at their unchanged sizes with Len re-rowed to 17 behind the doors; copied by package_a3_release.py)"
-    },
-    {
       "file": "output/len_diorama_origin_v13/3T/preview/assembly.png",
       "commit": "3701ee7bc0b7656e864830d13f7a0b4766939172",
       "sha256": "9f43f49f2a7c7973da925109f44a47c9b0b9380ea97af461f7c8de561dadebdb",
       "git_path": "output/len_diorama_origin_v13/3T/preview/assembly.png",
       "role": "superseded ORIGIN V13 assembly preview (the front-most serpent and Len nudged the last 0.5 mm right to the fixed right door's ink-clear limit, the tree behind the doors; the owner then asked for 2.0 mm more right and the doors in front of every asset; replaced by V14 before publication; kept for before/after review only)"
+    },
+    {
+      "file": "output/len_diorama_origin_v15/3T/preview/assembly.png",
+      "commit": "530ff6505dc50069153e3f35909bd260dcb1e38b",
+      "sha256": "fbfe52651a5536d6207e0a487e8496ec9558a2d04494cf8251639d25c3c28ce4",
+      "git_path": "output/len_diorama_origin_v15/3T/preview/assembly.png",
+      "role": "current 07_len_origin assembly preview (V15: both lattice door arts lifted 4.0 mm by the clear no-ink riser strip under the art, cut tops 96.0 mm above the base top / 99.0 mm assembled, 4.0 mm above the back panel so the door tops line up with the backdrop top at eye level; the doors still front-most row 11, the serpent and Len at their V14 axes x 124.0/179.0; copied by package_a3_release.py)"
+    },
+    {
+      "file": "output/len_diorama_origin_v14/3T/preview/assembly.png",
+      "commit": "fcc8b485f2cd67f15f92927a7b5745e93537bfd2",
+      "sha256": "4611caad7abb44f99d883b5cfc43e7cd779d621a9210b67175e6d013135d0da5",
+      "git_path": "output/len_diorama_origin_v14/3T/preview/assembly.png",
+      "role": "superseded ORIGIN V14 assembly preview (the serpent and Len shifted 2.0 mm further right to x 124.0/179.0 with both doors pulled out to the front-most row 11 in front of every plate; the owner then asked for the 4.0 mm eye-level door lift; replaced by V15 before publication; kept for before/after review only)"
     }
   ],
   "optional_groups": [
@@ -672,7 +691,7 @@
     }
   },
   "len_origin_revision": {
-    "product": "Len Diorama ORIGIN V14",
+    "product": "Len Diorama ORIGIN V15",
     "source_pack": "assets/len_orgin",
     "pieces": 7,
     "slots": 8,
@@ -720,8 +739,8 @@
     "assembled_heights_mm": {
       "backdrop": 95.0,
       "tree": 85.86,
-      "door_left": 95.0,
-      "door_right": 95.0,
+      "door_left": 99.0,
+      "door_right": 99.0,
       "snake": 56.45,
       "character": 83.44
     },
@@ -978,23 +997,25 @@
       },
       "height_match": {
         "backdrop_cut_top_above_base_top_mm": 92.0,
-        "door_left_cut_top_above_base_top_mm": 92.0,
-        "door_right_cut_top_above_base_top_mm": 92.0,
+        "door_left_cut_top_above_base_top_mm": 96.0,
+        "door_right_cut_top_above_base_top_mm": 96.0,
         "door_minus_backdrop_mm": {
-          "door_left": 0.0,
-          "door_right": 0.0
+          "door_left": 4.0,
+          "door_right": 4.0
         },
         "backdrop_assembled_height_mm": 95.0,
         "tree_cut_top_above_base_top_mm": 82.86,
         "tree_assembled_height_mm": 85.86,
         "tree_minus_backdrop_mm": -9.14,
-        "tree_height_rule": "V11: the owner's 'shrink the cherry tree a little' - the same one-piece tree at 93 mm art (0.899x the V10 103.5 mm that stood on the line), so its cut top stands 9.3 mm BELOW the shared door/backdrop top line (92.0 mm above the base top, 95.0 mm assembled) and never above it (both hard checks in validate()). Shrunk from the V10 103.5 mm art (cut top 91.99 mm, on the line); still past the V8 88 mm art (cut top 78.5 mm). V12 keeps this exact size (only the depth row changes). V13 keeps this exact size too (the tree is untouched). V14 keeps this exact size too (the tree is untouched).",
-        "rule": "V13: both door plates stand as tall as the back panel (cut tops aligned when assembled) and the tree tops out 9.3 mm below that line and never above it; V12 kept the tree that exact size and moved it behind the doors (row 52.5, back panel slots at row 58), V13 keeps it unchanged. Heights are real cut tops above the base top plus the 3 mm base; the V8 report counted art top + one rim (94.0 / 88.8) and omitted the 1.0 mm rim under every plate."
+        "tree_height_rule": "V11: the owner's 'shrink the cherry tree a little' - the same one-piece tree at 93 mm art (0.899x the V10 103.5 mm that stood on the line), so its cut top stands 9.3 mm BELOW the shared door/backdrop top line (92.0 mm above the base top, 95.0 mm assembled) and never above it (both hard checks in validate()). Shrunk from the V10 103.5 mm art (cut top 91.99 mm, on the line); still past the V8 88 mm art (cut top 78.5 mm). V12 keeps this exact size (only the depth row changes). V13 keeps this exact size too (the tree is untouched). V14 keeps this exact size too (the tree is untouched). V15 keeps this exact size too (the tree is untouched by the door lift).",
+        "rule": "V15: both door plates stand 4.0 mm ABOVE the back panel (cut tops 96.0 mm above the base top / 99.0 mm assembled vs the panel's 92.0 / 95.0) - the owner's eye-level lift: each plate is extended 4.0 mm downward as a clear no-ink riser strip under the unchanged art, so viewed from eye level the door tops line up with the backdrop top; the tree tops out 9.3 mm below the PANEL's top line and never above the door tops either (hard checks). V13/V14 had the door cut tops exactly level with the panel (92.0). Heights are real cut tops above the base top plus the 3 mm base; the V8 report counted art top + one rim (94.0 / 88.8) and omitted the 1.0 mm rim under every plate."
       },
       "tree_piece_clearance_mm": {
-        "shared_door_backdrop_cut_top_above_base_top_mm": 92.0,
+        "shared_door_backdrop_cut_top_above_base_top_mm": 96.0,
+        "door_cut_top_above_base_top_mm": 96.0,
+        "backdrop_cut_top_above_base_top_mm": 92.0,
         "tree_cut_top_above_base_top_mm": 82.858,
-        "tree_minus_shared_top_line_mm": -9.142,
+        "tree_minus_shared_top_line_mm": -13.142,
         "tree_row_mm": 52.5,
         "same_row_plates": [],
         "front_view_overlap_with_other_rows": {
@@ -1093,7 +1114,7 @@
           208.5,
           240.75
         ],
-        "character_clear_rim_crossing_the_right_door_cut_front_view_mm2": 61.33,
+        "character_clear_rim_crossing_the_right_door_cut_front_view_mm2": 61.29,
         "note": "V14: both doors stand at the front-most row 11 IN FRONT of Len (row 17), so the right door covers her right edge in the front view BY DESIGN - the intended occlusion the owner asked for (\"그리고 문을 모든 에셋의 앞으로 끌고 나와\") - and the V13 front-view ink rule (her ink >= 0.25 mm from the door's ink) is replaced by the stacked-scene physical rule: the depth rows keep the door plates' back faces and her front face 3.0 mm apart at this preset (3T; hard check >= 0.4 mm, the same depth_stack air rule for every front-view-overlapping pair). Her ink overlap with the door's ink (7.62 mm2 on the 0.25 mm ink grid) and her clear-rim cut crossing are measured and reported, not asserted."
       },
       "depth_stack_mm": {
@@ -1231,8 +1252,8 @@
         "configured_art_height_mm": 93.0,
         "scale_vs_v8_88mm": 1.0568,
         "scale_vs_v9_56mm": 1.6607,
-        "cut_top_vs_shared_door_backdrop_line_mm": -9.142,
-        "shared_door_backdrop_cut_top_above_base_top_mm": 92.0,
+        "cut_top_vs_shared_door_backdrop_line_mm": -13.142,
+        "shared_door_backdrop_cut_top_above_base_top_mm": 96.0,
         "front_view_overlap_with_other_rows": {
           "door_left": {
             "row_mm": 11.0,
@@ -1344,9 +1365,11 @@
           ]
         },
         "clearance_to_door_and_character_mm": {
-          "shared_door_backdrop_cut_top_above_base_top_mm": 92.0,
+          "shared_door_backdrop_cut_top_above_base_top_mm": 96.0,
+          "door_cut_top_above_base_top_mm": 96.0,
+          "backdrop_cut_top_above_base_top_mm": 92.0,
           "tree_cut_top_above_base_top_mm": 82.858,
-          "tree_minus_shared_top_line_mm": -9.142,
+          "tree_minus_shared_top_line_mm": -13.142,
           "tree_row_mm": 52.5,
           "same_row_plates": [],
           "front_view_overlap_with_other_rows": {
@@ -1388,7 +1411,7 @@
           "clear_rims_crossing_the_serpent_cut_at_the_base_line_mm2": 0.0
         },
         "visible_pct_in_front_view_not_hidden_by_front_plates": 64.8,
-        "visible_pct_of_printed_ink_not_hidden_by_printed_ink_of_front_plates": 78.2,
+        "visible_pct_of_printed_ink_not_hidden_by_printed_ink_of_front_plates": 78.1,
         "bud_guard_riser": {
           "36.76": {
             "riser_width_mm": 12.25,
@@ -1413,24 +1436,30 @@
             32.03,
             89.57
           ],
-          "cut_top_above_base_top_mm": 92.0,
+          "cut_top_above_base_top_mm": 96.0,
           "configured_art_height_mm": 89.57,
           "scale_vs_v8_85mm": 1.0538,
+          "clear_riser_mm": {
+            "height_mm": 4.0,
+            "width_mm": 35.22,
+            "art_bottom_above_base_top_mm": 5.0,
+            "note": "V15: the plate extended downward as clear acrylic (no ink) under the art, full plate width, so the art stands 4.0 mm higher and the tab/slot is unchanged"
+          },
           "ink_box_in_scene_mm": {
             "x": [
               39.48,
               71.52
             ],
             "z_above_base_top": [
-              0.89,
-              90.36
+              4.89,
+              94.36
             ]
           },
           "plate_cut_bounds_mm": [
             -1.64,
             -1.64,
             33.57,
-            92.96
+            96.96
           ],
           "plate_cut_bounds_in_scene_mm": {
             "x": [
@@ -1439,17 +1468,17 @@
             ],
             "z_above_base_top": [
               -2.6,
-              92.0
+              96.0
             ]
           },
           "tab_x_scene_mm": 55.5,
           "depth_row_mm": 11.0,
-          "assembled_height_mm": 95.0,
+          "assembled_height_mm": 99.0,
           "lattice_openings_cut": 0,
           "lattice_openings_mm": [],
           "lattice_holes_in_source": 59,
           "printed_sky_fill_mm2": 33.1,
-          "minimum_art_to_cut_mm": 1.0,
+          "minimum_art_to_cut_mm": 1.735,
           "minimum_feature_mm": null,
           "minimum_feature_with_openings_mm": null,
           "visible_pct_in_front_view_not_hidden_by_front_plates": 100.0,
@@ -1465,24 +1494,30 @@
             32.14,
             89.57
           ],
-          "cut_top_above_base_top_mm": 92.0,
+          "cut_top_above_base_top_mm": 96.0,
           "configured_art_height_mm": 89.57,
           "scale_vs_v8_85mm": 1.0538,
+          "clear_riser_mm": {
+            "height_mm": 4.0,
+            "width_mm": 35.32,
+            "art_bottom_above_base_top_mm": 5.0,
+            "note": "V15: the plate extended downward as clear acrylic (no ink) under the art, full plate width, so the art stands 4.0 mm higher and the tab/slot is unchanged"
+          },
           "ink_box_in_scene_mm": {
             "x": [
               208.43,
               240.57
             ],
             "z_above_base_top": [
-              0.89,
-              90.36
+              4.89,
+              94.36
             ]
           },
           "plate_cut_bounds_mm": [
             -1.64,
             -1.64,
             33.68,
-            92.96
+            96.96
           ],
           "plate_cut_bounds_in_scene_mm": {
             "x": [
@@ -1491,17 +1526,17 @@
             ],
             "z_above_base_top": [
               -2.6,
-              92.0
+              96.0
             ]
           },
           "tab_x_scene_mm": 224.5,
           "depth_row_mm": 11.0,
-          "assembled_height_mm": 95.0,
+          "assembled_height_mm": 99.0,
           "lattice_openings_cut": 0,
           "lattice_openings_mm": [],
           "lattice_holes_in_source": 56,
           "printed_sky_fill_mm2": 33.8,
-          "minimum_art_to_cut_mm": 1.0,
+          "minimum_art_to_cut_mm": 1.73,
           "minimum_feature_mm": null,
           "minimum_feature_with_openings_mm": null,
           "visible_pct_in_front_view_not_hidden_by_front_plates": 100.0,
@@ -1514,12 +1549,12 @@
         "opening_rule": "the cut body is skeleton + connectors, buffered 1.0 mm and closed 1.25 mm (sky slits under 2.5 mm filled). Enclosed holes at least 2.5 mm wide (erosion test) are kept as cut-out openings unless they would leave a neck under 2.5 mm or cross the riser; every other enclosed gap stays solid and is PRINTED with the back panel's blurred local colour (no clear acrylic fill inside the piece apart from the 1.0 mm rim, the connectors and the riser).",
         "print_rule": "the print is the original RGBA pixels inside the body 0.65 mm from every cut edge and opening (riser left clear; V11 raises the inset from 0.6 mm so the 0.5 mm ink-to-cut hard check, measured on a 300 ppi grid after a BILINEAR resample of the native-pixel alpha, keeps its margin at the 93 mm tree size - the V10 check passed at 0.6 mm only by luck of the pixel grid); every enclosed gap - everything inside the piece that is not printed art, not the 1.0 mm clear band along a cut edge and not a clear connector halo - is printed with the back panel's tone sampled at the same scene position (extended sky raster Gaussian-blurred over 15 mm so waves and stars average into the gradient, plus the moon/cloud layer as one uniform pale colour through its own blurred mask), so the gaps read as the sky or moon behind them with no wave line, cloud edge or crater baked into the plate; the asset's semi-transparent fringes print only inside those gaps; nothing prints outside the body, so twigs and petals the cut skeleton dropped never print inside an opening and the outer rim stays clear.",
         "trunk_rule": "the tab axis is the lowest wood pixel of the rotated tree (wood = opaque pixel that is not red-dominant: r - max(g, b) < 45 or r < 110), i.e. the trunk base; V12 keeps it at scene x 96 on the NEW row 52.5, behind the doors (row 47) and in front of the back panel (row 58), still left of the serpent (V14: serpent x 124.0), with the x position unchanged from V9/V10/V11.",
-        "doors": "each door island (alpha silhouette at 89.57 mm art) buffered 1.0 mm, closed 1.25 mm, thin features widened to the 2.5 mm minimum and re-closed; enclosed lattice holes at least 2.5 mm wide after the rim are cut-out openings (none qualifies even at 89.57 mm), every other lattice gap is printed with the back panel's blurred local colour. One 18 mm tab under the art centre; V14 moves both doors to the front-most row 11, in front of every other plate (x axes, sizes and art unchanged). V9: 89.57 mm art (1.0538x the V8 85 mm) puts the cut top at 92.0 mm above the base top, the back panel's cut top, so the doors stand as tall as the backdrop with their tops aligned."
+        "doors": "each door island (alpha silhouette at 89.57 mm art) buffered 1.0 mm, closed 1.25 mm, thin features widened to the 2.5 mm minimum and re-closed; enclosed lattice holes at least 2.5 mm wide after the rim are cut-out openings (none qualifies even at 89.57 mm), every other lattice gap is printed with the back panel's blurred local colour. One 18 mm tab under the art centre; V14 moves both doors to the front-most row 11, in front of every other plate (x axes, sizes and art unchanged). V9: 89.57 mm art (1.0538x the V8 85 mm) put the cut top at 92.0 mm above the base top, the back panel's cut top, so the doors stood as tall as the backdrop with their tops aligned. V15: both door plates are extended 4 mm downward as clear acrylic (the no-ink riser strip under the art) so the art stands 4.0 mm higher and each cut top stands 96.0 mm above the base top - 4.0 mm above the back panel's cut top, the eye-level lift the owner asked for; x axes, row 11, art, rim and tab unchanged."
       },
       "front_view_coverage_pct": {
         "backdrop": {
           "total_pct": 73.2,
-          "top30_pct": 47.1
+          "top30_pct": 47.2
         },
         "tree": {
           "total_pct": 30.4,
@@ -1546,16 +1581,16 @@
     },
     "builder": "scripts/build_len_diorama_origin.py",
     "config": "configs/len_diorama_origin.json",
-    "source_dir": "output/len_diorama_origin_v14",
-    "preview": "output/len_diorama_origin_v14/3T/preview/assembly.png",
+    "source_dir": "output/len_diorama_origin_v15",
+    "preview": "output/len_diorama_origin_v15/3T/preview/assembly.png",
     "supersedes": {
-      "commit": "3701ee7bc0b7656e864830d13f7a0b4766939172",
-      "registration_commit": "c27c2c16b49f71dc38805ec7a7790ccd74ecccfa",
-      "product": "Len Diorama ORIGIN V13",
+      "commit": "fcc8b485f2cd67f15f92927a7b5745e93537bfd2",
+      "registration_commit": "e83b657fa2df2763a4b06a0169663298fb2d03fb",
+      "product": "Len Diorama ORIGIN V14",
       "pieces": 7,
       "clear_border_mm": 1.0,
-      "reason": "Owner's requests (\"조금만 오른쪽은 문제 없지 않아?\" - answered \"ㅇㅇ\" to the proposal of 2 mm more right; \"그리고 문을 모든 에셋의 앞으로 끌고 나와\" - pull the doors out in front of every asset)."
+      "reason": "Owner's request (\"이거 좀 시야로 볼때 이상하니까 문을 위로 올리는거 보정치 주는거 어캐 생각해?\" - answered \"ㅇㅇ\" to the proposal of the 4.0 mm clear-riser door lift)."
     },
-    "reason": "V14 = V13 with exactly the owner's two requests (\"조금만 오른쪽은 문제 없지 않아?\" - answered \"ㅇㅇ\" to the proposal of 2 mm more; \"그리고 문을 모든 에셋의 앞으로 끌고 나와\" - pull the doors out in front of every asset). SHIFT RIGHT, 2.0 mm: the serpent (row 23, x 122.0 -> 124.0) and Len (x 177.0 -> 179.0) move 2.0 mm right TOGETHER - 9.0 mm right of their V10 axes in total - at their UNCHANGED V13 sizes (51.5 / 78.5 mm art; the standee plates byte-identical to V13, only their two base slots and the ink-cleared slot windows move). DOORS TO THE FRONT (hard checks): both lattice doors move from row 47 to the front-most depth row 11.0 IN FRONT of every other plate - the front-most row the base slot fit allows (every slot keeps > 8 mm to the base outline; 8.5 mm from the base's front edge at 5T) - with their x axes (55.5 / 224.5), sizes (89.57 mm art) and plates unchanged, and Len's row is re-assigned 12 -> 17.0 so her plate keeps real depth air behind the front doors: 3.0 mm at 3T / 1.0 mm at 5T between the doors' back faces and her front face (>= 0.4 mm at every preset; the general depth_stack rule covers every front-view-overlapping pair, worst 2.5 mm at 3T / 0.5 mm at 5T, the tree-to-backdrop pair unchanged). The serpent (row 23), the tree (row 52.5), the back panel (row 58) and the base outline (280 x 71.2235, no growth) are unchanged. RULE REPLACED (why, owner quotes): the V13 front-view rule 'Len's printed ink keeps >= 0.25 mm from the right door's printed ink' made sense only while Len stood IN FRONT of the doors; the owner's \"그리고 문을 모든 에셋의 앞으로 끌고 나와\" put the doors in front of every asset, so the right door is SUPPOSED to cover her right edge in the front view (intended occlusion: 2.0 mm of her ink's right edge, 148.25 -> 210.5 on the 0.25 mm ink grid, overlap area 7.62 mm2, measured and reported, not asserted; her clear rim crossing the door's cut 61.33 mm2 front-view only). The stacked-scene rule replaces it: the PHYSICAL clearance between the plates - the depth rows keep the door plates' back faces and Len's front face >= 0.4 mm apart at both presets (the depth_stack air rule that has guarded every front-view-overlapping pair since V12). DOORS, TREE AND EVERY OTHER PLATE UNTOUCHED: both lattice doors at 89.57 mm art with cut tops at 92.0 mm level with the back panel; the one-piece tree exactly as V13 put it (93.0 mm art, plate byte-identical, trunk base at scene x 96) on row 52.5 behind Len (row 17.0), the serpent (row 23) AND both doors (row 11.0) - the shift only widens its clearances: printed trunk base 21.5 mm from the serpent's ink near the base line (V13: 19.5), trunk-base region 7.96 mm from the left door's cut (both hard checks); cut top 82.86 mm above the base top (85.86 mm assembled), 9.14 mm below the shared 92.0 mm line and never above it (hard check). Front-view overlaps across rows, measured and reported: 1075.3 mm2 (27.2 % of its cut) behind the serpent (row 23), 102.9 mm2 (2.6 %) behind Len's cut (row 17.0), 39.0 mm2 of upper-left blossoms behind the left door's corner (row 11.0), none behind the right door. 2 cut-out openings (159.1 mm2, 5.75 mm wide, 85.1 mm2, 2.75 mm wide), 22 twig connectors 2.75 mm wide (341 mm of twig paths), 550 mm2 of narrow gaps printed with the back panel tone, minimum feature 2.75 mm, minimum art-to-cut 0.985 mm, bud-guard riser 12.25 mm to 15.88 mm, embedded at the native 270 ppi; the moon 42.2 % behind the tree plate body and 58.6 % visible against the printed ink of the plates in front. Everything else V13 exactly: doors level with the back panel, backdrop with the sky extended into the door zones (plate unchanged, its three slots keep row 58), base outline, 1.0 mm rims, rows 11/17/23/52.5/58; 7 pieces, 8 slots, 17 closed paths (7 outlines + 8 slots + the tree's 2 openings)."
+    "reason": "V15 = V14 with exactly the owner's eye-level door lift (\"이거 좀 시야로 볼때 이상하니까 문을 위로 올리는거 보정치 주는거 어캐 생각해?\" - answered \"ㅇㅇ\" to the proposal of lifting both lattice doors 4.0 mm with a clear riser strip under the art so the door tops line up with the backdrop top at eye level). EYE-LEVEL DOOR LIFT, 4.0 mm (hard checks): both lattice doors (front-most row 11.0, x axes 55.5 / 224.5, 89.57 mm art, artwork, rims and x positions unchanged) stand 4.0 mm taller - each door plate is extended DOWNWARD as clear acrylic, a 4.0 mm no-ink riser strip under the art at the full plate width (35.22 mm), so the art sits 4.0 mm higher relative to the base (art bottom 5.0 mm above the base top = 1.0 mm rim + 4.0 mm riser; door ink band 4.89-94.36 mm above the base top) and each door's cut top stands at 96.0 mm above the base top (99.0 mm assembled), exactly 4.0 mm above the back panel's cut top (92.0 / 95.0). BASE TAB/SLOT UNCHANGED: the 18 mm tab hangs from the riser strip's bottom edge exactly as it hung from the plate's bottom edge before (tab depth base_thickness-0.4 and tab bottom clearance 0.4 mm at both presets, 18.8 mm slots, slot rows and x axes, base outline 280 x 71.2235 all unchanged; hard checks: riser exactly 4.0 mm, tab depth, tab bottom, door cut tops exactly 4.0 mm above the panel). The riser strip carries no ink (nothing prints below the door canvas), so the ink-to-cut clearance only grows (art bottom to the cut below it 1.0 -> 5.0 mm; the doors' reported minimum art-to-cut is now the widened side frame, 1.735 mm). EVERY OTHER PLATE UNCHANGED: the serpent (row 23, x 124.0), Len (row 17.0, x 179.0, the right door's intended occlusion of her right edge re-measured unchanged: 7.62 mm2 ink overlap, her clear-rim crossing 61.29 mm2), the one-piece tree exactly as V14 put it (93.0 mm art, plate byte-identical, trunk base at scene x 96) on row 52.5 - its cut top 82.86 mm above the base top, 9.14 mm below the panel top line and 13.14 mm below the door tops, never above either (hard checks); printed trunk base 21.5 mm from the serpent's ink near the base line, trunk-base region 7.96 mm from the left door's cut (both hard checks) - and the back panel (row 58, cut top 92.0) and the base. Depth rows stay 11/17/23/52.5/58 and every depth-stack air rule is untouched: doors-to-Len 3.0 mm at 3T / 1.0 mm at 5T, worst pair tree-to-backdrop 2.5 mm at 3T / 0.5 mm at 5T (>= 0.4 mm floor; the lift is vertical only, no plate's depth interval changed). 2 cut-out openings (159.1 mm2, 5.75 mm wide, 85.1 mm2, 2.75 mm wide), 22 twig connectors 2.75 mm wide (341 mm of twig paths), 550 mm2 of narrow gaps printed with the back panel tone, minimum feature 2.75 mm, minimum art-to-cut 0.985 mm, bud-guard riser 12.25 mm to 15.88 mm, embedded at the native 270 ppi; the moon 42.2 % behind the tree plate body and 58.6 % visible against the printed ink of the plates in front. Everything else V14 exactly: rows 11/17/23/52.5/58; 7 pieces, 8 slots, 17 closed paths (7 outlines + 8 slots + the tree's 2 openings); same-row standing clearance 133.73 mm (the two doors alone on row 11), minimum slot gap 21.927 mm (3T) / 21.732 mm (5T), minimum piece gap 12.78 mm."
   }
 }
