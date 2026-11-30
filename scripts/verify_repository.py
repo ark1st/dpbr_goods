@@ -15,6 +15,8 @@ def output_inventory(out):
         required.add('a3_release/06_len_pad/assembly.png')
     if any(g.startswith('07_len_origin/') for g in manifest['groups']):
         required.add('a3_release/07_len_origin/assembly.png')
+    if any(g.startswith('08_sooplin/') for g in manifest['groups']):
+        required.add('a3_release/08_sooplin/assembly.png')
     for group,pages in manifest['groups'].items():
         required.add('a3_release/'+group.split('/')[0]+'/README.md')
         required.add('a3_release/'+group.replace('/','_')+'_A3.zip')

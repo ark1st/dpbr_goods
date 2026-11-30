@@ -52,9 +52,11 @@
     "artifact_hash.py",
     "build_a3_release.py",
     "build_len_diorama_origin.py",
+    "build_sooplin_diorama.py",
     "export_art_masters.py",
     "extract_logo_full.py",
     "laser_paths.py",
+    "len_dot_part.py",
     "nest_contours.py",
     "package_a3_release.py",
     "pdf_layers.py",
@@ -63,8 +65,7 @@
     "verify_a3_release.py",
     "verify_laser_paths.py",
     "verify_release.py",
-    "verify_repository.py",
-    "len_dot_part.py"
+    "verify_repository.py"
   ],
   "current_output_root": "output/a3_release",
   "selected_thickness": "3T",
@@ -1251,6 +1252,8 @@
     "06_len_pad/3T",
     "06_len_pad/5T",
     "07_len_origin/3T",
-    "07_len_origin/5T"
+    "07_len_origin/5T",
+    "08_sooplin/3T",
+    "08_sooplin/5T"
   ]
 }

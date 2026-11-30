@@ -59,10 +59,24 @@
         "pieces": 7,
         "contours": 17
       }
+    ],
+    "08_sooplin/3T": [
+      {
+        "folder": "a3_release/08_sooplin/3T/sheet_01",
+        "pieces": 12,
+        "contours": 24
+      }
+    ],
+    "08_sooplin/5T": [
+      {
+        "folder": "a3_release/08_sooplin/5T/sheet_01",
+        "pieces": 12,
+        "contours": 24
+      }
     ]
   },
   "physical_cut_test": false,
-  "revision": "A3-2026-11-29-len-origin-v16",
+  "revision": "A3-2026-11-30-sooplin-v2",
   "test_pieces_included": false,
   "superseded_releases": [
     {
@@ -270,6 +284,8 @@
     "06_len_pad/3T",
     "06_len_pad/5T",
     "07_len_origin/3T",
-    "07_len_origin/5T"
+    "07_len_origin/5T",
+    "08_sooplin/3T",
+    "08_sooplin/5T"
   ]
 }

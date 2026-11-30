@@ -96,21 +96,26 @@ def pieces_from(cut,art,white,slug,protected_drawings=(),smooth=False):
     assert sum(len(p['paths']) for p in result)==len(entries)
     return result
 
-def len_slot_fit(thickness):
+def len_slot_fit(thickness,tab_width=None):
     """Drawn slot (length, width) after kerf and fit compensation (issue #1)."""
     fit=CONFIG['len_slot_fit'];t=fit['thickness'][thickness]
     width=t['part_thickness_mm']+t['thickness_clearance_mm']-t['kerf_mm']
-    length=fit['tab_width_mm']+t['side_clearance_mm']-2*t['kerf_mm']
+    length=(fit['tab_width_mm'] if tab_width is None else tab_width)+t['side_clearance_mm']-2*t['kerf_mm']
     return round(length,6),round(width,6)
 
-def compensate_len_slots(pieces,thickness):
-    """Replace nominal 18.8 x T Len mounting slots by kerf-compensated slots.
+def compensate_len_slots(pieces,thickness,extra_nominals=None):
+    """Replace nominal Len mounting slots by kerf-compensated slots.
 
-    Only interior slots matching the nominal Len slot are changed. Outer
+    Only interior slots matching a nominal mounting slot are changed. Outer
     contours, artwork, tabs and other holes (e.g. Cadena 3.2 x 20.2) are kept.
+    extra_nominals maps further nominal slot lengths (mm) to their tab widths
+    when a product mixes tab widths (Sooplin's doubled 36 mm Sup Rin stand);
+    the Len standard 18.8 x T entry always applies.
     """
-    fit=CONFIG['len_slot_fit'];nominal=(fit['source_slot_mm'][0],float(thickness.removesuffix('T')))
-    length,width=len_slot_fit(thickness);radius=fit['corner_radius_mm'];changed=0
+    fit=CONFIG['len_slot_fit'];thickness_mm=float(thickness.removesuffix('T'))
+    nominals={fit['source_slot_mm'][0]:fit['tab_width_mm']}
+    nominals.update({float(k):v for k,v in (extra_nominals or {}).items()})
+    radius=fit['corner_radius_mm'];changed=0
     for piece in pieces:
         outer=max(piece['paths'],key=lambda e:e['poly'].area)
         for e in piece['paths']:
@@ -118,7 +123,9 @@ def compensate_len_slots(pieces,thickness):
             rect=np.array(e['poly'].minimum_rotated_rectangle.exterior.coords)
             a,b=rect[1]-rect[0],rect[2]-rect[1]
             long,short=(a,b) if np.hypot(*a)>=np.hypot(*b) else (b,a)
-            if abs(np.hypot(*long)-nominal[0])>.01 or abs(np.hypot(*short)-nominal[1])>.01:continue
+            nominal=next((L for L in nominals if abs(np.hypot(*long)-L)<.01),None)
+            if nominal is None or abs(np.hypot(*short)-thickness_mm)>.01:continue
+            length,width=len_slot_fit(thickness,nominals[nominal])
             angle=math.degrees(math.atan2(long[1],long[0]))
             # Source slots sit on the 15-degree layout grid; snap fitting noise.
             snapped=round(angle/15)*15
@@ -129,7 +136,7 @@ def compensate_len_slots(pieces,thickness):
             path=slot_path(center,angle,length,width,radius)
             stats,poly=audit_path(path)
             assert outer['poly'].contains(poly)
-            e.update(path=path,poly=poly,stats=stats,slot_fit={'nominal_mm':list(nominal),
+            e.update(path=path,poly=poly,stats=stats,slot_fit={'nominal_mm':[nominal,thickness_mm],
                 'drawn_mm':[length,width],'center_mm':list(center),'angle_degrees':angle})
             changed+=1
     return changed
@@ -466,10 +473,20 @@ def source_inputs(only=None):
         assert len(pieces)==rev['pieces'] and sum(len(p['paths']) for p in pieces)==rev['closed_paths'],('Len ORIGIN inventory changed',t)
         assert compensate_len_slots(pieces,t)==rev['slots'],('Len ORIGIN slot count changed',t)
         batches.append((f'07_len_origin/{t}',pieces))
+    for t in ['3T','5T']:
+        if only and only not in f'08_sooplin/{t}':continue
+        rev=CONFIG['sooplin_revision']
+        folder=source_path(f'{rev["source_dir"]}/{t}/02_MASTER.ai').parent
+        art=extract_layers(folder/'02_MASTER.ai',['3_ARTWORK'])
+        pieces=pieces_from(fitz.open(folder/'03_CUT_ONLY.pdf'),art,None,f'sooplin_{t}')
+        assert len(pieces)==rev['pieces'] and sum(len(p['paths']) for p in pieces)==rev['closed_paths'],('Sooplin inventory changed',t)
+        wide=rev['wide_slot']
+        assert compensate_len_slots(pieces,t,{wide['source_slot_mm']:wide['tab_width_mm']})==rev['slots'],('Sooplin slot count changed',t)
+        batches.append((f'08_sooplin/{t}',pieces))
     return batches
 
 def inputs(only=None):
-    batches=dict(source_inputs(only if only and '06_len_pad' in only else None))
+    batches=dict(source_inputs(only if only and ('06_len_pad' in only or '08_sooplin' in only) else None))
     for t in ['3T','5T']:
         group=f'02_extra_sheet/{t}'
         if group in batches:

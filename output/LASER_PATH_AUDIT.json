@@ -1,7 +1,7 @@
 {
-  "revision": "A3-2026-11-29-len-origin-v16",
+  "revision": "A3-2026-11-30-sooplin-v2",
   "mode": "all-formats",
-  "checked_files": 40,
+  "checked_files": 50,
   "errors": [],
   "protected_original_findings": [],
   "records": [
@@ -15839,6 +15839,2356 @@
       "file": "a3_release/07_len_origin/5T/sheet_01/03_CUT_ONLY.svg",
       "sha256": "a6f854aefbeb1d8bcd29da01e91c5769db5d8754fb6bbcaa860491eafff54b7d",
       "sha256_mode": "LF-normalized text"
+    },
+    {
+      "dimensions_mm": [
+        419.9999881320529,
+        297.0000023735894
+      ],
+      "drawing_objects": 24,
+      "contours": 24,
+      "outer_contours": 12,
+      "minimum_piece_gap_mm": 3.013901666200377,
+      "segments": 1675,
+      "curves": 1470,
+      "paths": [
+        {
+          "path": "0:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99942567119152,
+          "minimum_segment_mm": 0.5498535403821264,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "1:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99943049397053,
+          "minimum_segment_mm": 0.5498547793565974,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "2:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994060990594,
+          "minimum_segment_mm": 0.549859513908984,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "3:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994000937195,
+          "minimum_segment_mm": 0.54985708572257,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "4:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99942805279365,
+          "minimum_segment_mm": 0.5498405356578064,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "5:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994434072169,
+          "minimum_segment_mm": 0.5498488298845553,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "6:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999408620005035,
+          "minimum_segment_mm": 0.5498516728183017,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "7:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99942578085444,
+          "minimum_segment_mm": 0.5498536952136104,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "8:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999418073261,
+          "minimum_segment_mm": 0.5498571241795392,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "9:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99941384918986,
+          "minimum_segment_mm": 0.5498494264933416,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "10:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999423090841496,
+          "minimum_segment_mm": 0.5498441234001571,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "11:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 76.99941488500083,
+          "minimum_segment_mm": 0.5498559517611364,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "12:0",
+          "segments": 178,
+          "curves": 161,
+          "perimeter_mm": 637.3444678941433,
+          "minimum_segment_mm": 0.4711900736780528,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "13:0",
+          "segments": 100,
+          "curves": 78,
+          "perimeter_mm": 360.1538871690536,
+          "minimum_segment_mm": 0.48051267886197047,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "14:0",
+          "segments": 240,
+          "curves": 230,
+          "perimeter_mm": 414.8436680833269,
+          "minimum_segment_mm": 0.1781958896130265,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "15:0",
+          "segments": 204,
+          "curves": 191,
+          "perimeter_mm": 395.91640549983344,
+          "minimum_segment_mm": 0.3382251309782345,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "16:0",
+          "segments": 119,
+          "curves": 99,
+          "perimeter_mm": 300.1902339794873,
+          "minimum_segment_mm": 0.1261979928354821,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "17:0",
+          "segments": 161,
+          "curves": 150,
+          "perimeter_mm": 301.9988459555442,
+          "minimum_segment_mm": 0.40424440474835405,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "18:0",
+          "segments": 169,
+          "curves": 154,
+          "perimeter_mm": 308.57063868882346,
+          "minimum_segment_mm": 0.2004147659936116,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "19:0",
+          "segments": 185,
+          "curves": 170,
+          "perimeter_mm": 333.984717875776,
+          "minimum_segment_mm": 0.12035221802538744,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "20:0",
+          "segments": 75,
+          "curves": 66,
+          "perimeter_mm": 117.56313674833474,
+          "minimum_segment_mm": 0.20067979643418069,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "21:0",
+          "segments": 65,
+          "curves": 56,
+          "perimeter_mm": 118.89323037214207,
+          "minimum_segment_mm": 0.17422734420441613,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "22:0",
+          "segments": 43,
+          "curves": 36,
+          "perimeter_mm": 77.35794441954711,
+          "minimum_segment_mm": 0.10279190958684026,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "23:0",
+          "segments": 40,
+          "curves": 31,
+          "perimeter_mm": 77.54912865467242,
+          "minimum_segment_mm": 0.12502058199915891,
+          "original_numerical_notes": [],
+          "protected_original": false
+        }
+      ],
+      "errors": [],
+      "protected_original_findings": [],
+      "file": "a3_release/08_sooplin/3T/sheet_01/02_MASTER.ai",
+      "sha256": "2e67b3b1cf7c6cef56fb33ea0d490ad1c7c24a2495c2e4be4d5620ed950ad033",
+      "sha256_mode": "raw bytes"
+    },
+    {
+      "dimensions_mm": [
+        419.9999881320529,
+        297.0000023735894
+      ],
+      "drawing_objects": 24,
+      "contours": 24,
+      "outer_contours": 12,
+      "minimum_piece_gap_mm": 3.0138994937257264,
+      "segments": 1675,
+      "curves": 1470,
+      "paths": [
+        {
+          "path": "0:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99942567119152,
+          "minimum_segment_mm": 0.5498535403821264,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "1:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99943049397053,
+          "minimum_segment_mm": 0.5498547793565974,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "2:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994060990594,
+          "minimum_segment_mm": 0.549859513908984,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "3:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994000937195,
+          "minimum_segment_mm": 0.54985708572257,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "4:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99940651967735,
+          "minimum_segment_mm": 0.549840469099663,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "5:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999434763439304,
+          "minimum_segment_mm": 0.5498595356211619,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "6:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994064636596,
+          "minimum_segment_mm": 0.5498397946349536,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "7:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99942578085444,
+          "minimum_segment_mm": 0.5498536952136104,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "8:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999418073261,
+          "minimum_segment_mm": 0.5498571241795392,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "9:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99943037096365,
+          "minimum_segment_mm": 0.5498541931482096,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "10:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99943386742219,
+          "minimum_segment_mm": 0.5498524843119649,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "11:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 76.99941488500083,
+          "minimum_segment_mm": 0.5498559517611364,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "12:0",
+          "segments": 178,
+          "curves": 161,
+          "perimeter_mm": 637.3444530975436,
+          "minimum_segment_mm": 0.47118968688301155,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "13:0",
+          "segments": 100,
+          "curves": 78,
+          "perimeter_mm": 360.1538871690536,
+          "minimum_segment_mm": 0.48051267886197047,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "14:0",
+          "segments": 240,
+          "curves": 230,
+          "perimeter_mm": 414.8436517989848,
+          "minimum_segment_mm": 0.17818587755807308,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "15:0",
+          "segments": 204,
+          "curves": 191,
+          "perimeter_mm": 395.9163961913611,
+          "minimum_segment_mm": 0.3382251309782345,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "16:0",
+          "segments": 119,
+          "curves": 99,
+          "perimeter_mm": 300.1902339794873,
+          "minimum_segment_mm": 0.1261979928354821,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "17:0",
+          "segments": 161,
+          "curves": 150,
+          "perimeter_mm": 301.9988360340702,
+          "minimum_segment_mm": 0.4042387907306485,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "18:0",
+          "segments": 169,
+          "curves": 154,
+          "perimeter_mm": 308.5706175782905,
+          "minimum_segment_mm": 0.2004147659936116,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "19:0",
+          "segments": 185,
+          "curves": 170,
+          "perimeter_mm": 333.984717405806,
+          "minimum_segment_mm": 0.12035221802538744,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "20:0",
+          "segments": 75,
+          "curves": 66,
+          "perimeter_mm": 117.56313674833474,
+          "minimum_segment_mm": 0.20067979643418069,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "21:0",
+          "segments": 65,
+          "curves": 56,
+          "perimeter_mm": 118.89324737901352,
+          "minimum_segment_mm": 0.1742384985901333,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "22:0",
+          "segments": 43,
+          "curves": 36,
+          "perimeter_mm": 77.35795570207245,
+          "minimum_segment_mm": 0.10279655087208872,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "23:0",
+          "segments": 40,
+          "curves": 31,
+          "perimeter_mm": 77.54910627305064,
+          "minimum_segment_mm": 0.12501122887728439,
+          "original_numerical_notes": [],
+          "protected_original": false
+        }
+      ],
+      "errors": [],
+      "protected_original_findings": [],
+      "file": "a3_release/08_sooplin/3T/sheet_01/02_MASTER.pdf",
+      "sha256": "aeeb3dd384cb814b3dc2c2d6c15c72f3239178f212e36863f35d189e110cbf17",
+      "sha256_mode": "raw bytes"
+    },
+    {
+      "dimensions_mm": [
+        419.9999881320529,
+        297.0000023735894
+      ],
+      "drawing_objects": 24,
+      "contours": 24,
+      "outer_contours": 12,
+      "minimum_piece_gap_mm": 3.013901666200377,
+      "segments": 1675,
+      "curves": 1470,
+      "paths": [
+        {
+          "path": "0:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99942567119152,
+          "minimum_segment_mm": 0.5498535403821264,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "1:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99943049397053,
+          "minimum_segment_mm": 0.5498547793565974,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "2:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994060990594,
+          "minimum_segment_mm": 0.549859513908984,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "3:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994000937195,
+          "minimum_segment_mm": 0.54985708572257,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "4:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99942805279365,
+          "minimum_segment_mm": 0.5498405356578064,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "5:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994434072169,
+          "minimum_segment_mm": 0.5498488298845553,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "6:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999408620005035,
+          "minimum_segment_mm": 0.5498516728183017,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "7:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99942578085444,
+          "minimum_segment_mm": 0.5498536952136104,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "8:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999418073261,
+          "minimum_segment_mm": 0.5498571241795392,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "9:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99941384918986,
+          "minimum_segment_mm": 0.5498494264933416,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "10:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999423090841496,
+          "minimum_segment_mm": 0.5498441234001571,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "11:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 76.99941488500083,
+          "minimum_segment_mm": 0.5498559517611364,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "12:0",
+          "segments": 178,
+          "curves": 161,
+          "perimeter_mm": 637.3444678941433,
+          "minimum_segment_mm": 0.4711900736780528,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "13:0",
+          "segments": 100,
+          "curves": 78,
+          "perimeter_mm": 360.1538871690536,
+          "minimum_segment_mm": 0.48051267886197047,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "14:0",
+          "segments": 240,
+          "curves": 230,
+          "perimeter_mm": 414.8436680833269,
+          "minimum_segment_mm": 0.1781958896130265,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "15:0",
+          "segments": 204,
+          "curves": 191,
+          "perimeter_mm": 395.91640549983344,
+          "minimum_segment_mm": 0.3382251309782345,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "16:0",
+          "segments": 119,
+          "curves": 99,
+          "perimeter_mm": 300.1902339794873,
+          "minimum_segment_mm": 0.1261979928354821,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "17:0",
+          "segments": 161,
+          "curves": 150,
+          "perimeter_mm": 301.9988459555442,
+          "minimum_segment_mm": 0.40424440474835405,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "18:0",
+          "segments": 169,
+          "curves": 154,
+          "perimeter_mm": 308.57063868882346,
+          "minimum_segment_mm": 0.2004147659936116,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "19:0",
+          "segments": 185,
+          "curves": 170,
+          "perimeter_mm": 333.984717875776,
+          "minimum_segment_mm": 0.12035221802538744,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "20:0",
+          "segments": 75,
+          "curves": 66,
+          "perimeter_mm": 117.56313674833474,
+          "minimum_segment_mm": 0.20067979643418069,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "21:0",
+          "segments": 65,
+          "curves": 56,
+          "perimeter_mm": 118.89323037214207,
+          "minimum_segment_mm": 0.17422734420441613,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "22:0",
+          "segments": 43,
+          "curves": 36,
+          "perimeter_mm": 77.35794441954711,
+          "minimum_segment_mm": 0.10279190958684026,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "23:0",
+          "segments": 40,
+          "curves": 31,
+          "perimeter_mm": 77.54912865467242,
+          "minimum_segment_mm": 0.12502058199915891,
+          "original_numerical_notes": [],
+          "protected_original": false
+        }
+      ],
+      "errors": [],
+      "protected_original_findings": [],
+      "file": "a3_release/08_sooplin/3T/sheet_01/02_MASTER.vectorcraft",
+      "sha256": "ae8f1ace40a4f53a9fec8be62ee90d802955ae300eef406a576a0b2592f2e180",
+      "sha256_mode": "raw bytes"
+    },
+    {
+      "dimensions_mm": [
+        419.9999881320529,
+        297.0000023735894
+      ],
+      "drawing_objects": 24,
+      "contours": 24,
+      "outer_contours": 12,
+      "minimum_piece_gap_mm": 3.0138994937257264,
+      "segments": 1675,
+      "curves": 1470,
+      "paths": [
+        {
+          "path": "0:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99942567119152,
+          "minimum_segment_mm": 0.5498535403821264,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "1:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99943049397053,
+          "minimum_segment_mm": 0.5498547793565974,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "2:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994060990594,
+          "minimum_segment_mm": 0.549859513908984,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "3:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994000937195,
+          "minimum_segment_mm": 0.54985708572257,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "4:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99940651967735,
+          "minimum_segment_mm": 0.549840469099663,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "5:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999434763439304,
+          "minimum_segment_mm": 0.5498595356211619,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "6:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9994064636596,
+          "minimum_segment_mm": 0.5498397946349536,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "7:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99942578085444,
+          "minimum_segment_mm": 0.5498536952136104,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "8:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999418073261,
+          "minimum_segment_mm": 0.5498571241795392,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "9:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99943037096365,
+          "minimum_segment_mm": 0.5498541931482096,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "10:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99943386742219,
+          "minimum_segment_mm": 0.5498524843119649,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "11:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 76.99941488500083,
+          "minimum_segment_mm": 0.5498559517611364,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "12:0",
+          "segments": 178,
+          "curves": 161,
+          "perimeter_mm": 637.3444530975436,
+          "minimum_segment_mm": 0.47118968688301155,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "13:0",
+          "segments": 100,
+          "curves": 78,
+          "perimeter_mm": 360.1538871690536,
+          "minimum_segment_mm": 0.48051267886197047,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "14:0",
+          "segments": 240,
+          "curves": 230,
+          "perimeter_mm": 414.8436517989848,
+          "minimum_segment_mm": 0.17818587755807308,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "15:0",
+          "segments": 204,
+          "curves": 191,
+          "perimeter_mm": 395.9163961913611,
+          "minimum_segment_mm": 0.3382251309782345,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "16:0",
+          "segments": 119,
+          "curves": 99,
+          "perimeter_mm": 300.1902339794873,
+          "minimum_segment_mm": 0.1261979928354821,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "17:0",
+          "segments": 161,
+          "curves": 150,
+          "perimeter_mm": 301.9988360340702,
+          "minimum_segment_mm": 0.4042387907306485,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "18:0",
+          "segments": 169,
+          "curves": 154,
+          "perimeter_mm": 308.5706175782905,
+          "minimum_segment_mm": 0.2004147659936116,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "19:0",
+          "segments": 185,
+          "curves": 170,
+          "perimeter_mm": 333.984717405806,
+          "minimum_segment_mm": 0.12035221802538744,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "20:0",
+          "segments": 75,
+          "curves": 66,
+          "perimeter_mm": 117.56313674833474,
+          "minimum_segment_mm": 0.20067979643418069,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "21:0",
+          "segments": 65,
+          "curves": 56,
+          "perimeter_mm": 118.89324737901352,
+          "minimum_segment_mm": 0.1742384985901333,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "22:0",
+          "segments": 43,
+          "curves": 36,
+          "perimeter_mm": 77.35795570207245,
+          "minimum_segment_mm": 0.10279655087208872,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "23:0",
+          "segments": 40,
+          "curves": 31,
+          "perimeter_mm": 77.54910627305064,
+          "minimum_segment_mm": 0.12501122887728439,
+          "original_numerical_notes": [],
+          "protected_original": false
+        }
+      ],
+      "errors": [],
+      "protected_original_findings": [],
+      "file": "a3_release/08_sooplin/3T/sheet_01/03_CUT_ONLY.pdf",
+      "sha256": "3778976b0d749424897d4eb5fccd7a837f8266c496cc81fd278244c0841018b0",
+      "sha256_mode": "raw bytes"
+    },
+    {
+      "dimensions_mm": [
+        420.0000311957465,
+        297.0000023735894
+      ],
+      "drawing_objects": 24,
+      "contours": 24,
+      "outer_contours": 12,
+      "minimum_piece_gap_mm": 3.0138931709826564,
+      "segments": 1675,
+      "curves": 1470,
+      "paths": [
+        {
+          "path": "0:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99941361621761,
+          "minimum_segment_mm": 0.5498488620184079,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "1:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.9993912827366,
+          "minimum_segment_mm": 0.5498310343902977,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "2:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99939555181261,
+          "minimum_segment_mm": 0.549850100997757,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "3:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99937016824303,
+          "minimum_segment_mm": 0.5498421895275807,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "4:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999417151776015,
+          "minimum_segment_mm": 0.5498429124884153,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "5:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99943355216045,
+          "minimum_segment_mm": 0.5498547906576274,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "6:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99940294615443,
+          "minimum_segment_mm": 0.5498476574433281,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "7:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99941931788495,
+          "minimum_segment_mm": 0.5498536069425142,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "8:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99941701883195,
+          "minimum_segment_mm": 0.5498452573626003,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "9:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.999420810261455,
+          "minimum_segment_mm": 0.5498548010681353,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "10:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 40.99943256187801,
+          "minimum_segment_mm": 0.549851898101675,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "11:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 76.99940772857566,
+          "minimum_segment_mm": 0.5498440849033515,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "12:0",
+          "segments": 178,
+          "curves": 161,
+          "perimeter_mm": 637.3444346903725,
+          "minimum_segment_mm": 0.4711915711815926,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "13:0",
+          "segments": 100,
+          "curves": 78,
+          "perimeter_mm": 360.15383222343604,
+          "minimum_segment_mm": 0.480513785444106,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "14:0",
+          "segments": 240,
+          "curves": 230,
+          "perimeter_mm": 414.8436954860962,
+          "minimum_segment_mm": 0.17818556533931376,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "15:0",
+          "segments": 204,
+          "curves": 191,
+          "perimeter_mm": 395.9163780158417,
+          "minimum_segment_mm": 0.33822489814066514,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "16:0",
+          "segments": 119,
+          "curves": 99,
+          "perimeter_mm": 300.1902479167699,
+          "minimum_segment_mm": 0.12619685198675698,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "17:0",
+          "segments": 161,
+          "curves": 150,
+          "perimeter_mm": 301.998844389504,
+          "minimum_segment_mm": 0.40423514031562935,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "18:0",
+          "segments": 169,
+          "curves": 154,
+          "perimeter_mm": 308.5705926354519,
+          "minimum_segment_mm": 0.200417141726681,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "19:0",
+          "segments": 185,
+          "curves": 170,
+          "perimeter_mm": 333.98472931850534,
+          "minimum_segment_mm": 0.12034165948679086,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "20:0",
+          "segments": 75,
+          "curves": 66,
+          "perimeter_mm": 117.56308187386009,
+          "minimum_segment_mm": 0.20069012477059237,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "21:0",
+          "segments": 65,
+          "curves": 56,
+          "perimeter_mm": 118.89326948781236,
+          "minimum_segment_mm": 0.17423923586076928,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "22:0",
+          "segments": 43,
+          "curves": 36,
+          "perimeter_mm": 77.3579423076891,
+          "minimum_segment_mm": 0.10278645919881567,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "23:0",
+          "segments": 40,
+          "curves": 31,
+          "perimeter_mm": 77.54912216768126,
+          "minimum_segment_mm": 0.12502198050206653,
+          "original_numerical_notes": [],
+          "protected_original": false
+        }
+      ],
+      "errors": [],
+      "protected_original_findings": [],
+      "file": "a3_release/08_sooplin/3T/sheet_01/03_CUT_ONLY.svg",
+      "sha256": "b0f4b0ca3f5b86312df15ed3f4e146531340a60b22277bd707e86af0abe5c6db",
+      "sha256_mode": "LF-normalized text"
+    },
+    {
+      "dimensions_mm": [
+        419.9999881320529,
+        297.0000023735894
+      ],
+      "drawing_objects": 24,
+      "contours": 24,
+      "outer_contours": 12,
+      "minimum_piece_gap_mm": 3.011899717190435,
+      "segments": 1666,
+      "curves": 1463,
+      "paths": [
+        {
+          "path": "0:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699423526725155,
+          "minimum_segment_mm": 0.5498452460629787,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "1:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.6994019175534,
+          "minimum_segment_mm": 0.549844073683116,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "2:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699398093945575,
+          "minimum_segment_mm": 0.5498441619547362,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "3:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69939415707898,
+          "minimum_segment_mm": 0.5498488298514921,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "4:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69940403293154,
+          "minimum_segment_mm": 0.5498453343345365,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "5:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699433976476826,
+          "minimum_segment_mm": 0.5498272755737887,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "6:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69944708285758,
+          "minimum_segment_mm": 0.5498441619547332,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "7:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69946403660178,
+          "minimum_segment_mm": 0.5498440953937332,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "8:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69944942768157,
+          "minimum_segment_mm": 0.5498452460629709,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "9:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69939045316728,
+          "minimum_segment_mm": 0.549848763291813,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "10:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69944700590344,
+          "minimum_segment_mm": 0.5498440351287526,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "11:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 80.69941385415513,
+          "minimum_segment_mm": 0.5498321086894922,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "12:0",
+          "segments": 178,
+          "curves": 161,
+          "perimeter_mm": 637.3444259240916,
+          "minimum_segment_mm": 0.47117781124421926,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "13:0",
+          "segments": 238,
+          "curves": 228,
+          "perimeter_mm": 418.8469259440996,
+          "minimum_segment_mm": 0.17820079883200296,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "14:0",
+          "segments": 100,
+          "curves": 78,
+          "perimeter_mm": 368.15389720254973,
+          "minimum_segment_mm": 0.4805024372355625,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "15:0",
+          "segments": 204,
+          "curves": 191,
+          "perimeter_mm": 399.9122062926426,
+          "minimum_segment_mm": 0.33822889974868076,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "16:0",
+          "segments": 118,
+          "curves": 99,
+          "perimeter_mm": 304.18994921691706,
+          "minimum_segment_mm": 0.1262028948269486,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "17:0",
+          "segments": 161,
+          "curves": 150,
+          "perimeter_mm": 305.99174568306853,
+          "minimum_segment_mm": 0.40421883987601936,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "18:0",
+          "segments": 171,
+          "curves": 157,
+          "perimeter_mm": 312.58384665500137,
+          "minimum_segment_mm": 0.10341698339785695,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "19:0",
+          "segments": 185,
+          "curves": 170,
+          "perimeter_mm": 337.98829115824157,
+          "minimum_segment_mm": 0.12034332429381386,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "20:0",
+          "segments": 71,
+          "curves": 62,
+          "perimeter_mm": 121.58051353559128,
+          "minimum_segment_mm": 0.3901312069130774,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "21:0",
+          "segments": 64,
+          "curves": 55,
+          "perimeter_mm": 122.89048754624518,
+          "minimum_segment_mm": 0.1742384267231873,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "22:0",
+          "segments": 40,
+          "curves": 33,
+          "perimeter_mm": 81.35530515970741,
+          "minimum_segment_mm": 0.10281199205735982,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "23:0",
+          "segments": 40,
+          "curves": 31,
+          "perimeter_mm": 81.55052337444761,
+          "minimum_segment_mm": 0.12500368033723674,
+          "original_numerical_notes": [],
+          "protected_original": false
+        }
+      ],
+      "errors": [],
+      "protected_original_findings": [],
+      "file": "a3_release/08_sooplin/5T/sheet_01/02_MASTER.ai",
+      "sha256": "7374f6c37dfe9ffb4910b6d923898f3906908f522c50c1e134c65d3a91c24cc1",
+      "sha256_mode": "raw bytes"
+    },
+    {
+      "dimensions_mm": [
+        419.9999881320529,
+        297.0000023735894
+      ],
+      "drawing_objects": 24,
+      "contours": 24,
+      "outer_contours": 12,
+      "minimum_piece_gap_mm": 3.0118948375287764,
+      "segments": 1666,
+      "curves": 1463,
+      "paths": [
+        {
+          "path": "0:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699428349142345,
+          "minimum_segment_mm": 0.5498536069425111,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "1:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699425827799104,
+          "minimum_segment_mm": 0.5498523462710887,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "2:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69942613746112,
+          "minimum_segment_mm": 0.5498525228134189,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "3:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69941860658959,
+          "minimum_segment_mm": 0.5498571907913679,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "4:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.6994284822615,
+          "minimum_segment_mm": 0.5498536952136118,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "5:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69944370621637,
+          "minimum_segment_mm": 0.5498380795075635,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "6:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699425871221386,
+          "minimum_segment_mm": 0.5498524562532332,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "7:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699442825013,
+          "minimum_segment_mm": 0.5498523896930585,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "8:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699428216021445,
+          "minimum_segment_mm": 0.5498535403821421,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "9:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699418496930136,
+          "minimum_segment_mm": 0.5498571242325232,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "10:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699425794218136,
+          "minimum_segment_mm": 0.5498523294803165,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "11:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 80.6994057632923,
+          "minimum_segment_mm": 0.5498381460697742,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "12:0",
+          "segments": 178,
+          "curves": 161,
+          "perimeter_mm": 637.3444306346621,
+          "minimum_segment_mm": 0.47118763840492217,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "13:0",
+          "segments": 238,
+          "curves": 228,
+          "perimeter_mm": 418.8468979620804,
+          "minimum_segment_mm": 0.17820175906215252,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "14:0",
+          "segments": 100,
+          "curves": 78,
+          "perimeter_mm": 368.1538846709286,
+          "minimum_segment_mm": 0.4805078297288332,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "15:0",
+          "segments": 204,
+          "curves": 191,
+          "perimeter_mm": 399.9122062926426,
+          "minimum_segment_mm": 0.33822889974868076,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "16:0",
+          "segments": 118,
+          "curves": 99,
+          "perimeter_mm": 304.18994921691706,
+          "minimum_segment_mm": 0.1262028948269486,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "17:0",
+          "segments": 161,
+          "curves": 150,
+          "perimeter_mm": 305.99174568306853,
+          "minimum_segment_mm": 0.40421883987601936,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "18:0",
+          "segments": 171,
+          "curves": 157,
+          "perimeter_mm": 312.58384665500137,
+          "minimum_segment_mm": 0.10341698339785695,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "19:0",
+          "segments": 185,
+          "curves": 170,
+          "perimeter_mm": 337.9882524367472,
+          "minimum_segment_mm": 0.12034454497892468,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "20:0",
+          "segments": 71,
+          "curves": 62,
+          "perimeter_mm": 121.58052386055003,
+          "minimum_segment_mm": 0.3901338658478822,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "21:0",
+          "segments": 64,
+          "curves": 55,
+          "perimeter_mm": 122.89048754624518,
+          "minimum_segment_mm": 0.1742384267231873,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "22:0",
+          "segments": 40,
+          "curves": 33,
+          "perimeter_mm": 81.35533302359876,
+          "minimum_segment_mm": 0.10280141781278812,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "23:0",
+          "segments": 40,
+          "curves": 31,
+          "perimeter_mm": 81.55052337444761,
+          "minimum_segment_mm": 0.12500368033723674,
+          "original_numerical_notes": [],
+          "protected_original": false
+        }
+      ],
+      "errors": [],
+      "protected_original_findings": [],
+      "file": "a3_release/08_sooplin/5T/sheet_01/02_MASTER.pdf",
+      "sha256": "66553426a654804dc77be9b2907b6ce772711866aa3cf58dc74f3f129eeb48af",
+      "sha256_mode": "raw bytes"
+    },
+    {
+      "dimensions_mm": [
+        419.9999881320529,
+        297.0000023735894
+      ],
+      "drawing_objects": 24,
+      "contours": 24,
+      "outer_contours": 12,
+      "minimum_piece_gap_mm": 3.011899717190435,
+      "segments": 1666,
+      "curves": 1463,
+      "paths": [
+        {
+          "path": "0:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699423526725155,
+          "minimum_segment_mm": 0.5498452460629787,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "1:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.6994019175534,
+          "minimum_segment_mm": 0.549844073683116,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "2:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699398093945575,
+          "minimum_segment_mm": 0.5498441619547362,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "3:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69939415707898,
+          "minimum_segment_mm": 0.5498488298514921,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "4:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69940403293154,
+          "minimum_segment_mm": 0.5498453343345365,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "5:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699433976476826,
+          "minimum_segment_mm": 0.5498272755737887,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "6:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69944708285758,
+          "minimum_segment_mm": 0.5498441619547332,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "7:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69946403660178,
+          "minimum_segment_mm": 0.5498440953937332,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "8:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69944942768157,
+          "minimum_segment_mm": 0.5498452460629709,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "9:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69939045316728,
+          "minimum_segment_mm": 0.549848763291813,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "10:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69944700590344,
+          "minimum_segment_mm": 0.5498440351287526,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "11:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 80.69941385415513,
+          "minimum_segment_mm": 0.5498321086894922,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "12:0",
+          "segments": 178,
+          "curves": 161,
+          "perimeter_mm": 637.3444259240916,
+          "minimum_segment_mm": 0.47117781124421926,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "13:0",
+          "segments": 238,
+          "curves": 228,
+          "perimeter_mm": 418.8469259440996,
+          "minimum_segment_mm": 0.17820079883200296,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "14:0",
+          "segments": 100,
+          "curves": 78,
+          "perimeter_mm": 368.15389720254973,
+          "minimum_segment_mm": 0.4805024372355625,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "15:0",
+          "segments": 204,
+          "curves": 191,
+          "perimeter_mm": 399.9122062926426,
+          "minimum_segment_mm": 0.33822889974868076,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "16:0",
+          "segments": 118,
+          "curves": 99,
+          "perimeter_mm": 304.18994921691706,
+          "minimum_segment_mm": 0.1262028948269486,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "17:0",
+          "segments": 161,
+          "curves": 150,
+          "perimeter_mm": 305.99174568306853,
+          "minimum_segment_mm": 0.40421883987601936,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "18:0",
+          "segments": 171,
+          "curves": 157,
+          "perimeter_mm": 312.58384665500137,
+          "minimum_segment_mm": 0.10341698339785695,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "19:0",
+          "segments": 185,
+          "curves": 170,
+          "perimeter_mm": 337.98829115824157,
+          "minimum_segment_mm": 0.12034332429381386,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "20:0",
+          "segments": 71,
+          "curves": 62,
+          "perimeter_mm": 121.58051353559128,
+          "minimum_segment_mm": 0.3901312069130774,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "21:0",
+          "segments": 64,
+          "curves": 55,
+          "perimeter_mm": 122.89048754624518,
+          "minimum_segment_mm": 0.1742384267231873,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "22:0",
+          "segments": 40,
+          "curves": 33,
+          "perimeter_mm": 81.35530515970741,
+          "minimum_segment_mm": 0.10281199205735982,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "23:0",
+          "segments": 40,
+          "curves": 31,
+          "perimeter_mm": 81.55052337444761,
+          "minimum_segment_mm": 0.12500368033723674,
+          "original_numerical_notes": [],
+          "protected_original": false
+        }
+      ],
+      "errors": [],
+      "protected_original_findings": [],
+      "file": "a3_release/08_sooplin/5T/sheet_01/02_MASTER.vectorcraft",
+      "sha256": "40c81035309428f9c823bc68d604c314d98b0cf728c1b0a075bde11134c4e3ac",
+      "sha256_mode": "raw bytes"
+    },
+    {
+      "dimensions_mm": [
+        419.9999881320529,
+        297.0000023735894
+      ],
+      "drawing_objects": 24,
+      "contours": 24,
+      "outer_contours": 12,
+      "minimum_piece_gap_mm": 3.0118948375287764,
+      "segments": 1666,
+      "curves": 1463,
+      "paths": [
+        {
+          "path": "0:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699428349142345,
+          "minimum_segment_mm": 0.5498536069425111,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "1:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699425827799104,
+          "minimum_segment_mm": 0.5498523462710887,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "2:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69942613746112,
+          "minimum_segment_mm": 0.5498525228134189,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "3:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69941860658959,
+          "minimum_segment_mm": 0.5498571907913679,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "4:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.6994284822615,
+          "minimum_segment_mm": 0.5498536952136118,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "5:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69944370621637,
+          "minimum_segment_mm": 0.5498380795075635,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "6:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699425871221386,
+          "minimum_segment_mm": 0.5498524562532332,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "7:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699442825013,
+          "minimum_segment_mm": 0.5498523896930585,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "8:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699428216021445,
+          "minimum_segment_mm": 0.5498535403821421,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "9:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699418496930136,
+          "minimum_segment_mm": 0.5498571242325232,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "10:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699425794218136,
+          "minimum_segment_mm": 0.5498523294803165,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "11:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 80.6994057632923,
+          "minimum_segment_mm": 0.5498381460697742,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "12:0",
+          "segments": 178,
+          "curves": 161,
+          "perimeter_mm": 637.3444306346621,
+          "minimum_segment_mm": 0.47118763840492217,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "13:0",
+          "segments": 238,
+          "curves": 228,
+          "perimeter_mm": 418.8468979620804,
+          "minimum_segment_mm": 0.17820175906215252,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "14:0",
+          "segments": 100,
+          "curves": 78,
+          "perimeter_mm": 368.1538846709286,
+          "minimum_segment_mm": 0.4805078297288332,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "15:0",
+          "segments": 204,
+          "curves": 191,
+          "perimeter_mm": 399.9122062926426,
+          "minimum_segment_mm": 0.33822889974868076,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "16:0",
+          "segments": 118,
+          "curves": 99,
+          "perimeter_mm": 304.18994921691706,
+          "minimum_segment_mm": 0.1262028948269486,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "17:0",
+          "segments": 161,
+          "curves": 150,
+          "perimeter_mm": 305.99174568306853,
+          "minimum_segment_mm": 0.40421883987601936,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "18:0",
+          "segments": 171,
+          "curves": 157,
+          "perimeter_mm": 312.58384665500137,
+          "minimum_segment_mm": 0.10341698339785695,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "19:0",
+          "segments": 185,
+          "curves": 170,
+          "perimeter_mm": 337.9882524367472,
+          "minimum_segment_mm": 0.12034454497892468,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "20:0",
+          "segments": 71,
+          "curves": 62,
+          "perimeter_mm": 121.58052386055003,
+          "minimum_segment_mm": 0.3901338658478822,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "21:0",
+          "segments": 64,
+          "curves": 55,
+          "perimeter_mm": 122.89048754624518,
+          "minimum_segment_mm": 0.1742384267231873,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "22:0",
+          "segments": 40,
+          "curves": 33,
+          "perimeter_mm": 81.35533302359876,
+          "minimum_segment_mm": 0.10280141781278812,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "23:0",
+          "segments": 40,
+          "curves": 31,
+          "perimeter_mm": 81.55052337444761,
+          "minimum_segment_mm": 0.12500368033723674,
+          "original_numerical_notes": [],
+          "protected_original": false
+        }
+      ],
+      "errors": [],
+      "protected_original_findings": [],
+      "file": "a3_release/08_sooplin/5T/sheet_01/03_CUT_ONLY.pdf",
+      "sha256": "f41bb1e7adfc630218185109a36e55b7ef0fa8f364211f9695e1d811e94d3fba",
+      "sha256_mode": "raw bytes"
+    },
+    {
+      "dimensions_mm": [
+        420.0000311957465,
+        297.0000023735894
+      ],
+      "drawing_objects": 24,
+      "contours": 24,
+      "outer_contours": 12,
+      "minimum_piece_gap_mm": 3.0118950101893205,
+      "segments": 1666,
+      "curves": 1463,
+      "paths": [
+        {
+          "path": "0:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69943179305131,
+          "minimum_segment_mm": 0.5498547793576292,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "1:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69941253780563,
+          "minimum_segment_mm": 0.5498524562532551,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "2:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69939746940779,
+          "minimum_segment_mm": 0.5498507256922259,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "3:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.699418431082336,
+          "minimum_segment_mm": 0.5498410837050649,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "4:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69942711451692,
+          "minimum_segment_mm": 0.54984830385834,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "5:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.6994400280779,
+          "minimum_segment_mm": 0.5498393185439732,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "6:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69942493552764,
+          "minimum_segment_mm": 0.5498548676286722,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "7:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69946520478144,
+          "minimum_segment_mm": 0.5498715011953649,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "8:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69941876037374,
+          "minimum_segment_mm": 0.5498548676286628,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "9:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69942541146897,
+          "minimum_segment_mm": 0.5498553270925611,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "10:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 44.69941948803759,
+          "minimum_segment_mm": 0.5498518981016656,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "11:0",
+          "segments": 8,
+          "curves": 4,
+          "perimeter_mm": 80.69939117573571,
+          "minimum_segment_mm": 0.5498381460697492,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "12:0",
+          "segments": 178,
+          "curves": 161,
+          "perimeter_mm": 637.3444015466388,
+          "minimum_segment_mm": 0.47118808261824635,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "13:0",
+          "segments": 238,
+          "curves": 228,
+          "perimeter_mm": 418.8468245374197,
+          "minimum_segment_mm": 0.1782045274546351,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "14:0",
+          "segments": 100,
+          "curves": 78,
+          "perimeter_mm": 368.1538703682181,
+          "minimum_segment_mm": 0.4805011874852066,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "15:0",
+          "segments": 204,
+          "curves": 191,
+          "perimeter_mm": 399.91224501957737,
+          "minimum_segment_mm": 0.33822886535073415,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "16:0",
+          "segments": 118,
+          "curves": 99,
+          "perimeter_mm": 304.19004108087756,
+          "minimum_segment_mm": 0.12621387276984378,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "17:0",
+          "segments": 161,
+          "curves": 150,
+          "perimeter_mm": 305.99170986318063,
+          "minimum_segment_mm": 0.404201355319186,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "18:0",
+          "segments": 171,
+          "curves": 157,
+          "perimeter_mm": 312.5837865855457,
+          "minimum_segment_mm": 0.10341705206471621,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "19:0",
+          "segments": 185,
+          "curves": 170,
+          "perimeter_mm": 337.9882218614244,
+          "minimum_segment_mm": 0.12035526317400398,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "20:0",
+          "segments": 71,
+          "curves": 62,
+          "perimeter_mm": 121.5805375920156,
+          "minimum_segment_mm": 0.39012985990569704,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "21:0",
+          "segments": 64,
+          "curves": 55,
+          "perimeter_mm": 122.89047510692093,
+          "minimum_segment_mm": 0.17424001357683572,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "22:0",
+          "segments": 40,
+          "curves": 33,
+          "perimeter_mm": 81.35532561967484,
+          "minimum_segment_mm": 0.10281130936014032,
+          "original_numerical_notes": [],
+          "protected_original": false
+        },
+        {
+          "path": "23:0",
+          "segments": 40,
+          "curves": 31,
+          "perimeter_mm": 81.55053610657978,
+          "minimum_segment_mm": 0.1250036803372267,
+          "original_numerical_notes": [],
+          "protected_original": false
+        }
+      ],
+      "errors": [],
+      "protected_original_findings": [],
+      "file": "a3_release/08_sooplin/5T/sheet_01/03_CUT_ONLY.svg",
+      "sha256": "2b192977891c7af86e8e3eaea3fcb6b3b06dc49378ee4525d6fecaffa76f59b6",
+      "sha256_mode": "LF-normalized text"
     }
   ],
   "inventory": [
@@ -16372,6 +18722,134 @@
     },
     {
       "file": "a3_release/07_len_origin_5T_A3.zip",
+      "status": "current_release_package"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/01_PRINT.pdf",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/01_PRINT_300ppi.png",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/02_MASTER.ai",
+      "status": "cut_geometry_checked"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/02_MASTER.pdf",
+      "status": "cut_geometry_checked"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/02_MASTER.vectorcraft",
+      "status": "cut_geometry_checked"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/03_CUT_ONLY.pdf",
+      "status": "cut_geometry_checked"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/03_CUT_ONLY.svg",
+      "status": "cut_geometry_checked"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/04_WHITE_INK_MASK.pdf",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/README.md",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/cut_detail.png",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/preview.png",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/3T/sheet_01/validation.json",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/01_PRINT.pdf",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/01_PRINT_300ppi.png",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/02_MASTER.ai",
+      "status": "cut_geometry_checked"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/02_MASTER.pdf",
+      "status": "cut_geometry_checked"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/02_MASTER.vectorcraft",
+      "status": "cut_geometry_checked"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/03_CUT_ONLY.pdf",
+      "status": "cut_geometry_checked"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/03_CUT_ONLY.svg",
+      "status": "cut_geometry_checked"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/04_WHITE_INK_MASK.pdf",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/README.md",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/cut_detail.png",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/preview.png",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/5T/sheet_01/validation.json",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/README.md",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin/assembly.png",
+      "status": "current_supporting_artwork_or_documentation"
+    },
+    {
+      "file": "a3_release/08_sooplin_3T_A3.zip",
+      "status": "current_release_package"
+    },
+    {
+      "file": "a3_release/08_sooplin_5T_A3.zip",
       "status": "current_release_package"
     },
     {
@@ -16967,8 +19445,8 @@
     }
   },
   "coverage": {
-    "current_pages": 8,
-    "expected_cut_files": 40,
+    "current_pages": 10,
+    "expected_cut_files": 50,
     "retired_files_are_not_counted_as_current_passes": true
   },
   "limitations": [

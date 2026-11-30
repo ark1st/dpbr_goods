@@ -26,18 +26,22 @@ def compare_geometry(file,spec):
         remaining.remove(i);maximum=max(maximum,delta)
     return maximum
 
-def len_slot_counts(file,thickness):
+def len_slot_counts(file,thickness,extra_nominals=None):
     """Count nominal vs kerf-compensated Len slots among the actual cut paths."""
     import numpy as np
     from build_a3_release import len_slot_fit
-    doc=fitz.open(file);nominal=(18.8,float(thickness.removesuffix('T')));drawn=len_slot_fit(thickness)
+    doc=fitz.open(file);t=float(thickness.removesuffix('T'))
+    fit=CONFIG['len_slot_fit']
+    specs=[(fit['source_slot_mm'][0],fit['tab_width_mm'])]
+    specs+=[(float(length),tab) for length,tab in (extra_nominals or {}).items()]
     counts={'nominal':0,'compensated':0}
     for d in doc[0].get_drawings():
         for s in contours(d):
             c=np.array(polygon_of(s).buffer(0).minimum_rotated_rectangle.exterior.coords)
             size=sorted([math.hypot(*(c[1]-c[0])),math.hypot(*(c[2]-c[1]))],reverse=True)
-            for key,ref in [('nominal',nominal),('compensated',drawn)]:
-                if all(abs(a-b)<.005 for a,b in zip(size,ref)):counts[key]+=1
+            for length,tab in specs:
+                for key,ref in [('nominal',(length,t)),('compensated',len_slot_fit(thickness,tab))]:
+                    if all(abs(a-b)<.005 for a,b in zip(size,ref)):counts[key]+=1
     return counts
 
 def main(check_zips=True,check_native=True):
@@ -64,7 +68,7 @@ def main(check_zips=True,check_native=True):
                 assert p['rotation_degrees']==r['rotation_degrees'],(group,p['id'],'Changed reviewed rotation')
                 assert max(abs(a-b) for a,b in zip(p['placed_bounds_mm'][:2],[r['x'],r['y']]))<.0001
                 assert max(abs(a-b) for a,b in zip(p['source_bounds_mm'],r['source_bounds_mm']))<.0001
-            if group.startswith(('05_len/','06_len_pad/','07_len_origin/')):
+            if group.startswith(('05_len/','06_len_pad/','07_len_origin/','08_sooplin/')):
                 assert spec['layout_method']=='15-degree contour nesting'
                 assert all(p['rotation_degrees']%15==0 and p.get('rotated_origin_mm') is not None for p in spec['parts'])
             protected_count+=sum(p['protected_original'] for p in spec['parts'])
@@ -83,6 +87,11 @@ def main(check_zips=True,check_native=True):
                 slots=len_slot_counts(folder/'03_CUT_ONLY.pdf',group.split('/')[-1])
                 expected_slots=CONFIG['len_origin_revision']['slots'] if group.startswith('07_len_origin/') else 8
                 assert slots=={'nominal':0,'compensated':expected_slots},(group,'Len slot fit compensation',slots)
+            if group.startswith('08_sooplin/'):
+                srev=CONFIG['sooplin_revision'];wide=srev['wide_slot']
+                slots=len_slot_counts(folder/'03_CUT_ONLY.pdf',group.split('/')[-1],
+                    {wide['source_slot_mm']:wide['tab_width_mm']})
+                assert slots=={'nominal':0,'compensated':srev['slots']},(group,'Sooplin slot fit compensation',slots)
             if check_native:
                 native=folder/'02_MASTER.vectorcraft'
                 rel=native.relative_to(out).as_posix()
@@ -123,6 +132,11 @@ def main(check_zips=True,check_native=True):
         if group.startswith('07_len_origin/'):
             t=group.split('/')[-1];rev=CONFIG['len_origin_revision']
             assert set(ids)=={f'len_origin_{t}_{i:02}' for i in range(1,rev['pieces']+1)}
+            assert sum(p['contours'] for p in pages)==rev['closed_paths']
+            assert sum(p['pieces'] for p in pages)==rev['pieces'] and len(ids)==rev['pieces']
+        if group.startswith('08_sooplin/'):
+            t=group.split('/')[-1];rev=CONFIG['sooplin_revision']
+            assert set(ids)=={f'sooplin_{t}_{i:02}' for i in range(1,rev['pieces']+1)}
             assert sum(p['contours'] for p in pages)==rev['closed_paths']
             assert sum(p['pieces'] for p in pages)==rev['pieces'] and len(ids)==rev['pieces']
         if group.startswith('05_len/'):

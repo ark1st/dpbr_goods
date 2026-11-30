@@ -1,5 +1,5 @@
 {
-  "revision": "A3-2026-11-29-len-origin-v16",
+  "revision": "A3-2026-11-30-sooplin-v2",
   "canvas_mm": [
     420,
     297
@@ -176,6 +176,30 @@
       "commit": "92a56bfbcfce4a6833beabe41669f1506ed1949f",
       "sha256": "4781a5c233a6d35f0d84e7fe985e142896f3c2438baa63778865ad6bdd09dccf",
       "git_path": "output/len_diorama_origin_v16/5T/03_CUT_ONLY.pdf"
+    },
+    {
+      "file": "output/sooplin_diorama_v2/3T/02_MASTER.ai",
+      "commit": "d4d584d0b6407c25bbcc7e7ce0bc5d25493f8886",
+      "sha256": "f946876c35c80a6777fa04167281b463ce141c60e4a619b03f0c9d37d8d4158d",
+      "git_path": "output/sooplin_diorama_v2/3T/02_MASTER.ai"
+    },
+    {
+      "file": "output/sooplin_diorama_v2/3T/03_CUT_ONLY.pdf",
+      "commit": "d4d584d0b6407c25bbcc7e7ce0bc5d25493f8886",
+      "sha256": "56f29f1b9bbb851d1771231bd3c491053eabb147f598ea92c52483a23baca960",
+      "git_path": "output/sooplin_diorama_v2/3T/03_CUT_ONLY.pdf"
+    },
+    {
+      "file": "output/sooplin_diorama_v2/5T/02_MASTER.ai",
+      "commit": "d4d584d0b6407c25bbcc7e7ce0bc5d25493f8886",
+      "sha256": "0128424fe8a136a92abfceef66b4a256517e7b06202ebd4d274a921fdb3c12b2",
+      "git_path": "output/sooplin_diorama_v2/5T/02_MASTER.ai"
+    },
+    {
+      "file": "output/sooplin_diorama_v2/5T/03_CUT_ONLY.pdf",
+      "commit": "d4d584d0b6407c25bbcc7e7ce0bc5d25493f8886",
+      "sha256": "83803dc3608cfa71ffb88a0e8529dd82019cbad8fcbd14b7f77d442ed79a1674",
+      "git_path": "output/sooplin_diorama_v2/5T/03_CUT_ONLY.pdf"
     }
   ],
   "cadena_source_part_ids": [
@@ -193,7 +217,9 @@
     "06_len_pad/3T": 7,
     "06_len_pad/5T": 7,
     "07_len_origin/3T": 7,
-    "07_len_origin/5T": 7
+    "07_len_origin/5T": 7,
+    "08_sooplin/3T": 12,
+    "08_sooplin/5T": 12
   },
   "retired_groups": [
     "03_linked_keyrings",
@@ -573,13 +599,22 @@
       "sha256": "fbfe52651a5536d6207e0a487e8496ec9558a2d04494cf8251639d25c3c28ce4",
       "git_path": "output/len_diorama_origin_v15/3T/preview/assembly.png",
       "role": "superseded ORIGIN V15 assembly preview (both lattice door arts lifted 4.0 mm by the clear no-ink riser strip under the art, the eye-level correction; the owner then asked to pull the blossom tree almost onto the left door; replaced by V16 before publication; kept for before/after review only)"
+    },
+    {
+      "file": "output/sooplin_diorama_v2/3T/preview/assembly.png",
+      "commit": "d4d584d0b6407c25bbcc7e7ce0bc5d25493f8886",
+      "sha256": "aa9cea3e3b7364d051c2832be2a529db4e40038f836e9d4e02e70a8fe0d5152b",
+      "git_path": "output/sooplin_diorama_v2/3T/preview/assembly.png",
+      "role": "current 08_sooplin assembly preview (copied by package_a3_release.py)"
     }
   ],
   "optional_groups": [
     "06_len_pad/3T",
     "06_len_pad/5T",
     "07_len_origin/3T",
-    "07_len_origin/5T"
+    "07_len_origin/5T",
+    "08_sooplin/3T",
+    "08_sooplin/5T"
   ],
   "len_dot_revision": {
     "art_height_mm": 50,
@@ -682,7 +717,8 @@
     "applies_to": [
       "05_len",
       "06_len_pad",
-      "07_len_origin"
+      "07_len_origin",
+      "08_sooplin"
     ],
     "source_slot_mm": [
       18.8,
@@ -1613,5 +1649,255 @@
       "reason": "Owner's request (\"매화 왼쪽문에 거의 붙일듯 말듯 기둥을 붙일까?\" - answered \"ㅇㅇ\" to the proposal of the horizontal-only tree pull)."
     },
     "reason": "V16 = V15 with exactly the owner's tree pull (\"매화 왼쪽문에 거의 붙일듯 말듯 기둥을 붙일까?\" - answered \"ㅇㅇ\" to the proposal of moving only the blossom tree horizontally so its trunk's edge nearest the left door sits about 1.0 mm from the door's outer frame edge, almost touching, not overlapping). TREE PULLED LEFT, 6.9 mm (hard checks): the one-piece tree (row 52.5, 93 mm art, plate byte-identical to V15: same art, same cut skeleton, same size, same depth row) moves horizontally only - trunk base / tab axis x 96.0 -> 89.1 (hard check: the mount asserted exactly at the V16 axis; the trunk base stays left of the serpent, printed trunk base 28.5 mm from the serpent's ink near the base line, up from V15's 21.5) - so in the front view the tree's cut in the trunk-base region (z <= 8 mm) sits 1.06 mm from the left door's outer frame cut edge (73.06; was 7.96 mm): almost touching, never overlapping (the >= 1.0 mm floor kept, pinned at <= 1.5 mm). BASE SLOT MOVES WITH THE TAB: only the tree's base slot and its ink-cleared window move (slot x 89.1 on the unchanged row 52.5, 18 mm tab / 18.8 mm slot / 0.4 mm bottom clearance; the base outline unchanged 280 x 71.2235): minimum slot gap 15.127 mm (3T) / 14.846 mm (5T) - the tree slot to the back panel's left slot - vs the 2.99 mm floor; every slot keeps > 8 mm to the base outline. INTENDED OCCLUSION GROWS: the left door now hides 180.1 mm2 of the tree's cut behind its right frame (up from V15's 39.0), the serpent overlap shrinks to 973.7 mm2 = 24.6 % and Len's to 26.6 mm2 = 0.7 % - measured and reported, not asserted. EVERY OTHER PLATE UNCHANGED: both doors on their 4.0 mm eye-level risers at the front-most row 11.0 (cut tops 96.0 mm above the base top / 99.0 mm assembled, exactly 4.0 mm above the back panel's 92.0/95.0; door ink band 4.89-94.36 mm above the base top, art bottom 5.0 mm above the base top), the serpent (row 23, x 124.0), Len (row 17.0, x 179.0; the right door's intended occlusion of her right edge unchanged: 7.62 mm2 ink overlap, her clear-rim crossing 61.29 mm2), the back panel (row 58, cut top 92.0) and the base. Depth rows stay 11/17/23/52.5/58 and every depth-stack air rule is untouched: doors-to-Len 3.0 mm at 3T / 1.0 mm at 5T, worst pair tree-to-backdrop 2.5 mm at 3T / 0.5 mm at 5T (>= 0.4 mm floor; the pull is horizontal only, no plate's depth interval changed). 2 cut-out openings (159.1 mm2, 5.75 mm wide, 85.1 mm2, 2.75 mm wide), 22 twig connectors 2.75 mm wide (341 mm of twig paths), 550 mm2 of narrow gaps printed with the back panel tone, minimum feature 2.75 mm, minimum art-to-cut 0.985 mm, bud-guard riser 12.25 mm to 15.88 mm, embedded at the native 270 ppi; the moon 30.3 % behind the tree plate body and 65.3 % visible against the printed ink of the plates in front. Everything else V15 exactly: rows 11/17/23/52.5/58; 7 pieces, 8 slots, 17 closed paths (7 outlines + 8 slots + the tree's 2 openings); same-row standing clearance 133.73 mm (the two doors alone on row 11), minimum slot gap 15.127 mm (3T) / 14.846 mm (5T), minimum piece gap 12.78 mm."
+  },
+  "sooplin_revision": {
+    "product": "Sooplin Diorama V2",
+    "concept_title": "별빛 창가의 수프린 (Sooplin at the starlit window)",
+    "source_pack": "assets/Sooplin",
+    "concept_art": "assets/Sooplin/15_diorama_concept_art.png",
+    "pieces": 12,
+    "standing_plates": 11,
+    "slots": 12,
+    "closed_paths": 24,
+    "base_mm": [
+      276.63,
+      82.6
+    ],
+    "base_art_mm": [
+      275.0,
+      80.9
+    ],
+    "depth_rows_mm": [
+      19.0,
+      24.5,
+      30.0,
+      36.0,
+      40.0,
+      51.0,
+      62.0
+    ],
+    "clear_border_mm": 1.0,
+    "tab_width_mm": 18,
+    "wide_slot": {
+      "piece": "character",
+      "tab_width_mm": 36.0,
+      "source_slot_mm": 36.8,
+      "plinth_foot_mm": 44.0,
+      "reason": "2026-11-30 owner request ('숲린이 발판이 좀 작네 불안하니까 좀더 키우자'): the stand under Sup Rin's seat doubled - 36 mm tab / 36.8 mm slot / 44 mm plinth foot (2x the V1a footprint of 18/18.8/26), same centre (scene x 141) and row 36, nearly the base art's own drawn front-centre rectangle (x 126.1-159.4); the A3 slot compensation applies the same kerf formula to this width (len_slot_fit with tab_width 36)."
+    },
+    "plate_mounts": {
+      "window": 2,
+      "tree_left": 1,
+      "tree_right": 1,
+      "lamp": 1,
+      "character": 1,
+      "heart": 1,
+      "flower_cluster": 1,
+      "flower_left": 1,
+      "flower_right": 1,
+      "books": 1,
+      "ribbon": 1
+    },
+    "minimum_feature_mm": 2.5,
+    "riser_width_mm": 12.25,
+    "load_path_floor_mm": 12.0,
+    "minimum_slot_gap_mm": {
+      "3T": 5.152,
+      "5T": 4.345,
+      "pair": [
+        "heart",
+        "ribbon"
+      ]
+    },
+    "minimum_piece_gap_mm": {
+      "3T": 9.102,
+      "5T": 7.57
+    },
+    "same_row_standing_clearance_mm": 4.98,
+    "same_row_worst_pair": [
+      "flower_right",
+      "ribbon"
+    ],
+    "assembled_heights_mm": {
+      "3T": {
+        "window": 99.71,
+        "tree_left": 80.58,
+        "tree_right": 66.39,
+        "lamp": 76.7,
+        "character": 92.83,
+        "heart": 80.26,
+        "flower_cluster": 24.64,
+        "flower_left": 20.74,
+        "flower_right": 20.72,
+        "books": 30.81,
+        "ribbon": 28.67
+      },
+      "5T": {
+        "window": 101.71,
+        "tree_left": 82.58,
+        "tree_right": 68.39,
+        "lamp": 78.7,
+        "character": 94.83,
+        "heart": 82.26,
+        "flower_cluster": 26.64,
+        "flower_left": 22.74,
+        "flower_right": 22.71,
+        "books": 32.81,
+        "ribbon": 30.67
+      }
+    },
+    "depth_stack_mm": {
+      "worst_pair": "ribbon_to_heart",
+      "worst_air_mm": {
+        "3T": 2.5,
+        "5T": 0.5
+      },
+      "floor_mm": 0.4,
+      "rule": "every pair of standing cuts that overlaps in the front view keeps at least 0.4 mm of physical depth air at both presets"
+    },
+    "visibility_front_view_pct": {
+      "heart": 83.2,
+      "character": 68.2,
+      "ribbon": 100.0,
+      "window_star": 97.2,
+      "window_star_zone_mm": "x 191-216, z 60-82 (measured star ink bbox at scene scale)"
+    },
+    "deprecated_assets": [
+      {
+        "file": "07_bench.png",
+        "reason": "2026-11-30 owner decision: '벤치 에셋 deprecated' - the bench piece and its slot are out of the design from V2 on; the PNG stays in assets/Sooplin/, unused by any build"
+      }
+    ],
+    "builder": "scripts/build_sooplin_diorama.py",
+    "config": "configs/sooplin_diorama.json",
+    "source_dir": "output/sooplin_diorama_v2",
+    "preview": "output/sooplin_diorama_v2/3T/preview/assembly.png",
+    "composition": {
+      "row_order_front_to_back": [
+        "ribbon",
+        "books",
+        "flower_left",
+        "flower_right",
+        "heart",
+        "flower_cluster",
+        "character",
+        "lamp",
+        "tree_left",
+        "tree_right",
+        "window"
+      ],
+      "slots": [
+        {
+          "piece": "window",
+          "tab_scene_x_mm": [
+            174.0,
+            226.0
+          ],
+          "row_mm": 62.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
+        },
+        {
+          "piece": "tree_left",
+          "tab_scene_x_mm": [
+            66.0
+          ],
+          "row_mm": 51.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
+        },
+        {
+          "piece": "tree_right",
+          "tab_scene_x_mm": [
+            225.0
+          ],
+          "row_mm": 51.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
+        },
+        {
+          "piece": "lamp",
+          "tab_scene_x_mm": [
+            52.0
+          ],
+          "row_mm": 40.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
+        },
+        {
+          "piece": "character",
+          "tab_scene_x_mm": [
+            141.0
+          ],
+          "row_mm": 36.0,
+          "tab_width_mm": 36,
+          "slot_length_mm": 36.8
+        },
+        {
+          "piece": "flower_cluster",
+          "tab_scene_x_mm": [
+            84.0
+          ],
+          "row_mm": 30.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
+        },
+        {
+          "piece": "heart",
+          "tab_scene_x_mm": [
+            137.0
+          ],
+          "row_mm": 24.5,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
+        },
+        {
+          "piece": "flower_left",
+          "tab_scene_x_mm": [
+            68.0
+          ],
+          "row_mm": 19.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
+        },
+        {
+          "piece": "flower_right",
+          "tab_scene_x_mm": [
+            213.0
+          ],
+          "row_mm": 19.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
+        },
+        {
+          "piece": "books",
+          "tab_scene_x_mm": [
+            36.0
+          ],
+          "row_mm": 19.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
+        },
+        {
+          "piece": "ribbon",
+          "tab_scene_x_mm": [
+            160.0
+          ],
+          "row_mm": 19.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
+        }
+      ],
+      "heart": {
+        "hollow": "the rainbow border is printed, the big inner heart stays CLEAR acrylic (no cut-out opening) so Sup Rin shows through the middle",
+        "plinth_rise_mm": 8,
+        "tab_scene_x_mm": 137.0,
+        "row_mm": 24.5
+      },
+      "drawn_slot_rectangles": "the base art's five outlined rectangles stay printed label-field decoration; the real twelve slots are ink-cleared wherever they land (rows 19/24.5/30/36/40/51/62), the x axes honouring the drawn map where they can (character 141 vs 142.8 drawn, trees 66/225 vs 67.4/218.8)",
+      "star_visibility": "the window's golden star (scene x 191-216, z 60-82) sits right of the scene centre so it clears Sup Rin's hair silhouette - 97.2% not hidden by front plates' printed ink",
+      "v2_changes": "bench removed (owner: '벤치 에셋 deprecated') and Sup Rin's stand doubled (owner: '숲린이 발판이 좀 작네 불안하니까 좀더 키우자') - 36 mm tab / 36.8 mm slot / 44 mm plinth foot, same centre x 141 and row 36"
+    },
+    "reason": "Owner requested registration of the approved Sooplin Diorama V2 (commit d4d584d: bench removed, Sup Rin stand doubled) as the 08 optional A3 group; the layout follows the supplied concept art 15_diorama_concept_art.png and the Len ORIGIN conventions (18 mm tabs, 0.4 mm clearance, 1.0 mm rims, ink 0.5 mm inside cuts, fail-closed laser paths, 3_ARTWORK/2_CORNER_REFERENCE/1_LASER_CUT layers). Sooplin is a new product - nothing is superseded."
   }
 }
