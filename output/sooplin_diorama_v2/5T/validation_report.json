@@ -1,5 +1,5 @@
 {
-  "revision": 2,
+  "revision": 3,
   "product": "Sooplin Diorama V2",
   "concept_title": "별빛 창가의 수프린 (Sooplin at the starlit window)",
   "character": {
@@ -46,7 +46,7 @@
     "heart",
     "ribbon"
   ],
-  "minimum_piece_gap_mm": 7.569569033324172,
+  "minimum_piece_gap_mm": 7.5695690333241705,
   "assembled_height_mm": {
     "window": 101.71,
     "tree_left": 82.58,
@@ -308,11 +308,15 @@
       "slots": [
         {
           "tab_scene_x_mm": 174.0,
-          "row_mm": 62.0
+          "row_mm": 62.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         },
         {
           "tab_scene_x_mm": 226.0,
-          "row_mm": 62.0
+          "row_mm": 62.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         }
       ],
       "depth_row_mm": 62.0,
@@ -342,7 +346,9 @@
       "slots": [
         {
           "tab_scene_x_mm": 66.0,
-          "row_mm": 51.0
+          "row_mm": 51.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         }
       ],
       "depth_row_mm": 51.0,
@@ -372,7 +378,9 @@
       "slots": [
         {
           "tab_scene_x_mm": 225.0,
-          "row_mm": 51.0
+          "row_mm": 51.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         }
       ],
       "depth_row_mm": 51.0,
@@ -402,7 +410,9 @@
       "slots": [
         {
           "tab_scene_x_mm": 52.0,
-          "row_mm": 40.0
+          "row_mm": 40.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         }
       ],
       "depth_row_mm": 40.0,
@@ -440,7 +450,9 @@
       "slots": [
         {
           "tab_scene_x_mm": 141.0,
-          "row_mm": 36.0
+          "row_mm": 36.0,
+          "tab_width_mm": 36.0,
+          "slot_length_mm": 36.8
         }
       ],
       "depth_row_mm": 36.0,
@@ -452,7 +464,7 @@
       "minimum_art_to_cut_mm": 0.992,
       "minimum_feature_mm": null,
       "bud_guard_risers": {},
-      "note": "Sup Rin ('캐릭터 (전면)'), the hero holding the pink cat, front-centre at the drawn front-centre rectangle's x axis (scene x 141), row 36. The tab sits under her seat centre. Whole figure, no crop."
+      "note": "Sup Rin ('캐릭터 (전면)'), the hero holding the pink cat, front-centre at the drawn front-centre rectangle's x axis (scene x 141), row 36. The tab sits under her seat centre. Whole figure, no crop. 2026-11-30 owner request ('숲린이 발판이 좀 작네 불안하니까 좀더 키우자'): the stand under her seat is doubled - a 36 mm tab in a 36.8 mm slot (44 mm plinth foot), same centre and row, so the tall figure does not wobble."
     },
     {
       "id": "heart",
@@ -470,7 +482,9 @@
       "slots": [
         {
           "tab_scene_x_mm": 137.0,
-          "row_mm": 24.5
+          "row_mm": 24.5,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         }
       ],
       "depth_row_mm": 24.5,
@@ -500,7 +514,9 @@
       "slots": [
         {
           "tab_scene_x_mm": 84.0,
-          "row_mm": 30.0
+          "row_mm": 30.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         }
       ],
       "depth_row_mm": 30.0,
@@ -530,7 +546,9 @@
       "slots": [
         {
           "tab_scene_x_mm": 68.0,
-          "row_mm": 19.0
+          "row_mm": 19.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         }
       ],
       "depth_row_mm": 19.0,
@@ -568,7 +586,9 @@
       "slots": [
         {
           "tab_scene_x_mm": 213.0,
-          "row_mm": 19.0
+          "row_mm": 19.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         }
       ],
       "depth_row_mm": 19.0,
@@ -606,7 +626,9 @@
       "slots": [
         {
           "tab_scene_x_mm": 36.0,
-          "row_mm": 19.0
+          "row_mm": 19.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         }
       ],
       "depth_row_mm": 19.0,
@@ -636,7 +658,9 @@
       "slots": [
         {
           "tab_scene_x_mm": 160.0,
-          "row_mm": 19.0
+          "row_mm": 19.0,
+          "tab_width_mm": 18,
+          "slot_length_mm": 18.8
         }
       ],
       "depth_row_mm": 19.0,
@@ -1060,6 +1084,6 @@
       "processing": "overlays positioned on the base raster: 12_bow_emblem.png"
     }
   },
-  "revision_note": "V2: the bench piece is out of the design (owner iteration, see the tail of this note) and every other piece keeps its V1a placement; the layout follows the supplied concept art (15_diorama_concept_art.png, left = assembled render, right = labelled parts sheet): the arched window as the back panel upper centre-right, the large cherry tree on the left and the smaller one on the right (its trunk right of the window), the street lamp at the left in front of the left tree, Sup Rin holding the pink cat front-centre with the heart-effect frame standing in front of her upper body, the books and flower parts along the front edge left and right of centre, and the long ribbon with the bow emblem across the front centre of the base. The base art's five outlined rectangles suggest its own simpler five-slot map (a centred window on the back pair, two trees on the mid pair, the character front-centre); the concept layers a heart AND a ribbon in front of the character, which physically needs a deeper row ladder at 5T, so the rectangles stay as printed decoration and the twelve real slots are cut at the concept-driven positions (see drawn_slot_rectangles in the validation report). V2 is the V1a layout minus the bench: the owner deprecated the bench asset on 2026-11-30 ('벤치 에셋 deprecated' - see deprecated_assets), so the bench piece and its base slot are gone and every other piece keeps its V1a position (V1a and V1b differed only in the bench position).",
+  "revision_note": "V2: the bench piece is out of the design (owner iteration, see the tail of this note) and every other piece keeps its V1a placement; the layout follows the supplied concept art (15_diorama_concept_art.png, left = assembled render, right = labelled parts sheet): the arched window as the back panel upper centre-right, the large cherry tree on the left and the smaller one on the right (its trunk right of the window), the street lamp at the left in front of the left tree, Sup Rin holding the pink cat front-centre with the heart-effect frame standing in front of her upper body, the books and flower parts along the front edge left and right of centre, and the long ribbon with the bow emblem across the front centre of the base. The base art's five outlined rectangles suggest its own simpler five-slot map (a centred window on the back pair, two trees on the mid pair, the character front-centre); the concept layers a heart AND a ribbon in front of the character, which physically needs a deeper row ladder at 5T, so the rectangles stay as printed decoration and the twelve real slots are cut at the concept-driven positions (see drawn_slot_rectangles in the validation report). V2 is the V1a layout minus the bench: the owner deprecated the bench asset on 2026-11-30 ('벤치 에셋 deprecated' - see deprecated_assets), so the bench piece and its base slot are gone and every other piece keeps its V1a position (V1a and V1b differed only in the bench position). Config revision 3 (2026-11-30): Sup Rin's stand is doubled per the owner's stability request ('숲린이 발판이 좀 작네 불안하니까 좀더 키우자') - a 36 mm tab in a 36.8 mm slot under her seat (44 mm plinth foot) at the same centre (scene x 141) and row 36, nearly the base art's own drawn front-centre rectangle (x 126.1-159.4); every other piece, tab and slot keeps its V2 dimensions.",
   "a3_registration": "NOT registered - deferred until the owner approves the layout (per instructions)"
 }

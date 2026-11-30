@@ -1,5 +1,5 @@
 {
- "revision": 2,
+ "revision": 3,
  "product": "Sooplin Diorama V2",
  "output_dir": "sooplin_diorama_v2",
  "deprecated_assets": [
@@ -16,7 +16,7 @@
  },
  "source_pack": "assets/Sooplin",
  "concept_art": "15_diorama_concept_art.png",
- "revision_note": "V2: the bench piece is out of the design (owner iteration, see the tail of this note) and every other piece keeps its V1a placement; the layout follows the supplied concept art (15_diorama_concept_art.png, left = assembled render, right = labelled parts sheet): the arched window as the back panel upper centre-right, the large cherry tree on the left and the smaller one on the right (its trunk right of the window), the street lamp at the left in front of the left tree, Sup Rin holding the pink cat front-centre with the heart-effect frame standing in front of her upper body, the books and flower parts along the front edge left and right of centre, and the long ribbon with the bow emblem across the front centre of the base. The base art's five outlined rectangles suggest its own simpler five-slot map (a centred window on the back pair, two trees on the mid pair, the character front-centre); the concept layers a heart AND a ribbon in front of the character, which physically needs a deeper row ladder at 5T, so the rectangles stay as printed decoration and the twelve real slots are cut at the concept-driven positions (see drawn_slot_rectangles in the validation report). V2 is the V1a layout minus the bench: the owner deprecated the bench asset on 2026-11-30 ('벤치 에셋 deprecated' - see deprecated_assets), so the bench piece and its base slot are gone and every other piece keeps its V1a position (V1a and V1b differed only in the bench position).",
+ "revision_note": "V2: the bench piece is out of the design (owner iteration, see the tail of this note) and every other piece keeps its V1a placement; the layout follows the supplied concept art (15_diorama_concept_art.png, left = assembled render, right = labelled parts sheet): the arched window as the back panel upper centre-right, the large cherry tree on the left and the smaller one on the right (its trunk right of the window), the street lamp at the left in front of the left tree, Sup Rin holding the pink cat front-centre with the heart-effect frame standing in front of her upper body, the books and flower parts along the front edge left and right of centre, and the long ribbon with the bow emblem across the front centre of the base. The base art's five outlined rectangles suggest its own simpler five-slot map (a centred window on the back pair, two trees on the mid pair, the character front-centre); the concept layers a heart AND a ribbon in front of the character, which physically needs a deeper row ladder at 5T, so the rectangles stay as printed decoration and the twelve real slots are cut at the concept-driven positions (see drawn_slot_rectangles in the validation report). V2 is the V1a layout minus the bench: the owner deprecated the bench asset on 2026-11-30 ('벤치 에셋 deprecated' - see deprecated_assets), so the bench piece and its base slot are gone and every other piece keeps its V1a position (V1a and V1b differed only in the bench position). Config revision 3 (2026-11-30): Sup Rin's stand is doubled per the owner's stability request ('숲린이 발판이 좀 작네 불안하니까 좀더 키우자') - a 36 mm tab in a 36.8 mm slot under her seat (44 mm plinth foot) at the same centre (scene x 141) and row 36, nearly the base art's own drawn front-centre rectangle (x 126.1-159.4); every other piece, tab and slot keeps its V2 dimensions.",
  "board_mm": [
   340,
   420
@@ -113,6 +113,7 @@
    "file": "01_sup_rin.png",
    "art_height_mm": 88.0,
    "tab_x_mm": 60.7,
+   "tab_width_mm": 36.0,
    "mounts_mm": [
     [
      141.0,
@@ -123,7 +124,7 @@
     10,
     98
    ],
-   "note": "Sup Rin ('캐릭터 (전면)'), the hero holding the pink cat, front-centre at the drawn front-centre rectangle's x axis (scene x 141), row 36. The tab sits under her seat centre. Whole figure, no crop."
+   "note": "Sup Rin ('캐릭터 (전면)'), the hero holding the pink cat, front-centre at the drawn front-centre rectangle's x axis (scene x 141), row 36. The tab sits under her seat centre. Whole figure, no crop. 2026-11-30 owner request ('숲린이 발판이 좀 작네 불안하니까 좀더 키우자'): the stand under her seat is doubled - a 36 mm tab in a 36.8 mm slot (44 mm plinth foot), same centre and row, so the tall figure does not wobble."
   },
   {
    "id": "heart",

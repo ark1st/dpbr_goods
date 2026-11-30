@@ -2,8 +2,10 @@
 
 First build of the Sooplin stand-up diorama, modelled on the Len ORIGIN
 pipeline (configs/len_diorama_origin.json + scripts/build_len_diorama_origin.py):
-the same cut/print conventions - 18 mm tabs, 18.8 mm nominal slots with
-0.4 mm bottom clearance, 1.0 mm clear rims, ink 0.5 mm inside every cut,
+the same cut/print conventions - 18 mm tabs (36 mm under Sup Rin's seat
+since the owner's 2026-11-30 stability request), 18.8 mm nominal slots
+(36.8 mm where the tab is 36 mm) with 0.4 mm bottom clearance,
+1.0 mm clear rims, ink 0.5 mm inside every cut,
 closed fail-closed laser paths through laser_paths.cut_path, the same
 2_CORNER_REFERENCE/1_LASER_CUT layer stack and the same hard checks
 (positioned slots, row clearance, depth air, load path, minimum feature,
@@ -93,13 +95,24 @@ def svg_text(x, y, text, size=3.2, color='#5e5a51', anchor='start'):
             f'text-anchor="{anchor}" font-family="Arial">{html.escape(text)}</text>')
 
 
-def tab_shape(cx, shoulder, depth):
-    half = CFG['tab_width_mm']/2; chamfer = .4
+def tab_shape(cx, shoulder, depth, width):
+    half = width/2; chamfer = .4
     return Polygon([(cx-half, shoulder-1), (cx+half, shoulder-1),
                     (cx+half, shoulder+depth-chamfer),
                     (cx+half-chamfer, shoulder+depth),
                     (cx-half+chamfer, shoulder+depth),
                     (cx-half, shoulder+depth-chamfer)])
+
+
+def piece_tab_width(spec):
+    """Tab width for one piece: global default unless the piece overrides
+    it (the character's 36 mm stand)."""
+    return spec.get('tab_width_mm', CFG['tab_width_mm'])
+
+
+def slot_length_for(spec):
+    """Nominal slot length matching a piece's tab (same 0.8 mm fit slack)."""
+    return piece_tab_width(spec)+CFG['slot_length_mm']-CFG['tab_width_mm']
 
 
 def artwork_layer(items):
@@ -180,7 +193,8 @@ def load_asset(spec):
     h = spec['art_height_mm']; s = h/im.size[1]
     w = im.size[0]*s
     r = embed_raster(im, w, h, source, {'anchor': 'base', 'dx': 0.0, 'dy': 0.0,
-        'art_height_mm_config': h, 'tab_x_mm': spec.get('tab_x_mm')})
+        'art_height_mm_config': h, 'tab_x_mm': spec.get('tab_x_mm'),
+        'tab_width_mm': spec.get('tab_width_mm')})
     r['art'] = silhouette(im, s, CFG['contour_sigma_px'])
     return r
 
@@ -200,6 +214,7 @@ def load_piece(spec):
         rasters.append(dict(r, dx=dx, dy=dy, anchor='overlay', note=ov.get('note')))
     return {'id': spec['id'], 'src_name': base['file'], 'w': base['w'], 'h': base['h'],
         'ink': ink, 'art': art, 'rasters': rasters, 'tab_x_mm': base.get('tab_x_mm'),
+        'tab_width_mm': base.get('tab_width_mm'),
         'opaque_px': sum(r['opaque_px'] for r in rasters),
         'processing': None if len(rasters) == 1 else
             'overlays positioned on the base raster: '+', '.join(r['file'] for r in rasters[1:])}
@@ -233,7 +248,7 @@ def bud_guard(g, tab_cx, half, rise, shoulder, a_id):
             if y < shoulder-40: break
             w, parts = _window_section(g, y, cx, half)
             samples.append((w, y, parts))
-            if w >= CFG['tab_width_mm']-.001: break
+            if w >= 2*half-.001: break
         if not samples or min(s[0] for s in samples) >= LOAD_PATH_FLOOR_MM-.05:
             continue
         worst = min(samples, key=lambda s: s[0])
@@ -266,14 +281,15 @@ def standee(a, base_thickness, mounts, plinth_rise=8, simplify_tol=.008):
     shoulder = art.bounds[3]+border
     depth = base_thickness-CFG['tab_bottom_clearance_mm']
     mean_x = sum(m[0] for m in mounts)/len(mounts)
-    half = CFG['tab_width_mm']/2
+    tab_w = a['tab_width_mm'] if a.get('tab_width_mm') is not None else CFG['tab_width_mm']
+    half = tab_w/2
     tab_x = a['tab_x_mm'] if a.get('tab_x_mm') is not None else a['w']/2
     tabs = []; bridges = []
     tab_cx = []
     for mx, my in mounts:
         cx = (mx-mean_x)+tab_x
         tab_cx.append(cx)
-        tabs.append(tab_shape(cx, shoulder, depth))
+        tabs.append(tab_shape(cx, shoulder, depth, tab_w))
         if plinth_rise > 0:
             bridges.append(box(cx-half-4, shoulder-plinth_rise, cx+half+4, shoulder))
     union = unary_union([body]+bridges)
@@ -296,14 +312,14 @@ def standee(a, base_thickness, mounts, plinth_rise=8, simplify_tol=.008):
     assert border-.025 <= clearance <= border+.05, (a['id'], clearance)
     for cx in tab_cx:
         section = shape.intersection(LineString([(cx-30, shoulder+.15), (cx+30, shoulder+.15)]))
-        assert abs(section.length-CFG['tab_width_mm']) < .001, (a['id'], cx, section.length)
+        assert abs(section.length-2*half) < .001, (a['id'], cx, section.length)
     # Load path: between the slot line and the first full-width section the
     # buffered silhouette inside every mount window must meet the floor.
     for cx in tab_cx:
         y = shoulder-plinth_rise-.125
         while y > shoulder-40:
             w, _ = _window_section(shape, y, cx, half)
-            if w >= CFG['tab_width_mm']-.001: break
+            if w >= 2*half-.001: break
             assert w >= LOAD_PATH_FLOOR_MM-.2, (a['id'], round(shoulder-y, 2), round(w, 2))
             y -= .25
     assert depth > 1 and abs(shape.bounds[3]-shoulder-depth) < .001
@@ -343,11 +359,11 @@ def base_art_ink(base, slots, slot_w):
     res = im.resize((tw, th), Image.LANCZOS)
     arr = np.asarray(res).copy()
     cleared = []
-    for pid, mx, my in slots:
+    for pid, mx, my, L in slots:
         cx_img = mx
         cy_img = base['front_y']-my
-        window = rounded(cx_img-CFG['slot_length_mm']/2, cy_img-slot_w/2,
-                         CFG['slot_length_mm'], slot_w, CFG['slot_corner_radius_mm']).buffer(2.0)
+        window = rounded(cx_img-L/2, cy_img-slot_w/2,
+                         L, slot_w, CFG['slot_corner_radius_mm']).buffer(2.0)
         outline = np.round(np.asarray(window.exterior.coords)*np.array([tw/aw, th/ah])).astype(np.int32)
         cv2.fillPoly(arr, [outline], (0, 0, 0, 0))
         cleared.append({'id': pid, 'center_art_px': [int(cx_img*tw/aw), int(cy_img*th/ah)]})
@@ -381,12 +397,13 @@ def drawn_slot_rectangles(base):
 
 
 def base_slots(preset, pieces, base):
-    L = CFG['slot_length_mm']; r = CFG['slot_corner_radius_mm']; sw = preset['slot_width_mm']
+    r = CFG['slot_corner_radius_mm']; sw = preset['slot_width_mm']
     fy = base['front_y']
     slots = []
     for p in pieces:
+        L = slot_length_for(p)
         for mx, my in p['mounts_mm']:
-            slots.append((p['id'], mx, my, rounded(mx-L/2, fy-my-sw/2, L, sw, r)))
+            slots.append((p['id'], mx, my, rounded(mx-L/2, fy-my-sw/2, L, sw, r), L))
     return slots
 
 
@@ -518,7 +535,7 @@ def positioned(assets, shapes, preset, pieces, base):
     shift = (tx-pb[0], ty-pb[1])
     base_item_poly = affinity.translate(plate, *shift)
     slots = base_slots(preset, pieces, base)
-    for pid, mx, my, s in slots:
+    for pid, mx, my, s, _ in slots:
         sp = affinity.translate(s, *shift)
         assert base_item_poly.contains(sp) and base_item_poly.boundary.distance(sp) > 8, (pid, mx, my)
     slot_gaps = []
@@ -536,7 +553,8 @@ def positioned(assets, shapes, preset, pieces, base):
                       'tx': txx, 'ty': tyy, 'ink': a['ink'], 'holes': [],
                       'rasters': [dict(r, x=txx+r['dx'], y=tyy+r['dy']) for r in a['rasters']],
                       'opaque_px': a['opaque_px']})
-    bink = base_art_ink(base, [(pid, mx, my) for pid, mx, my, _ in slots], preset['slot_width_mm'])
+    bink = base_art_ink(base, [(pid, mx, my, L) for pid, mx, my, _, L in slots],
+                        preset['slot_width_mm'])
     items.append({'name': 'base', 'poly': base_item_poly, 'tx': shift[0], 'ty': shift[1],
                   'ink': bink["ink"],
                   'holes': [affinity.translate(s[3], *shift) for s in slots],
@@ -564,9 +582,10 @@ def make_board(assets, shapes, preset, folder, pieces, base):
     runvc(['convert', folder/'03_CUT_ONLY.svg', folder/'03_CUT_ONLY.pdf'])
     rows = sorted({m[1] for p in pieces for m in p['mounts_mm']})
     nslots = sum(len(p['mounts_mm']) for p in pieces)
+    lens = sorted({round(slot_length_for(p), 1) for p in pieces})
     plist = '  '.join(f'{p["id"].upper()} {assets[p["id"]]["w"]:.0f}x{assets[p["id"]]["h"]:.0f}' for p in pieces)
     labels = (svg_text(13, 396, f'SOOPLIN DIORAMA V2 / {preset["name"]} / {len(pieces)+1} PIECES', 4.0)
-        + svg_text(13, 403, f'BASE cloud cut {base["plate"].bounds[2]-base["plate"].bounds[0]:.1f} x {base["plate"].bounds[3]-base["plate"].bounds[1]:.1f} / art 275 x {base["ah"]:.1f} + {CFG["base_rim_mm"]:.1f} rim / {nslots} slots 18.8 x {preset["slot_width_mm"]:.2f} / rows y {rows}', 3.1)
+        + svg_text(13, 403, f'BASE cloud cut {base["plate"].bounds[2]-base["plate"].bounds[0]:.1f} x {base["plate"].bounds[3]-base["plate"].bounds[1]:.1f} / art 275 x {base["ah"]:.1f} + {CFG["base_rim_mm"]:.1f} rim / {nslots} slots {" / ".join(f"{l:g}" for l in lens)} x {preset["slot_width_mm"]:.2f} / rows y {rows}', 3.1)
         + svg_text(13, 410, plist, 3.1)
         + svg_text(13, 417, f'clear rim {CFG["clear_border_mm"]:.1f} on every plate / heart middle stays clear acrylic / V2: V1a layout minus the bench (owner deprecated the bench asset)', 3.1))
     preview = write_svg(folder/'preview/flat_layout.svg', w, h,
@@ -589,7 +608,8 @@ def assembly_preview(assets, shapes, preset, folder, pieces, base, base_w):
     parts = [f'<rect width="{W}" height="{H}" fill="#5f4f82"/>',
              f'<ellipse cx="{W/2}" cy="{baseline+70}" rx="{base_w/2+18}" ry="11" fill="rgba(40,28,66,.45)"/>',
              f'<ellipse cx="{W/2}" cy="{baseline+46}" rx="{base_w/2+8}" ry="26" fill="rgba(214,170,236,.16)"/>']
-    bink = base_art_ink(base, [(p['id'], m[0], m[1]) for p in pieces for m in p['mounts_mm']],
+    bink = base_art_ink(base, [(p['id'], m[0], m[1], slot_length_for(p))
+                               for p in pieces for m in p['mounts_mm']],
                         preset['slot_width_mm'])
     uy = baseline+3.0
     parts.append(f'<g transform="translate({ox:.2f} {uy:.2f})">{bink["ink"]}'
@@ -755,7 +775,9 @@ def validate(assets, shapes, preset, items, gap, slot_gap, pieces, base, vis):
         'piece_list': [{'id': p['id'], 'file': p['file'],
             'art_mm': [round(assets[p['id']]['w'], 2), round(assets[p['id']]['h'], 2)],
             'plate_cut_bounds_mm': [round(v, 2) for v in shapes[p['id']]['poly'].bounds],
-            'slots': [{'tab_scene_x_mm': round(m[0], 1), 'row_mm': round(m[1], 1)} for m in p['mounts_mm']],
+            'slots': [{'tab_scene_x_mm': round(m[0], 1), 'row_mm': round(m[1], 1),
+                'tab_width_mm': piece_tab_width(p),
+                'slot_length_mm': round(slot_length_for(p), 1)} for m in p['mounts_mm']],
             'depth_row_mm': p['mounts_mm'][0][1],
             'assembled_height_mm': heights[p['id']],
             'scene_span_x_mm': [round(geo[p['id']]['left'], 1), round(geo[p['id']]['left']+assets[p['id']]['w'], 1)],
