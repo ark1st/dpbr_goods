@@ -1,6 +1,14 @@
 {
- "revision": 1,
- "product": "Sooplin Diorama V1",
+ "revision": 2,
+ "product": "Sooplin Diorama V2",
+ "output_dir": "sooplin_diorama_v2",
+ "deprecated_assets": [
+  {
+   "file": "07_bench.png",
+   "deprecated": "2026-11-30 owner decision: '벤치 에셋 deprecated' (bench asset deprecated)",
+   "note": "The bench piece is out of the design from V2 on; the PNG stays in assets/Sooplin/ but no build uses it."
+  }
+ ],
  "concept_title": "별빛 창가의 수프린 (Sooplin at the starlit window)",
  "character": {
   "name": "수프린 (Sup Rin)",
@@ -8,7 +16,7 @@
  },
  "source_pack": "assets/Sooplin",
  "concept_art": "15_diorama_concept_art.png",
- "revision_note": "V1 layout draft, first build. No owner iteration yet: the layout follows the supplied concept art (15_diorama_concept_art.png, left = assembled render, right = labelled parts sheet): the arched window as the back panel upper centre-right, the large cherry tree on the left and the smaller one on the right (its trunk right of the window), the street lamp at the left in front of the left tree, Sup Rin holding the pink cat front-centre with the heart-effect frame standing in front of her upper body, the books and flower parts along the front edge left and right of centre, and the long ribbon with the bow emblem across the front centre of the base. The base art's five outlined rectangles suggest its own simpler five-slot map (a centred window on the back pair, two trees on the mid pair, the character front-centre); the concept layers a heart AND a ribbon in front of the character, which physically needs a deeper row ladder at 5T, so the rectangles stay as printed decoration and the thirteen real slots are cut at the concept-driven positions (see drawn_slot_rectangles in the validation report). Two variants share this config and builder: V1a '그대로' keeps the bench as a cut part standing fully behind Sup Rin exactly as the concept's parts sheet implies (its measured front-view visibility is reported), V1b '벤치 보이게' stands the same bench beside her right side, partly behind her and under the right tree.",
+ "revision_note": "V2: the bench piece is out of the design (owner iteration, see the tail of this note) and every other piece keeps its V1a placement; the layout follows the supplied concept art (15_diorama_concept_art.png, left = assembled render, right = labelled parts sheet): the arched window as the back panel upper centre-right, the large cherry tree on the left and the smaller one on the right (its trunk right of the window), the street lamp at the left in front of the left tree, Sup Rin holding the pink cat front-centre with the heart-effect frame standing in front of her upper body, the books and flower parts along the front edge left and right of centre, and the long ribbon with the bow emblem across the front centre of the base. The base art's five outlined rectangles suggest its own simpler five-slot map (a centred window on the back pair, two trees on the mid pair, the character front-centre); the concept layers a heart AND a ribbon in front of the character, which physically needs a deeper row ladder at 5T, so the rectangles stay as printed decoration and the twelve real slots are cut at the concept-driven positions (see drawn_slot_rectangles in the validation report). V2 is the V1a layout minus the bench: the owner deprecated the bench asset on 2026-11-30 ('벤치 에셋 deprecated' - see deprecated_assets), so the bench piece and its base slot are gone and every other piece keeps its V1a position (V1a and V1b differed only in the bench position).",
  "board_mm": [
   340,
   420
@@ -99,23 +107,6 @@
     100
    ],
    "note": "The street lamp ('가로등') on the left, row 40, in front of tree_left's canopy. Its tab sits under the pedestal (left-of-centre in the art), so the lantern and hook spread up-right into the tree."
-  },
-  {
-   "id": "bench",
-   "file": "07_bench.png",
-   "art_height_mm": 24.0,
-   "tab_x_mm": 25.9,
-   "mounts_mm": [
-    [
-     165.0,
-     45.0
-    ]
-   ],
-   "board_xy_mm": [
-    251,
-    290
-   ],
-   "note": "V1a default: the bench stands fully behind Sup Rin (scene x 139-191, row 45), matching the concept's parts sheet while the assembled render leaves it invisible; measured front-view visibility is reported in validation_report.json. V1b overrides the mount to [[223.0, 44.0]] so it stands beside her right side, partly behind her and under the right tree, without covering the character, heart or books."
   },
   {
    "id": "character",
@@ -250,40 +241,6 @@
    "note": "The decorative ribbon ('장식 리본') across the front centre of the base, front-most row 19, centred at scene x 141 with the bow at its middle; the tab sits right of the bow (scene x 160) where the band is solid, so it does not share a slot line with the heart's tab."
   }
  ],
- "variants": [
-  {
-   "id": "v1a",
-   "label": "V1a 그대로 (concept art as drawn)",
-   "output_dir": "sooplin_diorama_v1a",
-   "piece_overrides": {
-    "bench": {
-     "mounts_mm": [
-      [
-       165.0,
-       45.0
-      ]
-     ],
-     "note": "bench as a cut part standing fully behind Sup Rin (row 45); the assembled concept shows no bench, so its visibility is measured and reported, not asserted"
-    }
-   }
-  },
-  {
-   "id": "v1b",
-   "label": "V1b 벤치 보이게 (bench visible)",
-   "output_dir": "sooplin_diorama_v1b",
-   "piece_overrides": {
-    "bench": {
-     "mounts_mm": [
-      [
-       223.0,
-       42.5
-      ]
-     ],
-     "note": "the same bench plate moved beside her right side (scene x 197-249, row 42.5): partly behind the character, under the right tree, covering neither the heart nor the books"
-    }
-   }
-  }
- ],
  "presets": [
   {
    "name": "3T",
@@ -298,6 +255,6 @@
    "slot_width_mm": 5
   }
  ],
- "board_layout_note": "Product master board 340 x 420 mm: cloud base top-centre, character lower-left with the heart beside it and the lamp/flowers right, the two trees and books centre, window bottom-left with the ribbon and bench beside it.",
- "drawn_slot_note": "13_base.png draws five outlined rectangles (transparent centres) - back pair x 84.7-112.8 / 174.0-202.2 at row ~59.7, mid pair x 52.9-81.8 / 204.3-233.4 at row ~33.4, front-centre x 126.1-159.4 at row ~22.3 (see drawn_slot_rectangles). They would host a simpler five-slot layout (a centred window on two tabs, two trees, the character); the concept art's deeper stack (heart and ribbon in front of the character, plus lamp, books, flowers, bench) needs thirteen slots on a wider row ladder (19/24.5/30/36/40/44-45/51/62), so the rectangles remain printed label-field decoration and the real slots are ink-cleared wherever they land. The x axes still honour the drawn map where they can: the character (141 vs 142.8 drawn), the trees (66/225 vs 67.4/218.8) and the window's right tab (226 vs drawn back-right 174-202)."
+ "board_layout_note": "Product master board 340 x 420 mm: cloud base top-centre, character lower-left with the heart beside it and the lamp/flowers right, the two trees and books centre, window bottom-left with the ribbon beside it.",
+ "drawn_slot_note": "13_base.png draws five outlined rectangles (transparent centres) - back pair x 84.7-112.8 / 174.0-202.2 at row ~59.7, mid pair x 52.9-81.8 / 204.3-233.4 at row ~33.4, front-centre x 126.1-159.4 at row ~22.3 (see drawn_slot_rectangles). They would host a simpler five-slot layout (a centred window on two tabs, two trees, the character); the concept art's deeper stack (heart and ribbon in front of the character, plus lamp, books, flowers) needs twelve slots on a wider row ladder (19/24.5/30/36/40/51/62), so the rectangles remain printed label-field decoration and the real slots are ink-cleared wherever they land. The x axes still honour the drawn map where they can: the character (141 vs 142.8 drawn), the trees (66/225 vs 67.4/218.8) and the window's right tab (226 vs drawn back-right 174-202)."
 }

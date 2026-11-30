@@ -1,4 +1,4 @@
-"""Sooplin layered slot-in acrylic diorama, V1 (V1a + V1b variants).
+"""Sooplin layered slot-in acrylic diorama, V2 (single build, no variants).
 
 First build of the Sooplin stand-up diorama, modelled on the Len ORIGIN
 pipeline (configs/len_diorama_origin.json + scripts/build_len_diorama_origin.py):
@@ -19,10 +19,9 @@ right on row 51, lamp left in front of the tree (row 40), Sup Rin
 front-centre (row 36), the hollow heart-effect frame in front of her
 (row 24.5), the flower bed (row 30), books and two single flowers along
 the front edge (row 19), the ribbon with the bow emblem merged as one
-front-most piece (row 19), the bench on row 45 behind her (V1a) or
-beside her right side (V1b). The base is the cloud-shaped art
+front-most piece (row 19). The base is the cloud-shaped art
 (13_base.png) cut to its scalloped silhouette +1.0 mm rim with the
-thirteen slots ink-cleared 1.5 mm; the five outlined rectangles the base
+twelve slots ink-cleared 1.5 mm; the five outlined rectangles the base
 art itself draws stay printed label-field decoration (see
 configs/sooplin_diorama.json "drawn_slot_note").
 
@@ -36,8 +35,10 @@ board unflipped, unlike the ORIGIN rectangle base.
 The heart's big middle is NOT cut out: the frame prints on clear acrylic
 and the empty middle stays clear, so the character shows through it.
 
-V1a/V1b share this config and builder; the variants differ only in the
-bench mount (a variant switch, not a forked script).
+V2 is the V1a layout minus the bench: the owner deprecated the bench
+asset on 2026-11-30 ('벤치 에셋 deprecated'), so 07_bench.png stays in
+the repo unused (configs/sooplin_diorama.json "deprecated_assets") and
+this one build, with no variant switch, writes output/sooplin_diorama_v2.
 """
 from pathlib import Path
 import sys, json, base64, io, hashlib, math
@@ -58,7 +59,7 @@ from vector_utils import runvc, svg_doc, path, poly_path, layer
 CFG = json.loads((ROOT/'configs/sooplin_diorama.json').read_text(encoding='utf-8'))
 SRC = ROOT/CFG['source_pack']
 OUTROOT = ROOT/'output'
-TMP = ROOT/'tmp/sooplin_diorama_v1'
+TMP = ROOT/'tmp/sooplin_diorama_v2'
 BOARD = tuple(CFG['board_mm'])
 PPI = 300/25.4
 RED, BLUE = '#ff0000', '#0000ff'
@@ -149,7 +150,7 @@ def embed_raster(im, w, h, source, extra):
 def silhouette(im, s, sigma_px):
     """Smoothed EXTERNAL alpha silhouette in mm. Interior alpha holes are
     deliberately ignored: they stay clear unprinted regions inside the
-    solid plate (the heart's middle, the bench slats, her hair gaps)."""
+    solid plate (the heart's middle, her hair gaps)."""
     mask = (np.asarray(im)[:, :, 3] > 8).astype('uint8')
     contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
     polys = []
@@ -478,8 +479,7 @@ def visibility_report(assets, shapes, pieces, base_w):
     Occlusion is measured against the front plates' PRINTED INK, not their
     cut silhouettes: the heart's clear middle shows the character through,
     so polygon occlusion would overstate blocking (ORIGIN front_view_policy
-    lesson). Covers the bench handling (V1a hidden / V1b visible) and the
-    window star clearance."""
+    lesson). Covers the window star clearance."""
     geo = scene_geometry(assets, shapes, pieces)
     res = .25
     masks = {}
@@ -493,7 +493,7 @@ def visibility_report(assets, shapes, pieces, base_w):
         parts = [masks[q] for q, g in geo.items() if g['my'] < geo[pid]['my'] and q != pid]
         return np.any(parts, axis=0) if parts else None
     out = {}
-    for pid in ('bench', 'heart', 'character', 'ribbon'):
+    for pid in ('heart', 'character', 'ribbon'):
         m = masks[pid]; total = int(m.sum())
         front = front_ink(pid)
         seen = int((m & ~front).sum()) if front is not None else total
@@ -549,7 +549,7 @@ def positioned(assets, shapes, preset, pieces, base):
     return items, gap, min(slot_gaps)
 
 
-def make_board(assets, shapes, preset, folder, pieces, base, variant):
+def make_board(assets, shapes, preset, folder, pieces, base):
     items, gap, slot_gap = positioned(assets, shapes, preset, pieces, base)
     w, h = BOARD
     ink = layer('3_ARTWORK', artwork_layer(items))
@@ -565,10 +565,10 @@ def make_board(assets, shapes, preset, folder, pieces, base, variant):
     rows = sorted({m[1] for p in pieces for m in p['mounts_mm']})
     nslots = sum(len(p['mounts_mm']) for p in pieces)
     plist = '  '.join(f'{p["id"].upper()} {assets[p["id"]]["w"]:.0f}x{assets[p["id"]]["h"]:.0f}' for p in pieces)
-    labels = (svg_text(13, 396, f'SOOPLIN DIORAMA {variant["id"].upper()} / {variant["label"]} / {preset["name"]} / {len(pieces)+1} PIECES', 4.0)
+    labels = (svg_text(13, 396, f'SOOPLIN DIORAMA V2 / {preset["name"]} / {len(pieces)+1} PIECES', 4.0)
         + svg_text(13, 403, f'BASE cloud cut {base["plate"].bounds[2]-base["plate"].bounds[0]:.1f} x {base["plate"].bounds[3]-base["plate"].bounds[1]:.1f} / art 275 x {base["ah"]:.1f} + {CFG["base_rim_mm"]:.1f} rim / {nslots} slots 18.8 x {preset["slot_width_mm"]:.2f} / rows y {rows}', 3.1)
         + svg_text(13, 410, plist, 3.1)
-        + svg_text(13, 417, f'clear rim {CFG["clear_border_mm"]:.1f} on every plate / heart middle stays clear acrylic / V1 layout draft from the concept art', 3.1))
+        + svg_text(13, 417, f'clear rim {CFG["clear_border_mm"]:.1f} on every plate / heart middle stays clear acrylic / V2: V1a layout minus the bench (owner deprecated the bench asset)', 3.1))
     preview = write_svg(folder/'preview/flat_layout.svg', w, h,
         f'<rect width="{w}" height="{h}" fill="#fffdf8"/>'+ink+reference+cut_layer(items, .17)+labels)
     render(preview, folder/'preview/pieces.png', 2.2)
@@ -576,7 +576,7 @@ def make_board(assets, shapes, preset, folder, pieces, base, variant):
     return items, gap, slot_gap
 
 
-def assembly_preview(assets, shapes, preset, folder, pieces, base, variant, base_w):
+def assembly_preview(assets, shapes, preset, folder, pieces, base, base_w):
     """FRONT VIEW of the assembled diorama: the plates' printed rasters at
     their true scene positions with thin lit cut edges, the base unfolded
     below the base line (art + slots as cut), back to front by depth row.
@@ -607,16 +607,14 @@ def assembly_preview(assets, shapes, preset, folder, pieces, base, variant, base
         edges = path(poly_path(body), 'none', EDGE, EDGE_W)
         parts.append(f'<g transform="translate({X:.4f} {Y:.4f})">{edges}{a["ink"]}</g>')
     parts.append(f'<line x1="{ox}" y1="{baseline}" x2="{ox+base_w}" y2="{baseline}" stroke="{EDGE}" stroke-width=".35" stroke-dasharray="1.6 1"/>')
-    parts.append(svg_text(13, 15, f'SOOPLIN DIORAMA {variant["id"].upper()} - {variant["label"]}', 5, TEXT))
+    parts.append(svg_text(13, 15, 'SOOPLIN DIORAMA V2 - bench removed (owner: deprecated asset)', 5, TEXT))
     parts.append(svg_text(13, 23, f'front view / base {base_w:.0f} x {pb[3]-pb[1]:.1f} mm cut / {len(pieces)+1} pieces / clear rim {CFG["clear_border_mm"]:.1f} mm / clear acrylic see-through on a dark ground', 3.4, TEXT))
     geo = scene_geometry(assets, shapes, pieces)
     for spec in sorted(pieces, key=lambda q: q['mounts_mm'][0][1]):
         g = geo[spec['id']]
         parts.append(svg_text(ox+g['left']-1.2, baseline-g['top']+4.0, spec['id'], 2.2, 'rgba(242,185,255,.9)', 'end'))
     vis = visibility_report(assets, shapes, pieces, base_w)
-    parts.append(svg_text(13, 34, f'bench visible {vis["bench"].get("visible_pct_not_hidden_by_front_plates_printed_ink")} % of its ink in the front view (row {geo["bench"]["my"]}) - '
-        + ('V1a: stands fully behind Sup Rin as the concept implies' if variant['id'] == 'v1a' else 'V1b: beside her right side, partly behind her'), 2.6, TEXT))
-    parts.append(svg_text(13, 39, f'window star visible {vis["window_star"].get("visible_pct_not_hidden_by_front_plates_printed_ink")} % / heart {vis["heart"].get("visible_pct_not_hidden_by_front_plates_printed_ink")} % / character {vis["character"].get("visible_pct_not_hidden_by_front_plates_printed_ink")} % of ink not hidden by the printed ink in front (clear acrylic shows through)', 2.6, TEXT))
+    parts.append(svg_text(13, 34, f'window star visible {vis["window_star"].get("visible_pct_not_hidden_by_front_plates_printed_ink")} % / heart {vis["heart"].get("visible_pct_not_hidden_by_front_plates_printed_ink")} % / character {vis["character"].get("visible_pct_not_hidden_by_front_plates_printed_ink")} % of ink not hidden by the printed ink in front (clear acrylic shows through)', 2.6, TEXT))
     parts.append(svg_text(13, 208, 'rows front to back: '+', '.join(f'{p["id"]} {p["mounts_mm"][0][1]:g}' for p in sorted(pieces, key=lambda q: q['mounts_mm'][0][1]))+' / window on two tabs', 2.6, TEXT))
     svg = write_svg(folder/'preview/assembly.svg', W, H, ''.join(parts))
     render(svg, folder/'preview/assembly.png', 2.7)
@@ -624,8 +622,8 @@ def assembly_preview(assets, shapes, preset, folder, pieces, base, variant, base
     return vis
 
 
-def validate(assets, shapes, preset, items, gap, slot_gap, pieces, base, variant, vis):
-    folder = OUTROOT/variant['output_dir']/preset['name']
+def validate(assets, shapes, preset, items, gap, slot_gap, pieces, base, vis):
+    folder = OUTROOT/CFG['output_dir']/preset['name']
     base_w = round(base['plate'].bounds[2]-base['plate'].bounds[0], 2)
     mind, worst, over, pairs = assembly_clearance(shapes, pieces, base_w)
     dstack = depth_stack(shapes, pieces, preset, base_w)
@@ -726,7 +724,7 @@ def validate(assets, shapes, preset, items, gap, slot_gap, pieces, base, variant
     heights = {pid: round(preset['base_thickness_mm']+shapes[pid]['stand_line']-shapes[pid]['poly'].bounds[1], 2)
                for pid in assets}
     nslots = sum(len(p['mounts_mm']) for p in pieces)
-    report = {'revision': CFG['revision'], 'product': CFG['product'], 'variant': variant,
+    report = {'revision': CFG['revision'], 'product': CFG['product'],
         'concept_title': CFG['concept_title'], 'character': CFG['character'],
         'source_pack': CFG['source_pack'], 'preset': preset, 'canvas_mm': list(BOARD),
         'base_plate_cut_bounds_mm': [round(v, 2) for v in base['plate'].bounds],
@@ -745,7 +743,6 @@ def validate(assets, shapes, preset, items, gap, slot_gap, pieces, base, variant
         'same_row_pairs': pairs, 'art_overhang_beyond_base_mm': over,
         'depth_stack_mm': dstack,
         'visibility_front_view_pct': vis,
-        'bench_handling': next(p for p in pieces if p['id'] == 'bench').get('note'),
         'drawn_slot_rectangles': drawn_slot_rectangles(base),
         'drawn_slot_note': CFG['drawn_slot_note'],
         'load_path_floor_mm': LOAD_PATH_FLOOR_MM, 'riser_width_mm': RISER_WIDTH_MM,
@@ -800,42 +797,29 @@ def prune_archive(folder, keep_previews):
             preview.rmdir()
 
 
-def pieces_for(variant):
-    out = []
-    for p in CFG['pieces']:
-        q = dict(p)
-        ov = variant.get('piece_overrides', {}).get(p['id'])
-        if ov:
-            q.update(ov)
-        out.append(q)
-    return out
-
-
 def main():
     OUTROOT.mkdir(parents=True, exist_ok=True); TMP.mkdir(parents=True, exist_ok=True)
     base = load_base()
     base_w = round(base['plate'].bounds[2]-base['plate'].bounds[0], 2)
-    for variant in CFG['variants']:
-        pieces = pieces_for(variant)
-        assets = {p['id']: load_piece(p) for p in pieces}
-        for preset in CFG['presets']:
-            folder = OUTROOT/variant['output_dir']/preset['name']
-            (folder/'preview').mkdir(parents=True, exist_ok=True)
-            shapes = {p['id']: standee(assets[p['id']], preset['base_thickness_mm'], p['mounts_mm'],
-                                       p.get('plinth_rise_mm', 8), p.get('simplify_mm', .008)) for p in pieces}
-            items, gap, slot_gap = make_board(assets, shapes, preset, folder, pieces, base, variant)
-            vis = assembly_preview(assets, shapes, preset, folder, pieces, base, variant, base_w)
-            report = validate(assets, shapes, preset, items, gap, slot_gap, pieces, base, variant, vis)
-            print(json.dumps({'variant': variant['id'], 'preset': preset['name'],
-                'pieces': len(pieces)+1, 'cut_paths': report['cut_closed_paths'],
-                'same_row_mm': report['same_row_standing_clearance_mm'],
-                'slot_gap_mm': report['minimum_slot_gap_mm'],
-                'worst_depth_air_mm': report['depth_stack_mm']['worst_air_mm'],
-                'bench_visible_pct': vis['bench'].get('visible_pct_not_hidden_by_front_plates_printed_ink'),
-                'star_visible_pct': vis['window_star'].get('visible_pct_not_hidden_by_front_plates_printed_ink'),
-                'risers': {p['id']: shapes[p['id']]['bud_guard'] for p in pieces if shapes[p['id']]['bud_guard']},
-                'base': [base_w, round(base['plate'].bounds[3]-base['plate'].bounds[1], 1)]}, ensure_ascii=False), flush=True)
-            prune_archive(folder, keep_previews=preset is CFG['presets'][0])
+    pieces = CFG['pieces']
+    assets = {p['id']: load_piece(p) for p in pieces}
+    for preset in CFG['presets']:
+        folder = OUTROOT/CFG['output_dir']/preset['name']
+        (folder/'preview').mkdir(parents=True, exist_ok=True)
+        shapes = {p['id']: standee(assets[p['id']], preset['base_thickness_mm'], p['mounts_mm'],
+                                   p.get('plinth_rise_mm', 8), p.get('simplify_mm', .008)) for p in pieces}
+        items, gap, slot_gap = make_board(assets, shapes, preset, folder, pieces, base)
+        vis = assembly_preview(assets, shapes, preset, folder, pieces, base, base_w)
+        report = validate(assets, shapes, preset, items, gap, slot_gap, pieces, base, vis)
+        print(json.dumps({'product': CFG['product'], 'preset': preset['name'],
+            'pieces': len(pieces)+1, 'cut_paths': report['cut_closed_paths'],
+            'same_row_mm': report['same_row_standing_clearance_mm'],
+            'slot_gap_mm': report['minimum_slot_gap_mm'],
+            'worst_depth_air_mm': report['depth_stack_mm']['worst_air_mm'],
+            'star_visible_pct': vis['window_star'].get('visible_pct_not_hidden_by_front_plates_printed_ink'),
+            'risers': {p['id']: shapes[p['id']]['bud_guard'] for p in pieces if shapes[p['id']]['bud_guard']},
+            'base': [base_w, round(base['plate'].bounds[3]-base['plate'].bounds[1], 1)]}, ensure_ascii=False), flush=True)
+        prune_archive(folder, keep_previews=preset is CFG['presets'][0])
     print(json.dumps({'product': CFG['product'],
         'archive': [str(p.relative_to(ROOT)) for p in sorted(OUTROOT.rglob('*')) if p.is_file() and 'sooplin' in str(p)]}, ensure_ascii=False), flush=True)
 
